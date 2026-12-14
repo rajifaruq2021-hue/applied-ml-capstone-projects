@@ -1,0 +1,1501 @@
+car_id,brand,year,condition,mileage_km,engine_size_l,fuel_type,transmission,city,seller_type,colour,price,car_age
+CAR-1080,Toyota,2010,Nigerian Used,279200.0,2.9,Petrol,Automatic,Abuja,Individual,Grey,1360000,16
+CAR-0329,Lexus,2021,Foreign Used (Tokunbo),144750.0,3.1,Petrol,Automatic,Port Harcourt,Dealer,Red,12880000,5
+CAR-0701,Honda,2018,Foreign Used (Tokunbo),157200.0,2.2,Petrol,Automatic,Abuja,Dealer,Red,3410000,8
+CAR-0392,Hyundai,2012,Nigerian Used,181800.0,2.0,Petrol,Automatic,Kano,Individual,Blue,1530000,14
+CAR-1213,Mercedes-Benz,2024,Brand New,100.0,3.3,Petrol,Automatic,Abuja,Dealer,Red,22880000,2
+CAR-0886,Toyota,2009,Nigerian Used,267700.0,3.9,Petrol,Manual,Port Harcourt,Dealer,Grey,1460000,17
+CAR-0027,Hyundai,2013,Nigerian Used,317000.0,2.2,Petrol,Automatic,Kano,Individual,Silver,1330000,13
+CAR-0576,Honda,2014,Nigerian Used,212400.0,3.8,Petrol,Automatic,Lagos,Individual,Black,2470000,12
+CAR-0500,Ford,2015,Foreign Used (Tokunbo),152500.0,3.1,Petrol,Manual,Abuja,Individual,Black,2860000,11
+CAR-1500,Lexus,2017,Nigerian Used,49100.0,2.2,Petrol,Automatic,Lagos,Individual,Grey,6440000,9
+CAR-0171,Hyundai,2009,Foreign Used (Tokunbo),225200.0,2.3,Petrol,Manual,Lagos,Dealer,White,1270000,17
+CAR-0240,Toyota,2022,Nigerian Used,59600.0,2.5,Petrol,Automatic,Ibadan,Individual,Grey,5770000,4
+CAR-1368,Toyota,2022,Foreign Used (Tokunbo),21400.0,4.0,Diesel,Automatic,Lagos,Dealer,Blue,10590000,4
+CAR-0553,Toyota,2008,Foreign Used (Tokunbo),144750.0,2.9,Petrol,Automatic,Abuja,Dealer,Silver,2540000,18
+CAR-0559,Toyota,2007,Nigerian Used,400000.0,2.4,Petrol,Automatic,Lagos,Dealer,Grey,1180000,19
+CAR-0911,Nissan,2015,Nigerian Used,265500.0,2.8,Petrol,Automatic,Lagos,Individual,Black,2090000,11
+CAR-0695,Lexus,2021,Nigerian Used,54000.0,2.8,Petrol,Automatic,Ibadan,Dealer,White,8800000,5
+CAR-0736,Toyota,2024,Brand New,200.0,2.3,Petrol,Automatic,Lagos,Dealer,Red,13720000,2
+CAR-0712,Toyota,2019,Nigerian Used,145100.0,2.3,Petrol,Automatic,Lagos,Individual,White,3040000,7
+CAR-0617,Toyota,2024,Brand New,0.0,1.9,Diesel,Automatic,Kano,Dealer,Red,12270000,2
+CAR-1301,Mercedes-Benz,2019,Nigerian Used,113200.0,2.4,Petrol,Automatic,Lagos,Individual,Blue,7170000,7
+CAR-0588,Toyota,2014,Foreign Used (Tokunbo),140700.0,3.0,Petrol,Automatic,Kano,Dealer,Silver,3640000,12
+CAR-1446,Toyota,2011,Foreign Used (Tokunbo),190800.0,2.2,Petrol,Automatic,Lagos,Dealer,Black,2650000,15
+CAR-0019,Hyundai,2019,Foreign Used (Tokunbo),78800.0,2.6,Petrol,Automatic,Lagos,Individual,Grey,5130000,7
+CAR-0668,Honda,2017,Foreign Used (Tokunbo),116900.0,2.8,Petrol,Automatic,Kano,Dealer,White,4360000,9
+CAR-0581,Toyota,2011,Foreign Used (Tokunbo),162900.0,2.3,Petrol,Automatic,Abuja,Dealer,Red,1980000,15
+CAR-0263,Toyota,2017,Foreign Used (Tokunbo),122300.0,3.0,Hybrid,Automatic,Abuja,Individual,Red,3470000,9
+CAR-0583,Hyundai,2010,Foreign Used (Tokunbo),263100.0,3.2,Petrol,Automatic,Ibadan,Dealer,Black,2070000,16
+CAR-0006,Nissan,2014,Nigerian Used,225500.0,3.0,Diesel,Automatic,Lagos,Dealer,Grey,2190000,12
+CAR-0504,Ford,2017,Foreign Used (Tokunbo),128700.0,2.4,Petrol,Automatic,Lagos,Dealer,Grey,3480000,9
+CAR-0887,KIA,2009,Foreign Used (Tokunbo),269800.0,1.7,Petrol,Automatic,Port Harcourt,Dealer,White,1080000,17
+CAR-1235,Toyota,2014,Foreign Used (Tokunbo),82700.0,2.2,Petrol,Automatic,Port Harcourt,Dealer,Silver,3700000,12
+CAR-0523,Toyota,2008,Foreign Used (Tokunbo),161200.0,2.7,Petrol,Automatic,Port Harcourt,Dealer,Silver,1730000,18
+CAR-0662,Honda,2017,Nigerian Used,199900.0,2.4,Petrol,Automatic,Lagos,Individual,Red,3330000,9
+CAR-1138,Kia,2007,Nigerian Used,144750.0,1.3,Petrol,Automatic,Lagos,Individual,Silver,940000,19
+CAR-0248,Nissan,2020,Nigerian Used,112000.0,2.1,Petrol,Automatic,Lagos,Individual,White,4980000,6
+CAR-0373,Nissan,2015,Nigerian Used,195900.0,2.3,Petrol,Automatic,Lagos,Dealer,Silver,2260000,11
+CAR-0048,Hyundai,2017,Foreign Used (Tokunbo),104500.0,1.5,Hybrid,Automatic,Ibadan,Individual,Silver,3570000,9
+CAR-0410,Lexus,2020,Nigerian Used,137000.0,3.3,Petrol,Automatic,Port Harcourt,Dealer,Black,6530000,6
+CAR-0647,Honda,2007,Nigerian Used,311500.0,2.2,Petrol,Automatic,Port Harcourt,Individual,Black,1080000,19
+CAR-0384,Toyota,2019,Nigerian Used,114800.0,3.0,Petrol,Automatic,Ibadan,Dealer,Silver,5030000,7
+CAR-1049,Honda,2012,Nigerian Used,247500.0,2.1,Hybrid,Automatic,Abuja,Dealer,Black,1730000,14
+CAR-0143,Mercedes-Benz,2014,Foreign Used (Tokunbo),21200.0,3.2,Petrol,Automatic,Abuja,Dealer,Silver,6720000,12
+CAR-1037,Toyota,2024,Brand New,144750.0,2.9,Petrol,Automatic,Abuja,Individual,Grey,15350000,2
+CAR-0437,Nissan,2016,Foreign Used (Tokunbo),102800.0,3.2,Petrol,Automatic,Lagos,Dealer,Silver,2910000,10
+CAR-1426,Kia,2009,Foreign Used (Tokunbo),180400.0,1.8,Petrol,Manual,Lagos,Dealer,Red,1550000,17
+CAR-0544,Nissan,2024,Brand New,100.0,1.6,Petrol,Automatic,Abuja,Individual,Silver,10160000,2
+CAR-0838,Ford,2015,Foreign Used (Tokunbo),145400.0,2.8,Petrol,Automatic,Abuja,Individual,Grey,3590000,11
+CAR-0893,Mercedes-Benz,2021,Nigerian Used,93700.0,3.0,Petrol,Automatic,Ibadan,Dealer,Black,7420000,5
+CAR-0038,Nissan,2007,Nigerian Used,400000.0,2.9,Petrol,Automatic,Lagos,Individual,Black,930000,19
+CAR-0265,Toyota,2012,Foreign Used (Tokunbo),183700.0,3.1,Petrol,Automatic,Lagos,Dealer,Black,3920000,14
+CAR-0137,Nissan,2021,Nigerian Used,67500.0,2.5,Petrol,Automatic,Lagos,Individual,Blue,4740000,5
+CAR-1491,Honda,2021,Foreign Used (Tokunbo),76200.0,2.2,Petrol,Automatic,Lagos,Dealer,Grey,6880000,5
+CAR-0145,Toyota,2016,Foreign Used (Tokunbo),126900.0,2.2,Petrol,Manual,Ibadan,Dealer,Grey,3050000,10
+CAR-1063,Toyota,2017,Foreign Used (Tokunbo),126000.0,2.1,Petrol,Automatic,Port Harcourt,Dealer,Black,4310000,9
+CAR-1488,Toyota,2009,Nigerian Used,337000.0,1.3,Petrol,Automatic,Ibadan,Individual,Black,1090000,17
+CAR-1324,Toyota,2012,Nigerian Used,145200.0,2.6,Petrol,Automatic,Ibadan,Individual,Red,2040000,14
+CAR-0644,Honda,2017,Foreign Used (Tokunbo),130000.0,2.2,Petrol,Automatic,Ibadan,Individual,Silver,3150000,9
+CAR-1410,Kia,2008,Foreign Used (Tokunbo),273100.0,2.4,Petrol,Automatic,Lagos,Dealer,Silver,1400000,18
+CAR-0732,Toyota,2007,Nigerian Used,288700.0,3.8,Petrol,Manual,Lagos,Individual,Blue,1250000,19
+CAR-1127,Nissan,2012,Foreign Used (Tokunbo),144750.0,1.8,Petrol,Automatic,Kano,Dealer,Black,1870000,14
+CAR-1145,Lexus,2018,Foreign Used (Tokunbo),111600.0,2.2,Petrol,Automatic,Port Harcourt,Individual,Silver,7960000,8
+CAR-1305,Hyundai,2007,Foreign Used (Tokunbo),58500.0,2.8,Petrol,Automatic,Ibadan,Individual,Blue,1750000,19
+CAR-0503,Hyundai,2015,Nigerian Used,145800.0,2.2,Petrol,Automatic,Lagos,Dealer,Grey,2570000,11
+CAR-0051,Mercedes-Benz,2023,Brand New,100.0,4.2,Petrol,Automatic,Lagos,Dealer,Black,23810000,3
+CAR-0231,Toyota,2009,Foreign Used (Tokunbo),285800.0,3.4,Diesel,Automatic,Lagos,Dealer,Silver,2160000,17
+CAR-1335,Mercedes-Benz,2016,Foreign Used (Tokunbo),146300.0,3.0,Petrol,Automatic,Abuja,Individual,Grey,7580000,10
+CAR-0169,Honda,2022,Nigerian Used,88400.0,1.9,Petrol,Automatic,Ibadan,Dealer,Silver,4920000,4
+CAR-1056,Toyota,2022,Nigerian Used,62800.0,2.2,Petrol,Manual,Lagos,Individual,Blue,4520000,4
+CAR-1038,Toyota,2016,Nigerian Used,212300.0,2.8,Petrol,Automatic,Ibadan,Individual,Silver,3120000,10
+CAR-1483,Hyundai,2012,Nigerian Used,102300.0,2.5,Petrol,Automatic,Lagos,Dealer,Silver,1750000,14
+CAR-0212,Lexus,2019,Foreign Used (Tokunbo),88000.0,3.0,Diesel,Automatic,Kano,Dealer,Silver,9680000,7
+CAR-0653,Honda,2010,Foreign Used (Tokunbo),181500.0,1.9,Petrol,Automatic,Lagos,Dealer,Red,2300000,16
+CAR-0629,Nissan,2010,Foreign Used (Tokunbo),160800.0,2.5,Diesel,Automatic,Ibadan,Individual,Silver,1590000,16
+CAR-0379,Honda,2017,Foreign Used (Tokunbo),109900.0,2.1,Petrol,Automatic,Lagos,Dealer,Black,3390000,9
+CAR-1237,Mercedes-Benz,2017,Nigerian Used,135900.0,2.8,Petrol,Automatic,Ibadan,Dealer,Blue,5890000,9
+CAR-0532,Nissan,2007,Foreign Used (Tokunbo),158000.0,1.4,Petrol,Automatic,Lagos,Dealer,Silver,1550000,19
+CAR-0689,Lexus,2015,Foreign Used (Tokunbo),128800.0,2.6,Petrol,Automatic,Abuja,Individual,Grey,6440000,11
+CAR-0723,Ford,2012,Nigerian Used,255900.0,1.9,Diesel,Automatic,Abuja,Individual,Silver,1780000,14
+CAR-1430,Toyota,2014,Nigerian Used,144400.0,2.6,Petrol,Automatic,Lagos,Dealer,Grey,3130000,12
+CAR-0600,Hyundai,2022,Nigerian Used,24500.0,2.5,Petrol,Automatic,Port Harcourt,Dealer,Black,5500000,4
+CAR-0946,Honda,2008,Nigerian Used,287300.0,3.6,Petrol,Automatic,Lagos,Individual,Grey,1540000,18
+CAR-0981,Lexus,2006,Nigerian Used,249000.0,3.4,Petrol,Manual,Lagos,Dealer,White,1770000,20
+CAR-0700,Lexus,2017,Nigerian Used,209300.0,2.5,Petrol,Automatic,Ibadan,Dealer,White,5480000,9
+CAR-0917,Ford,2014,Nigerian Used,215700.0,2.4,Petrol,Automatic,Port Harcourt,Individual,White,1970000,12
+CAR-0177,Toyota,2014,Nigerian Used,133500.0,2.4,Petrol,Automatic,Kano,Dealer,Blue,2420000,12
+CAR-1193,Toyota,2016,Foreign Used (Tokunbo),67800.0,2.3,Petrol,Automatic,Lagos,Dealer,Blue,3250000,10
+CAR-1319,Honda,2023,Brand New,200.0,2.1,Petrol,Automatic,Abuja,Individual,Blue,11060000,3
+CAR-0815,Honda,2016,Foreign Used (Tokunbo),122200.0,1.7,Petrol,Automatic,Ibadan,Dealer,White,2950000,10
+CAR-0336,Toyota,2022,Nigerian Used,31500.0,1.3,Petrol,Automatic,Lagos,Dealer,Red,5370000,4
+CAR-0987,Honda,2022,Foreign Used (Tokunbo),30500.0,3.0,Petrol,Automatic,Abuja,Dealer,Silver,6410000,4
+CAR-0690,Kia,2017,Foreign Used (Tokunbo),90900.0,3.0,Petrol,Automatic,Abuja,Dealer,Black,3480000,9
+CAR-0093,Toyota,2020,Foreign Used (Tokunbo),75100.0,2.5,Petrol,Automatic,Lagos,Dealer,Grey,5360000,6
+CAR-0563,Toyota,2017,Foreign Used (Tokunbo),68700.0,2.4,Petrol,Automatic,Ibadan,Dealer,Black,4860000,9
+CAR-1338,Mercedes-Benz,2011,Nigerian Used,323900.0,2.5,Diesel,Manual,Lagos,Dealer,Grey,2320000,15
+CAR-0446,Hyundai,2006,Foreign Used (Tokunbo),337400.0,2.3,Petrol,Automatic,Lagos,Individual,Silver,1150000,20
+CAR-0060,Toyota,2017,Foreign Used (Tokunbo),72300.0,2.8,Petrol,Automatic,Lagos,Dealer,Black,4920000,9
+CAR-0650,Honda,2024,Brand New,200.0,1.5,Petrol,Automatic,Abuja,Dealer,Blue,11720000,2
+CAR-1354,Kia,2012,Foreign Used (Tokunbo),144100.0,2.9,Petrol,Automatic,Abuja,Dealer,Red,2630000,14
+CAR-0974,Toyota,2012,Foreign Used (Tokunbo),143600.0,2.5,Petrol,Automatic,Ibadan,Individual,Grey,3080000,14
+CAR-0868,Lexus,2019,Foreign Used (Tokunbo),68300.0,3.3,Hybrid,Automatic,Abuja,Dealer,Grey,10540000,7
+CAR-1176,Toyota,2020,Foreign Used (Tokunbo),46000.0,2.8,Petrol,Automatic,Ibadan,Dealer,Silver,5560000,6
+CAR-0314,Toyota,2018,Nigerian Used,111400.0,3.1,Diesel,Automatic,Lagos,Dealer,Blue,3870000,8
+CAR-1472,Honda,2022,Nigerian Used,57500.0,3.1,Hybrid,Manual,Ibadan,Dealer,Red,5990000,4
+CAR-1114,Honda,2022,Nigerian Used,37900.0,3.5,Petrol,Automatic,Ibadan,Dealer,Blue,5960000,4
+CAR-0221,Hyundai,2007,Nigerian Used,299700.0,2.4,Petrol,Automatic,Ibadan,Individual,White,1040000,19
+CAR-0022,Honda,2020,Nigerian Used,78200.0,3.4,Hybrid,Automatic,Port Harcourt,Dealer,Blue,4530000,6
+CAR-0726,Nissan,2015,Nigerian Used,147000.0,2.1,Petrol,Manual,Kano,Dealer,Black,2290000,11
+CAR-1169,Kia,2013,Foreign Used (Tokunbo),130500.0,2.4,Petrol,Automatic,Port Harcourt,Individual,Blue,2880000,13
+CAR-0283,Toyota,2019,Foreign Used (Tokunbo),60800.0,2.3,Petrol,Manual,Lagos,Dealer,Grey,4110000,7
+CAR-1310,Toyota,2007,Nigerian Used,258700.0,2.0,Diesel,Automatic,Abuja,Individual,White,1340000,19
+CAR-0015,Ford,2013,Nigerian Used,208500.0,2.5,Diesel,Automatic,Lagos,Dealer,Silver,2060000,13
+CAR-0303,Toyota,2019,Foreign Used (Tokunbo),67200.0,1.7,Petrol,Automatic,Abuja,Dealer,Silver,6510000,7
+CAR-0561,Toyota,2012,Nigerian Used,160300.0,2.1,Petrol,Automatic,Lagos,Individual,Silver,1730000,14
+CAR-0350,Kia,2008,Nigerian Used,285500.0,3.1,Diesel,Automatic,Port Harcourt,Dealer,White,1350000,18
+CAR-0596,Hyundai,2009,Foreign Used (Tokunbo),164700.0,2.3,Petrol,Automatic,Lagos,Individual,Red,1840000,17
+CAR-0748,Nissan,2012,Foreign Used (Tokunbo),233300.0,3.1,Diesel,Automatic,Ibadan,Dealer,Black,2220000,14
+CAR-0750,Ford,2016,Nigerian Used,145100.0,2.3,Petrol,Automatic,Kano,Dealer,Red,2630000,10
+CAR-0619,Honda,2006,Nigerian Used,241400.0,2.1,Petrol,Automatic,Ibadan,Dealer,Grey,880000,20
+CAR-0288,Toyota,2008,Nigerian Used,237300.0,3.0,Petrol,Automatic,Ibadan,Individual,White,1250000,18
+CAR-0525,Kia,2022,Nigerian Used,36900.0,2.2,Petrol,Automatic,Lagos,Dealer,Black,4970000,4
+CAR-0531,Lexus,2011,Nigerian Used,187700.0,2.7,Petrol,Manual,Lagos,Dealer,Grey,2920000,15
+CAR-1407,Honda,2008,Nigerian Used,252900.0,2.1,Petrol,Automatic,Ibadan,Individual,Black,1490000,18
+CAR-1084,Mercedes-Benz,2022,Nigerian Used,97200.0,2.4,Petrol,Manual,Abuja,Dealer,Silver,7290000,4
+CAR-1075,Lexus,2015,Foreign Used (Tokunbo),88800.0,2.4,Petrol,Automatic,Abuja,Dealer,Black,7180000,11
+CAR-0026,Kia,2015,Foreign Used (Tokunbo),133300.0,1.8,Petrol,Automatic,Abuja,Dealer,Blue,3400000,11
+CAR-1053,Kia,2021,Foreign Used (Tokunbo),58900.0,3.2,Petrol,Automatic,Abuja,Dealer,Red,5100000,5
+CAR-0066,Kia,2007,Foreign Used (Tokunbo),337200.0,2.9,Petrol,Automatic,Kano,Dealer,Red,1450000,19
+CAR-0835,Hyundai,2020,Foreign Used (Tokunbo),63100.0,1.8,Petrol,Automatic,Ibadan,Dealer,Blue,5320000,6
+CAR-0160,Ford,2016,Nigerian Used,200100.0,2.6,Petrol,Automatic,Lagos,Dealer,Black,2870000,10
+CAR-0858,Hyundai,2013,Nigerian Used,185400.0,3.3,Petrol,Automatic,Lagos,Individual,Blue,2230000,13
+CAR-1299,lexus,2010,Nigerian Used,313500.0,4.0,Petrol,Automatic,Lagos,Individual,Blue,3720000,16
+CAR-1332,Hyundai,2016,Nigerian Used,80600.0,2.0,Petrol,Automatic,Lagos,Individual,White,2320000,10
+CAR-0309,Lexus,2010,Foreign Used (Tokunbo),81900.0,2.8,Petrol,Automatic,Lagos,Dealer,Grey,4450000,16
+CAR-1486,Toyota,2015,Foreign Used (Tokunbo),125000.0,2.5,Petrol,Automatic,Kano,Individual,Red,3130000,11
+CAR-0507,Lexus,2006,Nigerian Used,130200.0,3.3,Petrol,Automatic,Kano,Individual,Black,2150000,20
+CAR-1106,Mercedes-Benz,2021,Nigerian Used,59800.0,2.6,Petrol,Automatic,Lagos,Dealer,Red,10510000,5
+CAR-0857,Toyota,2013,Foreign Used (Tokunbo),297900.0,2.1,Petrol,Automatic,Lagos,Individual,Black,2310000,13
+CAR-0833,Honda,2018,Nigerian Used,68100.0,2.1,Petrol,Automatic,Abuja,Individual,Red,3990000,8
+CAR-0976,Lexus,2006,Foreign Used (Tokunbo),240400.0,3.9,Petrol,Automatic,Abuja,Individual,Silver,2920000,20
+CAR-0050,Mercedes-Benz,2024,Brand New,200.0,1.9,Diesel,Manual,Port Harcourt,Dealer,Blue,20360000,2
+CAR-1484,Toyota,2014,Nigerian Used,204700.0,2.2,Petrol,Automatic,Ibadan,Individual,Black,2080000,12
+CAR-1307,Honda,2011,Nigerian Used,245900.0,3.1,Petrol,Automatic,Lagos,Dealer,Blue,1890000,15
+CAR-1108,Honda,2013,Nigerian Used,217600.0,2.7,Petrol,Automatic,Lagos,Dealer,White,1950000,13
+CAR-0225,Lexus,2019,Nigerian Used,133100.0,3.6,Petrol,Automatic,Lagos,Dealer,Black,7650000,7
+CAR-0698,Honda,2020,Nigerian Used,47300.0,2.5,Petrol,Automatic,Ibadan,Individual,Black,3910000,6
+CAR-0936,Ford,2020,Nigerian Used,92800.0,2.6,Petrol,Automatic,Lagos,Individual,Silver,4400000,6
+CAR-0804,Toyota,2012,Foreign Used (Tokunbo),175900.0,3.9,Petrol,Automatic,Abuja,Individual,Blue,3800000,14
+CAR-1391,nissan,2011,Nigerian Used,164100.0,2.3,Petrol,Automatic,Ibadan,Dealer,Silver,1980000,15
+CAR-1122,Toyota,2011,Foreign Used (Tokunbo),40200.0,2.2,Petrol,Automatic,Lagos,Dealer,Grey,2990000,15
+CAR-1103,Lexus,2011,Nigerian Used,247500.0,3.0,Petrol,Automatic,Lagos,Individual,Black,2770000,15
+CAR-0253,Honda,2018,Nigerian Used,152600.0,2.0,Petrol,Automatic,Ibadan,Dealer,Silver,3770000,8
+CAR-0998,Toyota,2024,Brand New,200.0,2.4,Petrol,Automatic,Lagos,Dealer,Silver,11960000,2
+CAR-0659,Toyota,2020,Foreign Used (Tokunbo),48500.0,2.2,Petrol,Automatic,Lagos,Individual,Black,5860000,6
+CAR-1291,Lexus,2018,Foreign Used (Tokunbo),93700.0,3.5,Diesel,Automatic,Abuja,Individual,Silver,10690000,8
+CAR-0625,Ford,2008,Foreign Used (Tokunbo),99600.0,2.2,Petrol,Automatic,Lagos,Individual,Red,2340000,18
+CAR-0727,Kia,2007,Nigerian Used,351000.0,1.8,Petrol,Automatic,Kano,Dealer,Silver,910000,19
+CAR-0916,Nissan,2021,Foreign Used (Tokunbo),26100.0,2.6,Petrol,Automatic,Abuja,Dealer,Red,5850000,5
+CAR-1073,Honda,2006,Foreign Used (Tokunbo),244700.0,1.6,Petrol,Automatic,Kano,Dealer,White,1380000,20
+CAR-0743,lexus,2009,Foreign Used (Tokunbo),176600.0,3.1,Petrol,Automatic,Port Harcourt,Individual,Silver,3220000,17
+CAR-0186,Toyota,2006,Foreign Used (Tokunbo),125500.0,2.4,Petrol,Automatic,Lagos,Dealer,Blue,1530000,20
+CAR-0219,Kia,2022,Nigerian Used,75900.0,1.5,Petrol,Automatic,Ibadan,Dealer,Blue,4070000,4
+CAR-0114,Mercedes-Benz,2008,Foreign Used (Tokunbo),180500.0,3.4,Petrol,Automatic,Lagos,Dealer,Red,4440000,18
+CAR-1064,Lexus,2020,Nigerian Used,57500.0,2.4,Petrol,Automatic,Port Harcourt,Dealer,White,7490000,6
+CAR-0002,Honda,2019,Foreign Used (Tokunbo),106800.0,2.9,Petrol,Automatic,Lagos,Dealer,Blue,6010000,7
+CAR-0928,Honda,2018,Nigerian Used,174100.0,2.2,Petrol,Automatic,Ibadan,Dealer,Red,2960000,8
+CAR-0387,Toyota,2014,Nigerian Used,118100.0,2.1,Hybrid,Automatic,Lagos,Individual,Grey,3430000,12
+CAR-1443,Honda,2009,Foreign Used (Tokunbo),271700.0,2.5,Petrol,Automatic,Lagos,Dealer,Blue,1930000,17
+CAR-0585,Lexus,2012,Foreign Used (Tokunbo),150900.0,3.1,Petrol,Manual,Ibadan,Dealer,Grey,4290000,14
+CAR-0705,Hyundai,2011,Nigerian Used,164700.0,2.3,Petrol,Automatic,Lagos,Dealer,White,1930000,15
+CAR-1272,Lexus,2008,Nigerian Used,370600.0,2.0,Petrol,Automatic,Ibadan,Individual,Silver,1970000,18
+CAR-1263,Mercedes-Benz,2023,Brand New,100.0,2.7,Petrol,Automatic,Port Harcourt,Dealer,Blue,22430000,3
+CAR-1450,Mercedes-Benz,2015,Foreign Used (Tokunbo),146200.0,4.3,Petrol,Automatic,Kano,Individual,Red,6650000,11
+CAR-1393,Honda,2021,Foreign Used (Tokunbo),17200.0,2.4,Petrol,Manual,Lagos,Individual,Black,7310000,5
+CAR-1100,Lexus,2013,Foreign Used (Tokunbo),169400.0,2.3,Petrol,Manual,Ibadan,Individual,Red,4280000,13
+CAR-0332,Toyota,2013,Nigerian Used,234900.0,1.9,Petrol,Automatic,Lagos,Dealer,White,1810000,13
+CAR-0104,Toyota,2007,Nigerian Used,339300.0,3.3,Petrol,Manual,Port Harcourt,Dealer,Black,1130000,19
+CAR-0861,Toyota,2014,Foreign Used (Tokunbo),154000.0,2.4,Petrol,Automatic,Lagos,Dealer,Black,3490000,12
+CAR-1396,Nissan,2014,Nigerian Used,243300.0,2.5,Diesel,Automatic,Kano,Dealer,White,1870000,12
+CAR-0481,Nissan,2018,Foreign Used (Tokunbo),81200.0,3.1,Petrol,Automatic,Ibadan,Dealer,Grey,3710000,8
+CAR-1399,Nissan,2021,Foreign Used (Tokunbo),64200.0,2.1,Diesel,Automatic,Lagos,Individual,Blue,5510000,5
+CAR-0785,Kia,2017,Foreign Used (Tokunbo),79900.0,2.1,Petrol,Automatic,Ibadan,Individual,White,3990000,9
+CAR-0533,Nissan,2010,Nigerian Used,206100.0,2.6,Petrol,Automatic,Lagos,Individual,Blue,1450000,16
+CAR-0920,Lexus,2022,Nigerian Used,47000.0,3.1,Petrol,Automatic,Port Harcourt,Dealer,Grey,12980000,4
+CAR-1379,Mercedes-Benz,2019,Foreign Used (Tokunbo),98300.0,3.1,Petrol,Automatic,Lagos,Dealer,Silver,8310000,7
+CAR-1444,Honda,2008,Foreign Used (Tokunbo),-1.0,2.0,Petrol,Automatic,Port Harcourt,Dealer,Red,1520000,18
+CAR-0950,Toyota,2014,Nigerian Used,144750.0,2.8,Petrol,Manual,Lagos,Dealer,Blue,2280000,12
+CAR-0277,Honda,2016,Foreign Used (Tokunbo),66400.0,2.6,Petrol,Automatic,Lagos,Individual,Blue,5030000,10
+CAR-0383,Kia,2012,Foreign Used (Tokunbo),253000.0,2.8,Petrol,Automatic,Kano,Dealer,Blue,1720000,14
+CAR-0010,Toyota,2016,Nigerian Used,136500.0,2.3,Petrol,Automatic,Ibadan,Individual,Grey,3340000,10
+CAR-0279,Kia,2022,Foreign Used (Tokunbo),33500.0,2.7,Petrol,Automatic,Port Harcourt,Individual,Black,7070000,4
+CAR-0983,Honda,2019,Nigerian Used,105000.0,2.2,Petrol,Automatic,Lagos,Individual,Black,3250000,7
+CAR-0064,Toyota,2013,Nigerian Used,240200.0,2.0,Petrol,Automatic,Ibadan,Individual,Silver,1930000,13
+CAR-1165,Nissan,2007,Foreign Used (Tokunbo),222800.0,3.0,Petrol,Automatic,Kano,Dealer,Grey,1280000,19
+CAR-0416,Toyota,2024,Brand New,300.0,2.8,Petrol,Automatic,Lagos,Individual,Silver,14950000,2
+CAR-0605,Lexus,2019,Foreign Used (Tokunbo),79700.0,3.0,Petrol,Automatic,Lagos,Dealer,Grey,11170000,7
+CAR-0850,Ford,2014,Nigerian Used,186500.0,2.6,Petrol,Automatic,Ibadan,Dealer,Red,2560000,12
+CAR-0686,Honda,2018,Foreign Used (Tokunbo),101800.0,1.5,Petrol,Automatic,Abuja,Individual,White,4330000,8
+CAR-1361,Honda,2016,Foreign Used (Tokunbo),97200.0,2.5,Diesel,Automatic,Port Harcourt,Dealer,Silver,5230000,10
+CAR-0933,Ford,2017,Nigerian Used,111000.0,2.6,Petrol,Automatic,Lagos,Individual,Red,3460000,9
+CAR-1363,Kia,2011,Foreign Used (Tokunbo),179400.0,3.0,Petrol,Automatic,Lagos,Dealer,Silver,1870000,15
+CAR-1101,Mercedes-Benz,2013,Nigerian Used,307600.0,2.0,Petrol,Automatic,Lagos,Dealer,White,4510000,13
+CAR-0926,Kia,2021,Foreign Used (Tokunbo),42100.0,2.6,Petrol,Automatic,Lagos,Individual,Red,5260000,5
+CAR-1416,Toyota,2022,Brand New,0.0,2.1,Petrol,Automatic,Lagos,Individual,Silver,10050000,4
+CAR-1471,Hyundai,2009,Foreign Used (Tokunbo),208300.0,2.2,Petrol,Automatic,Port Harcourt,Dealer,Grey,1840000,17
+CAR-0756,Honda,2011,Foreign Used (Tokunbo),203200.0,2.4,Petrol,Automatic,Port Harcourt,Dealer,Blue,2810000,15
+CAR-0630,Toyota,2023,Brand New,200.0,2.4,Petrol,Manual,Ibadan,Dealer,Black,9830000,3
+CAR-1040,Nissan,2018,Foreign Used (Tokunbo),85100.0,3.0,Petrol,Automatic,Lagos,Dealer,Silver,4530000,8
+CAR-1057,Hyundai,2013,Nigerian Used,145500.0,2.8,Petrol,Manual,Kano,Individual,Silver,1700000,13
+CAR-1142,Kia,2018,Foreign Used (Tokunbo),99100.0,2.4,Petrol,Automatic,Port Harcourt,Dealer,Black,3600000,8
+CAR-0424,Kia,2008,Foreign Used (Tokunbo),138900.0,2.5,Petrol,Automatic,Lagos,Dealer,Silver,1870000,18
+CAR-0252,Toyota,2019,Foreign Used (Tokunbo),53700.0,2.8,Petrol,Automatic,Abuja,Dealer,Red,6110000,7
+CAR-0566,Toyota,2008,Foreign Used (Tokunbo),227100.0,2.2,Petrol,Automatic,Kano,Individual,White,1550000,18
+CAR-1216,Ford,2013,Nigerian Used,139200.0,3.9,Petrol,Automatic,Kano,Dealer,Grey,2840000,13
+CAR-1008,Mercedes-Benz,2013,Foreign Used (Tokunbo),172300.0,3.2,Diesel,Automatic,Lagos,Individual,White,5150000,13
+CAR-0296,Honda,2011,Foreign Used (Tokunbo),184200.0,1.6,Petrol,Automatic,Abuja,Dealer,Grey,2410000,15
+CAR-1344,Toyota,2023,Brand New,300.0,1.4,Petrol,Automatic,Ibadan,Individual,Grey,10860000,3
+CAR-0462,Honda,2010,Foreign Used (Tokunbo),235800.0,2.7,Diesel,Automatic,Ibadan,Individual,Silver,2090000,16
+CAR-1345,Ford,2016,Nigerian Used,199100.0,3.2,Petrol,Automatic,Kano,Dealer,Silver,2300000,10
+CAR-0011,Kia,2021,Foreign Used (Tokunbo),77600.0,3.1,Diesel,Automatic,Lagos,Dealer,Black,5960000,5
+CAR-0741,Toyota,2010,Nigerian Used,234000.0,3.1,Petrol,Automatic,Port Harcourt,Dealer,Red,1820000,16
+CAR-1438,Nissan,2010,Foreign Used (Tokunbo),141900.0,2.2,Petrol,Automatic,Lagos,Individual,Blue,1970000,16
+CAR-0172,Nissan,2008,Foreign Used (Tokunbo),208100.0,2.0,Petrol,Automatic,Ibadan,Dealer,White,1750000,18
+CAR-0184,Ford,2017,Nigerian Used,172200.0,1.4,Diesel,Automatic,Lagos,Individual,Blue,2350000,9
+CAR-0091,Hyundai,2018,Foreign Used (Tokunbo),73900.0,2.2,Petrol,Automatic,Lagos,Individual,Black,4420000,8
+CAR-1227,Ford,2008,Foreign Used (Tokunbo),127700.0,3.1,Petrol,Automatic,Ibadan,Individual,Silver,2460000,18
+CAR-0131,Nissan,2006,Foreign Used (Tokunbo),162500.0,3.2,Petrol,Automatic,Kano,Dealer,White,1590000,20
+CAR-1123,Honda,2015,Nigerian Used,132900.0,1.2,Petrol,Automatic,Lagos,Individual,White,2380000,11
+CAR-1365,Lexus,2009,Foreign Used (Tokunbo),181000.0,2.5,Petrol,Automatic,Abuja,Individual,White,3060000,17
+CAR-1328,Honda,2015,Nigerian Used,98000.0,2.5,Petrol,Automatic,Abuja,Dealer,Grey,3470000,11
+CAR-1434,Kia,2024,Brand New,100.0,3.1,Petrol,Automatic,Abuja,Dealer,Grey,11230000,2
+CAR-0165,Honda,2012,Nigerian Used,292100.0,1.5,Petrol,Manual,Lagos,Dealer,Blue,1360000,14
+CAR-1461,Honda,2010,Nigerian Used,361900.0,2.1,Hybrid,Automatic,Abuja,Individual,Silver,1460000,16
+CAR-0421,Toyota,2009,Nigerian Used,205500.0,2.7,Petrol,Automatic,Lagos,Individual,Silver,1920000,17
+CAR-0236,Nissan,2020,Nigerian Used,65600.0,2.0,Petrol,Automatic,Lagos,Individual,White,3890000,6
+CAR-0157,Honda,2017,Nigerian Used,111800.0,3.4,Petrol,Automatic,Lagos,Dealer,Silver,4820000,9
+CAR-0448,Honda,2008,Nigerian Used,348900.0,2.5,Diesel,Automatic,Port Harcourt,Individual,White,1120000,18
+CAR-0043,Lexus,2018,Nigerian Used,148500.0,3.4,Petrol,Automatic,Lagos,Dealer,Silver,6620000,8
+CAR-1069,Toyota,2008,Foreign Used (Tokunbo),140900.0,1.7,Petrol,Manual,Ibadan,Individual,Black,1790000,18
+CAR-0888,Toyota,2009,Nigerian Used,377500.0,2.9,Diesel,Automatic,Ibadan,Dealer,Red,1130000,17
+CAR-0871,Kia,2024,Brand New,144750.0,2.8,Petrol,Automatic,Ibadan,Dealer,Silver,13700000,2
+CAR-1013,Toyota,2009,Foreign Used (Tokunbo),99000.0,2.1,Petrol,Automatic,Lagos,Dealer,Grey,2750000,17
+CAR-0735,Toyota,2009,Foreign Used (Tokunbo),284500.0,1.7,Petrol,Automatic,Abuja,Dealer,Blue,2100000,17
+CAR-1144,Toyota,2019,Nigerian Used,49400.0,2.2,Diesel,Automatic,Ibadan,Dealer,Blue,3380000,7
+CAR-0780,Toyota,2006,Foreign Used (Tokunbo),198900.0,2.1,Petrol,Automatic,Lagos,Dealer,White,1330000,20
+CAR-0894,ford,2010,Nigerian Used,244900.0,3.3,Petrol,Manual,Lagos,Dealer,Black,1700000,16
+CAR-0206,Lexus,2018,Nigerian Used,104600.0,2.7,Hybrid,Automatic,Lagos,Dealer,Red,5570000,8
+CAR-0661,Ford,2010,Nigerian Used,329200.0,1.9,Petrol,Automatic,Lagos,Individual,Grey,1450000,16
+CAR-0679,Toyota,2011,Foreign Used (Tokunbo),144900.0,2.1,Petrol,Automatic,Port Harcourt,Individual,Grey,1890000,15
+CAR-0573,Nissan,2015,Foreign Used (Tokunbo),124400.0,2.0,Petrol,Automatic,Kano,Individual,Black,3450000,11
+CAR-0673,Ford,2008,Nigerian Used,392800.0,2.5,Petrol,Automatic,Lagos,Individual,Blue,1160000,18
+CAR-0685,Honda,2022,Nigerian Used,24600.0,2.2,Petrol,Automatic,Port Harcourt,Individual,Silver,6380000,4
+CAR-0085,Ford,2011,Nigerian Used,306400.0,1.8,Petrol,Automatic,Port Harcourt,Individual,Grey,1320000,15
+CAR-1200,Toyota,2021,Nigerian Used,70600.0,2.2,Petrol,Automatic,Port Harcourt,Dealer,Red,4180000,5
+CAR-1489,Toyota,2006,Nigerian Used,278000.0,2.3,Petrol,Automatic,Ibadan,Individual,Black,1100000,20
+CAR-0108,Toyota,2021,Foreign Used (Tokunbo),57600.0,2.6,Petrol,Automatic,Lagos,Dealer,Blue,7650000,5
+CAR-0707,Toyota,2017,Nigerian Used,134200.0,2.8,Petrol,Automatic,Ibadan,Dealer,Red,4620000,9
+CAR-0249,Toyota,2017,Nigerian Used,86500.0,2.7,Petrol,Automatic,Ibadan,Dealer,Red,3260000,9
+CAR-0543,Kia,2015,Nigerian Used,190900.0,2.3,Petrol,Automatic,Kano,Individual,Grey,1880000,11
+CAR-1042,Nissan,2015,Nigerian Used,236300.0,1.7,Diesel,Automatic,Kano,Dealer,Black,1870000,11
+CAR-0174,Toyota,2017,Nigerian Used,144750.0,1.7,Petrol,Manual,Kano,Dealer,White,3200000,9
+CAR-0300,Honda,2020,Foreign Used (Tokunbo),47800.0,3.2,Petrol,Automatic,Ibadan,Individual,White,5390000,6
+CAR-1217,Honda,2019,Nigerian Used,5000.0,3.0,Petrol,Automatic,Kano,Dealer,Blue,5600000,7
+CAR-0099,Nissan,2017,Nigerian Used,93600.0,2.9,Petrol,Automatic,Abuja,Dealer,White,5120000,9
+CAR-0406,Toyota,2019,Nigerian Used,156400.0,1.9,Petrol,Automatic,Lagos,Dealer,Red,4720000,7
+CAR-1201,HONDA,2015,Nigerian Used,246100.0,3.0,Petrol,Automatic,Kano,Dealer,Blue,2620000,11
+CAR-0156,Nissan,2013,Nigerian Used,246300.0,3.1,Petrol,Automatic,Port Harcourt,Individual,Blue,2320000,13
+CAR-0324,Honda,2006,Foreign Used (Tokunbo),241700.0,2.4,Petrol,Automatic,Port Harcourt,Dealer,White,1200000,20
+CAR-0266,Nissan,2017,Foreign Used (Tokunbo),72600.0,1.3,Petrol,Automatic,Abuja,Dealer,Black,3250000,9
+CAR-0962,Lexus,2007,Foreign Used (Tokunbo),128600.0,3.4,Petrol,Automatic,Port Harcourt,Dealer,Silver,3410000,19
+CAR-1400,Mercedes-Benz,2009,Foreign Used (Tokunbo),144750.0,3.8,Petrol,Automatic,Ibadan,Individual,Grey,3510000,17
+CAR-0183,Toyota,2010,Nigerian Used,242800.0,2.4,Petrol,Automatic,Ibadan,Individual,Grey,1460000,16
+CAR-0989,Honda,2022,Brand New,144750.0,2.5,Diesel,Automatic,Port Harcourt,Dealer,Blue,10390000,4
+CAR-0639,Lexus,2018,Nigerian Used,191900.0,2.5,Petrol,Automatic,Port Harcourt,Dealer,White,5940000,8
+CAR-0963,Kia,2018,Nigerian Used,144750.0,2.2,Petrol,Automatic,Kano,Dealer,White,2670000,8
+CAR-0758,Ford,2014,Nigerian Used,230000.0,2.8,Diesel,Manual,Abuja,Dealer,White,2070000,12
+CAR-1356,Mercedes-Benz,2006,Nigerian Used,348100.0,2.1,Petrol,Manual,Ibadan,Dealer,Red,2050000,20
+CAR-1348,Toyota,2015,Foreign Used (Tokunbo),159700.0,2.3,Petrol,Manual,Abuja,Dealer,Blue,3450000,11
+CAR-0592,Toyota,2020,Foreign Used (Tokunbo),69200.0,3.1,Petrol,Automatic,Lagos,Dealer,Blue,6890000,6
+CAR-0602,Kia,2008,Foreign Used (Tokunbo),133000.0,2.8,Petrol,Automatic,Abuja,Dealer,White,1870000,18
+CAR-0606,Ford,2013,Nigerian Used,127400.0,2.2,Petrol,Manual,Ibadan,Dealer,Black,2090000,13
+CAR-0234,Ford,2020,Nigerian Used,54100.0,1.8,Petrol,Automatic,Lagos,Dealer,White,4340000,6
+CAR-1302,Toyota,2010,Nigerian Used,184900.0,3.4,Petrol,Automatic,Lagos,Individual,Silver,1970000,16
+CAR-0931,Toyota,2019,Nigerian Used,97000.0,2.1,Petrol,Automatic,Abuja,Individual,Silver,4120000,7
+CAR-0442,mercedes-benz,2008,Foreign Used (Tokunbo),208400.0,3.4,Diesel,Automatic,Abuja,Individual,Grey,3800000,18
+CAR-1318,Toyota,2023,Brand New,0.0,2.5,Petrol,Automatic,Port Harcourt,Dealer,Black,13690000,3
+CAR-1457,Mercedes-Benz,2009,Foreign Used (Tokunbo),282500.0,3.5,Petrol,Automatic,Lagos,Dealer,Red,3830000,17
+CAR-0924,Lexus,2006,Nigerian Used,400000.0,2.9,Diesel,Automatic,Lagos,Individual,White,1790000,20
+CAR-0808,Toyota,2016,Foreign Used (Tokunbo),99900.0,1.7,Petrol,Automatic,Lagos,Dealer,Red,4320000,10
+CAR-0992,Toyota,2022,Brand New,-1.0,2.5,Petrol,Automatic,Lagos,Dealer,Black,13750000,4
+CAR-1294,Toyota,2006,Nigerian Used,395100.0,2.4,Hybrid,Automatic,Lagos,Dealer,White,1180000,20
+CAR-0463,Lexus,2007,Foreign Used (Tokunbo),161200.0,3.2,Petrol,Manual,Kano,Dealer,Silver,2830000,19
+CAR-0943,Ford,2017,Nigerian Used,204000.0,2.6,Petrol,Automatic,Abuja,Dealer,Black,3000000,9
+CAR-1440,Mercedes-Benz,2020,Foreign Used (Tokunbo),95000.0,3.1,Petrol,Automatic,Lagos,Individual,Blue,10030000,6
+CAR-0665,Nissan,2006,Foreign Used (Tokunbo),115400.0,2.5,Petrol,Automatic,Abuja,Dealer,Blue,2000000,20
+CAR-1180,Honda,2011,Foreign Used (Tokunbo),111200.0,3.4,Petrol,Automatic,Kano,Dealer,Silver,3640000,15
+CAR-1134,Lexus,2007,Foreign Used (Tokunbo),288200.0,3.0,Petrol,Automatic,Lagos,Dealer,Blue,2750000,19
+CAR-0398,Honda,2023,Brand New,300.0,1.5,Petrol,Automatic,Lagos,Individual,Silver,8620000,3
+CAR-0478,Toyota,2024,Brand New,100.0,2.3,Petrol,Automatic,Lagos,Dealer,Red,13820000,2
+CAR-1482,MERCEDES-BENZ,2015,Foreign Used (Tokunbo),95600.0,3.9,Petrol,Automatic,Kano,Dealer,Blue,6900000,11
+CAR-1163,Toyota,2008,Nigerian Used,272000.0,2.9,Petrol,Automatic,Ibadan,Dealer,Blue,1740000,18
+CAR-1174,Ford,2017,Foreign Used (Tokunbo),150700.0,1.8,Petrol,Automatic,Lagos,Dealer,Black,3250000,9
+CAR-1221,Nissan,2015,Foreign Used (Tokunbo),142000.0,2.0,Diesel,Automatic,Lagos,Dealer,White,2760000,11
+CAR-0031,Toyota,2016,Nigerian Used,166600.0,1.7,Diesel,Automatic,Kano,Individual,Blue,3030000,10
+CAR-0078,Nissan,2016,Nigerian Used,205000.0,2.6,Petrol,Automatic,Ibadan,Individual,Black,2660000,10
+CAR-1384,Honda,2006,Foreign Used (Tokunbo),250500.0,2.7,Petrol,Automatic,Port Harcourt,Dealer,Silver,1580000,20
+CAR-1394,Kia,2015,Nigerian Used,142600.0,2.6,Petrol,Automatic,Lagos,Dealer,Silver,1960000,11
+CAR-0767,Honda,2014,Nigerian Used,185400.0,2.3,Petrol,Automatic,Abuja,Dealer,Red,2580000,12
+CAR-1405,Nissan,2012,Foreign Used (Tokunbo),151000.0,2.5,Petrol,Automatic,Kano,Individual,Red,2440000,14
+CAR-1225,Nissan,2008,Foreign Used (Tokunbo),217400.0,2.4,Diesel,Automatic,Port Harcourt,Dealer,Black,1710000,18
+CAR-0806,Honda,2011,Foreign Used (Tokunbo),157900.0,2.4,Petrol,Automatic,Port Harcourt,Dealer,Red,2240000,15
+CAR-1308,Ford,2011,Nigerian Used,261400.0,2.5,Diesel,Automatic,Abuja,Dealer,Blue,1650000,15
+CAR-0155,Hyundai,2018,Foreign Used (Tokunbo),84900.0,2.7,Diesel,Automatic,Port Harcourt,Dealer,Blue,4400000,8
+CAR-1306,Hyundai,2022,Foreign Used (Tokunbo),45900.0,2.7,Petrol,Automatic,Lagos,Dealer,Blue,7590000,4
+CAR-1465,Ford,2009,Nigerian Used,294300.0,1.2,Petrol,Automatic,Port Harcourt,Dealer,Blue,1130000,17
+CAR-0511,Toyota,2017,Nigerian Used,144750.0,2.2,Petrol,Automatic,Lagos,Dealer,Blue,3100000,9
+CAR-1449,Hyundai,2008,Nigerian Used,280200.0,1.2,Diesel,Automatic,Port Harcourt,Dealer,Grey,930000,18
+CAR-1058,Nissan,2021,Nigerian Used,56000.0,2.8,Diesel,Manual,Port Harcourt,Individual,Red,3330000,5
+CAR-0587,Nissan,2021,Nigerian Used,76800.0,2.5,Petrol,Automatic,Kano,Dealer,Grey,4540000,5
+CAR-0335,Nissan,2009,Foreign Used (Tokunbo),233200.0,2.3,Petrol,Automatic,Abuja,Dealer,Blue,2250000,17
+CAR-0878,Toyota,2010,Foreign Used (Tokunbo),130700.0,2.4,Petrol,Automatic,Lagos,Dealer,Red,2700000,16
+CAR-1170,Hyundai,2020,Foreign Used (Tokunbo),62500.0,2.6,Petrol,Automatic,Kano,Dealer,White,4950000,6
+CAR-0255,Toyota,2012,Foreign Used (Tokunbo),71400.0,2.9,Diesel,Manual,Lagos,Dealer,Black,3220000,14
+CAR-0333,Mercedes-Benz,2009,Foreign Used (Tokunbo),145500.0,2.8,Petrol,Automatic,Kano,Dealer,White,4180000,17
+CAR-1212,Toyota,2020,Foreign Used (Tokunbo),58800.0,1.8,Petrol,Automatic,Kano,Dealer,Silver,5890000,6
+CAR-0018,Honda,2018,Nigerian Used,129800.0,2.7,Petrol,Automatic,Lagos,Individual,Black,4660000,8
+CAR-0621,Lexus,2024,Brand New,300.0,3.8,Diesel,Automatic,Abuja,Individual,Red,23570000,2
+CAR-0844,Nissan,2014,Nigerian Used,210900.0,1.8,Petrol,Manual,Port Harcourt,Dealer,Black,1640000,12
+CAR-0057,Nissan,2006,Foreign Used (Tokunbo),313100.0,2.3,Petrol,Automatic,Lagos,Individual,Grey,1050000,20
+CAR-0102,Kia,2021,Foreign Used (Tokunbo),62900.0,2.1,Petrol,Automatic,Lagos,Dealer,Blue,5170000,5
+CAR-0063,Toyota,2020,Foreign Used (Tokunbo),57200.0,3.2,Petrol,Automatic,Lagos,Dealer,Black,8650000,6
+CAR-1160,Nissan,2017,Foreign Used (Tokunbo),107400.0,2.9,Petrol,Manual,Ibadan,Dealer,White,3000000,9
+CAR-0538,Mercedes-Benz,2006,Nigerian Used,372400.0,2.2,Hybrid,Automatic,Abuja,Individual,Grey,1660000,20
+CAR-1329,Toyota,2008,Foreign Used (Tokunbo),336900.0,2.0,Petrol,Automatic,Lagos,Individual,Grey,1330000,18
+CAR-0394,Toyota,2007,Foreign Used (Tokunbo),124400.0,2.0,Petrol,Manual,Abuja,Dealer,Black,1910000,19
+CAR-1316,Honda,2016,Foreign Used (Tokunbo),127100.0,1.5,Diesel,Automatic,Kano,Individual,Blue,3520000,10
+CAR-0485,Toyota,2007,Foreign Used (Tokunbo),163000.0,2.6,Petrol,Automatic,Lagos,Individual,Black,1570000,19
+CAR-0571,Toyota,2007,Nigerian Used,345000.0,3.1,Petrol,Manual,Port Harcourt,Individual,Blue,870000,19
+CAR-0399,Nissan,2016,Foreign Used (Tokunbo),145800.0,2.9,Diesel,Automatic,Lagos,Individual,Black,3470000,10
+CAR-0930,Hyundai,2013,Foreign Used (Tokunbo),163400.0,1.2,Petrol,Automatic,Lagos,Dealer,Silver,2550000,13
+CAR-1309,Lexus,2008,Foreign Used (Tokunbo),206600.0,3.7,Petrol,Automatic,Kano,Individual,Grey,3350000,18
+CAR-1107,Nissan,2019,Foreign Used (Tokunbo),88900.0,1.4,Petrol,Automatic,Abuja,Dealer,Red,3820000,7
+CAR-1094,Honda,2021,Nigerian Used,144750.0,2.1,Petrol,Automatic,Lagos,Dealer,Blue,5050000,5
+CAR-0793,Toyota,2007,Foreign Used (Tokunbo),144750.0,2.0,Petrol,Automatic,Kano,Dealer,White,1250000,19
+CAR-0381,Toyota,2011,Foreign Used (Tokunbo),285700.0,2.0,Petrol,Automatic,Lagos,Individual,Grey,1900000,15
+CAR-0087,Toyota,2008,Foreign Used (Tokunbo),154300.0,1.4,Petrol,Automatic,Lagos,Dealer,Black,2000000,18
+CAR-0812,Lexus,2018,Nigerian Used,165000.0,2.9,Petrol,Automatic,Ibadan,Dealer,Silver,5200000,8
+CAR-1487,Hyundai,2006,Foreign Used (Tokunbo),119300.0,2.5,Petrol,Automatic,Port Harcourt,Dealer,White,1440000,20
+CAR-1493,Toyota,2008,Foreign Used (Tokunbo),176700.0,1.5,Petrol,Automatic,Abuja,Individual,Silver,1590000,18
+CAR-1218,Toyota,2013,Nigerian Used,204400.0,2.3,Diesel,Automatic,Ibadan,Dealer,Red,2260000,13
+CAR-0765,Toyota,2022,Brand New,200.0,1.5,Petrol,Automatic,Port Harcourt,Dealer,Black,10720000,4
+CAR-0385,Kia,2007,Foreign Used (Tokunbo),216300.0,2.5,Petrol,Automatic,Lagos,Dealer,Silver,1490000,19
+CAR-0900,Toyota,2022,Nigerian Used,57100.0,2.3,Petrol,Automatic,Lagos,Dealer,Black,6100000,4
+CAR-0397,Toyota,2021,Nigerian Used,62700.0,2.8,Petrol,Automatic,Ibadan,Dealer,Black,6510000,5
+CAR-1279,Kia,2006,Foreign Used (Tokunbo),263100.0,2.4,Petrol,Automatic,Ibadan,Dealer,Red,1320000,20
+CAR-0784,Kia,2006,Foreign Used (Tokunbo),335200.0,2.4,Diesel,Automatic,Kano,Dealer,White,1530000,20
+CAR-1141,Toyota,2021,Foreign Used (Tokunbo),43500.0,3.2,Petrol,Automatic,Ibadan,Dealer,Red,6060000,5
+CAR-0244,Hyundai,2021,Nigerian Used,67100.0,3.3,Petrol,Automatic,Lagos,Dealer,Grey,5660000,5
+CAR-1189,NISSAN,2011,Nigerian Used,205400.0,1.9,Petrol,Automatic,Abuja,Individual,Red,1530000,15
+CAR-0493,Hyundai,2009,Foreign Used (Tokunbo),144750.0,1.7,Diesel,Automatic,Lagos,Individual,Red,1530000,17
+CAR-1349,Toyota,2014,Nigerian Used,207500.0,2.0,Petrol,Automatic,Abuja,Individual,White,2380000,12
+CAR-0683,Mercedes-Benz,2022,Foreign Used (Tokunbo),42400.0,3.9,Petrol,Automatic,Lagos,Dealer,Silver,18560000,4
+CAR-0971,Lexus,2017,Nigerian Used,105000.0,3.3,Petrol,Automatic,Port Harcourt,Dealer,Silver,5780000,9
+CAR-1077,Hyundai,2017,Nigerian Used,119400.0,1.9,Petrol,Automatic,Abuja,Dealer,Grey,3200000,9
+CAR-0095,Honda,2009,Nigerian Used,268300.0,2.9,Petrol,Automatic,Abuja,Individual,Silver,1350000,17
+CAR-0217,Nissan,2015,Nigerian Used,205000.0,2.1,Petrol,Automatic,Lagos,Dealer,Silver,2660000,11
+CAR-0551,Toyota,2006,Nigerian Used,386000.0,2.0,Diesel,Automatic,Port Harcourt,Individual,Silver,850000,20
+CAR-1454,Lexus,2006,Nigerian Used,376700.0,3.3,Petrol,Automatic,Lagos,Individual,Black,1880000,20
+CAR-0860,Nissan,2013,Foreign Used (Tokunbo),160500.0,2.4,Diesel,Automatic,Abuja,Dealer,White,3590000,13
+CAR-1208,Toyota,2016,Nigerian Used,192800.0,3.8,Petrol,Automatic,Port Harcourt,Individual,Red,4130000,10
+CAR-0772,Kia,2012,Foreign Used (Tokunbo),203200.0,3.1,Petrol,Automatic,Ibadan,Dealer,White,2250000,14
+CAR-0182,Kia,2015,Foreign Used (Tokunbo),144750.0,2.0,Hybrid,Automatic,Abuja,Dealer,White,3790000,11
+CAR-0327,Nissan,2017,Foreign Used (Tokunbo),118700.0,2.5,Petrol,Automatic,Lagos,Individual,White,3930000,9
+CAR-0377,Nissan,2013,Nigerian Used,259400.0,1.8,Petrol,Automatic,Lagos,Dealer,White,2080000,13
+CAR-0555,Nissan,2006,Nigerian Used,308600.0,2.9,Petrol,Automatic,Ibadan,Dealer,Black,1080000,20
+CAR-0620,Kia,2021,Foreign Used (Tokunbo),59900.0,2.3,Petrol,Automatic,Lagos,Individual,Red,5290000,5
+CAR-0415,Toyota,2022,Nigerian Used,46500.0,1.2,Petrol,Automatic,Lagos,Dealer,Red,4980000,4
+CAR-0068,Hyundai,2008,Foreign Used (Tokunbo),168900.0,1.8,Petrol,Manual,Abuja,Individual,Black,1490000,18
+CAR-0638,Toyota,2015,Nigerian Used,222500.0,2.5,Petrol,Automatic,Abuja,Individual,Blue,3050000,11
+CAR-0330,Hyundai,2008,Foreign Used (Tokunbo),147200.0,1.9,Diesel,Automatic,Lagos,Dealer,Blue,1400000,18
+CAR-0272,Toyota,2011,Foreign Used (Tokunbo),187500.0,2.9,Petrol,Automatic,Ibadan,Dealer,Red,3230000,15
+CAR-0728,Honda,2016,Foreign Used (Tokunbo),180000.0,2.7,Petrol,Automatic,Lagos,Dealer,Blue,3720000,10
+CAR-0250,Hyundai,2008,Nigerian Used,241000.0,2.7,Diesel,Automatic,Lagos,Dealer,White,1260000,18
+CAR-0691,Honda,2018,Foreign Used (Tokunbo),103100.0,3.4,Petrol,Manual,Lagos,Individual,Silver,4920000,8
+CAR-0287,Mercedes-Benz,2023,Brand New,200.0,2.6,Petrol,Automatic,Abuja,Individual,Silver,24460000,3
+CAR-0204,Hyundai,2006,Foreign Used (Tokunbo),258500.0,2.5,Petrol,Automatic,Ibadan,Dealer,Grey,1270000,20
+CAR-0597,Ford,2017,Foreign Used (Tokunbo),83000.0,2.4,Petrol,Automatic,Port Harcourt,Dealer,Silver,4100000,9
+CAR-0541,Toyota,2017,Nigerian Used,144750.0,3.2,Petrol,Automatic,Kano,Individual,White,3210000,9
+CAR-0368,Nissan,2011,Foreign Used (Tokunbo),214100.0,3.0,Petrol,Automatic,Port Harcourt,Individual,Blue,2420000,15
+CAR-0453,Nissan,2017,Nigerian Used,131700.0,1.6,Diesel,Automatic,Abuja,Dealer,Blue,2800000,9
+CAR-1012,Nissan,2019,Foreign Used (Tokunbo),57700.0,2.5,Petrol,Automatic,Abuja,Dealer,Grey,6000000,7
+CAR-0201,Honda,2016,Nigerian Used,195700.0,2.7,Petrol,Automatic,Lagos,Individual,White,3350000,10
+CAR-0822,Toyota,2018,Foreign Used (Tokunbo),118100.0,1.5,Petrol,Automatic,Ibadan,Individual,White,4320000,8
+CAR-0947,Toyota,2006,Nigerian Used,246400.0,1.8,Petrol,Automatic,Port Harcourt,Dealer,Black,1410000,20
+CAR-0613,Hyundai,2011,Foreign Used (Tokunbo),194000.0,2.5,Petrol,Automatic,Lagos,Dealer,Silver,2330000,15
+CAR-1076,Toyota,2020,Nigerian Used,83100.0,1.7,Petrol,Automatic,Kano,Dealer,Red,4080000,6
+CAR-0509,Honda,2017,Foreign Used (Tokunbo),100400.0,2.2,Petrol,Automatic,Port Harcourt,Individual,Grey,3570000,9
+CAR-0372,Hyundai,2009,Nigerian Used,359600.0,2.5,Diesel,Manual,Lagos,Individual,Blue,1110000,17
+CAR-0153,Toyota,2021,Nigerian Used,98200.0,1.2,Petrol,Automatic,Ibadan,Individual,Silver,3870000,5
+CAR-1116,Toyota,2015,Foreign Used (Tokunbo),157400.0,1.8,Petrol,Automatic,Abuja,Dealer,Silver,2810000,11
+CAR-0798,Toyota,2015,Foreign Used (Tokunbo),144600.0,3.6,Petrol,Automatic,Lagos,Dealer,Silver,4540000,11
+CAR-1003,Toyota,2013,Foreign Used (Tokunbo),194200.0,2.2,Petrol,Automatic,Lagos,Dealer,Red,2960000,13
+CAR-0914,Ford,2019,Nigerian Used,130200.0,2.2,Hybrid,Automatic,Ibadan,Dealer,Blue,3220000,7
+CAR-1177,Toyota,2015,Foreign Used (Tokunbo),172500.0,3.5,Petrol,Automatic,Lagos,Dealer,Grey,3390000,11
+CAR-0940,Toyota,2012,Foreign Used (Tokunbo),154400.0,2.9,Petrol,Automatic,Abuja,Individual,White,2310000,14
+CAR-1285,Hyundai,2012,Foreign Used (Tokunbo),183400.0,2.0,Petrol,Automatic,Port Harcourt,Individual,Silver,2340000,14
+CAR-0069,Toyota,2017,Nigerian Used,127900.0,2.3,Petrol,Automatic,Port Harcourt,Dealer,Blue,3440000,9
+CAR-0558,HYUNDAI,2021,Nigerian Used,78600.0,2.3,Petrol,Automatic,Lagos,Dealer,White,5070000,5
+CAR-0666,Ford,2006,Nigerian Used,360400.0,2.7,Petrol,Automatic,Ibadan,Individual,Blue,980000,20
+CAR-0899,Toyota,2020,Nigerian Used,91800.0,2.3,Petrol,Automatic,Lagos,Individual,Silver,4970000,6
+CAR-1369,Hyundai,2017,Foreign Used (Tokunbo),97100.0,1.9,Petrol,Automatic,Port Harcourt,Dealer,Black,3240000,9
+CAR-0836,honda,2007,Foreign Used (Tokunbo),103700.0,1.7,Petrol,Automatic,Kano,Dealer,Blue,1500000,19
+CAR-0417,Ford,2006,Foreign Used (Tokunbo),185000.0,3.0,Petrol,Automatic,Kano,Individual,White,1940000,20
+CAR-1026,Toyota,2018,Nigerian Used,128900.0,2.2,Petrol,Automatic,Lagos,Individual,Black,3700000,8
+CAR-0557,Honda,2019,Nigerian Used,138600.0,1.9,Petrol,Automatic,Lagos,Dealer,Silver,3850000,7
+CAR-1350,Mercedes-Benz,2019,Foreign Used (Tokunbo),73200.0,3.7,Petrol,Manual,Kano,Dealer,Red,9940000,7
+CAR-0443,Hyundai,2016,Nigerian Used,72000.0,2.6,Petrol,Automatic,Lagos,Dealer,Blue,3630000,10
+CAR-1115,Lexus,2021,Nigerian Used,90700.0,2.8,Petrol,Automatic,Port Harcourt,Individual,Silver,7910000,5
+CAR-0731,Nissan,2012,Nigerian Used,230700.0,2.0,Petrol,Manual,Ibadan,Dealer,Grey,1600000,14
+CAR-0957,Ford,2012,Nigerian Used,210400.0,1.5,Petrol,Automatic,Ibadan,Dealer,Blue,1810000,14
+CAR-1303,Lexus,2022,Foreign Used (Tokunbo),40600.0,3.3,Petrol,Automatic,Abuja,Individual,Silver,12570000,4
+CAR-1281,Nissan,2016,Foreign Used (Tokunbo),90100.0,1.7,Petrol,Automatic,Lagos,Dealer,Blue,2910000,10
+CAR-1092,Hyundai,2011,Nigerian Used,220300.0,3.0,Petrol,Automatic,Lagos,Dealer,Red,1780000,15
+CAR-0535,Toyota,2020,Foreign Used (Tokunbo),26700.0,2.6,Petrol,Automatic,Ibadan,Dealer,Blue,7020000,6
+CAR-1370,Lexus,2013,Nigerian Used,185900.0,3.3,Hybrid,Automatic,Port Harcourt,Individual,Red,4180000,13
+CAR-1374,Hyundai,2022,Brand New,0.0,1.7,Petrol,Automatic,Lagos,Dealer,Grey,7440000,4
+CAR-0996,Honda,2006,Foreign Used (Tokunbo),216700.0,2.8,Petrol,Automatic,Ibadan,Individual,Blue,1530000,20
+CAR-1065,Toyota,2014,Foreign Used (Tokunbo),152300.0,2.4,Petrol,Manual,Lagos,Dealer,Black,3080000,12
+CAR-0289,Lexus,2008,Foreign Used (Tokunbo),251700.0,2.0,Petrol,Automatic,Lagos,Dealer,Grey,3590000,18
+CAR-1287,Toyota,2015,Foreign Used (Tokunbo),144750.0,2.1,Diesel,Automatic,Kano,Dealer,Black,3050000,11
+CAR-0472,Nissan,2012,Foreign Used (Tokunbo),168500.0,2.5,Petrol,Automatic,Abuja,Individual,Black,2590000,14
+CAR-1016,Nissan,2020,Nigerian Used,124300.0,2.9,Petrol,Automatic,Port Harcourt,Individual,Blue,4380000,6
+CAR-0664,Nissan,2020,Foreign Used (Tokunbo),82600.0,3.4,Petrol,Automatic,Lagos,Individual,Red,6670000,6
+CAR-1156,Hyundai,2017,Nigerian Used,137700.0,1.7,Petrol,Automatic,Port Harcourt,Individual,Blue,2910000,9
+CAR-0656,Toyota,2021,Nigerian Used,51200.0,3.2,Petrol,Manual,Abuja,Dealer,White,5810000,5
+CAR-0016,Mercedes-Benz,2006,Foreign Used (Tokunbo),208400.0,3.3,Petrol,Automatic,Ibadan,Individual,Silver,2540000,20
+CAR-0247,Honda,2018,Foreign Used (Tokunbo),111800.0,2.1,Petrol,Automatic,Port Harcourt,Individual,Red,4730000,8
+CAR-0175,Kia,2012,Foreign Used (Tokunbo),147800.0,2.1,Petrol,Automatic,Lagos,Dealer,White,2260000,14
+CAR-0096,Honda,2024,Brand New,200.0,1.9,Petrol,Automatic,Kano,Individual,Grey,10880000,2
+CAR-1390,Toyota,2023,Brand New,200.0,3.2,Petrol,Automatic,Ibadan,Individual,Red,14730000,3
+CAR-0070,Lexus,2014,Nigerian Used,177400.0,2.9,Petrol,Automatic,Lagos,Individual,Blue,4240000,12
+CAR-0163,Toyota,2007,Foreign Used (Tokunbo),199700.0,2.2,Petrol,Automatic,Lagos,Dealer,Grey,1750000,19
+CAR-0821,Ford,2012,Foreign Used (Tokunbo),150900.0,1.6,Petrol,Automatic,Abuja,Dealer,Grey,1810000,14
+CAR-0260,Kia,2019,Foreign Used (Tokunbo),33400.0,3.1,Petrol,Automatic,Ibadan,Individual,Blue,4530000,7
+CAR-0922,Kia,2017,Foreign Used (Tokunbo),134500.0,2.5,Petrol,Automatic,Abuja,Individual,Red,4330000,9
+CAR-1105,Toyota,2012,Nigerian Used,378400.0,3.2,Petrol,Automatic,Abuja,Individual,Grey,1750000,14
+CAR-0176,Honda,2012,Foreign Used (Tokunbo),168100.0,2.4,Petrol,Automatic,Ibadan,Dealer,Silver,2620000,14
+CAR-0049,Toyota,2007,Foreign Used (Tokunbo),227300.0,2.2,Diesel,Automatic,Lagos,Individual,White,1470000,19
+CAR-1331,Ford,2007,Foreign Used (Tokunbo),195500.0,1.6,Petrol,Automatic,Abuja,Individual,White,1570000,19
+CAR-0846,Hyundai,2015,Foreign Used (Tokunbo),150400.0,2.5,Petrol,Automatic,Lagos,Dealer,Black,3190000,11
+CAR-0753,NISSAN,2012,Nigerian Used,178400.0,2.1,Petrol,Manual,Port Harcourt,Dealer,Black,1560000,14
+CAR-0830,Nissan,2013,Foreign Used (Tokunbo),152300.0,2.3,Petrol,Automatic,Abuja,Dealer,Silver,3340000,13
+CAR-1027,Toyota,2017,Nigerian Used,106500.0,1.6,Petrol,Automatic,Ibadan,Dealer,Red,2720000,9
+CAR-1246,Nissan,2008,Foreign Used (Tokunbo),170900.0,2.9,Petrol,Automatic,Lagos,Individual,Silver,1820000,18
+CAR-1196,Lexus,2020,Nigerian Used,92100.0,3.4,Petrol,Automatic,Port Harcourt,Individual,White,9880000,6
+CAR-1164,Mercedes-Benz,2011,Foreign Used (Tokunbo),206600.0,2.3,Petrol,Automatic,Lagos,Dealer,Red,3940000,15
+CAR-1195,TOYOTA,2006,Foreign Used (Tokunbo),236500.0,3.7,Petrol,Automatic,Ibadan,Dealer,Red,2490000,20
+CAR-1409,Toyota,2022,Nigerian Used,37400.0,2.8,Petrol,Automatic,Lagos,Dealer,Black,6800000,4
+CAR-1274,Lexus,2023,Brand New,0.0,3.7,Petrol,Automatic,Abuja,Dealer,Black,21620000,3
+CAR-0884,Honda,2015,Nigerian Used,219500.0,1.7,Petrol,Automatic,Lagos,Dealer,Silver,2580000,11
+CAR-0937,Toyota,2013,Foreign Used (Tokunbo),125700.0,3.3,Petrol,Automatic,Port Harcourt,Dealer,Blue,4050000,13
+CAR-0039,Hyundai,2009,Nigerian Used,294600.0,1.9,Petrol,Automatic,Lagos,Individual,Black,1210000,17
+CAR-0113,Hyundai,2008,Foreign Used (Tokunbo),214800.0,1.3,Diesel,Automatic,Ibadan,Individual,Blue,1100000,18
+CAR-0632,Hyundai,2010,Nigerian Used,265900.0,2.8,Petrol,Automatic,Abuja,Dealer,Grey,1660000,16
+CAR-0568,Toyota,2007,Foreign Used (Tokunbo),175500.0,2.6,Petrol,Automatic,Port Harcourt,Dealer,White,1530000,19
+CAR-1456,Hyundai,2013,Nigerian Used,206900.0,3.1,Petrol,Automatic,Lagos,Individual,Grey,2660000,13
+CAR-1006,Nissan,2012,Foreign Used (Tokunbo),261300.0,3.0,Petrol,Automatic,Ibadan,Individual,Silver,2050000,14
+CAR-0116,Honda,2018,Nigerian Used,108900.0,2.2,Petrol,Automatic,Lagos,Individual,Silver,3480000,8
+CAR-0898,Kia,2012,Nigerian Used,190100.0,2.7,Petrol,Automatic,Lagos,Dealer,Silver,1410000,14
+CAR-0702,Toyota,2009,Foreign Used (Tokunbo),181700.0,2.3,Hybrid,Automatic,Lagos,Dealer,Silver,2020000,17
+CAR-0956,Toyota,2020,Foreign Used (Tokunbo),61900.0,2.5,Petrol,Automatic,Abuja,Dealer,Silver,5940000,6
+CAR-0982,Toyota,2011,Foreign Used (Tokunbo),154100.0,2.2,Diesel,Automatic,Ibadan,Individual,White,2140000,15
+CAR-0170,Toyota,2021,Nigerian Used,95900.0,1.8,Petrol,Automatic,Port Harcourt,Dealer,White,5410000,5
+CAR-0820,Toyota,2010,Nigerian Used,209100.0,2.4,Petrol,Automatic,Ibadan,Individual,Blue,1540000,16
+CAR-0273,Toyota,2015,Foreign Used (Tokunbo),113000.0,1.8,Hybrid,Automatic,Kano,Individual,Silver,3920000,11
+CAR-0990,Lexus,2017,Foreign Used (Tokunbo),52400.0,3.2,Petrol,Automatic,Ibadan,Dealer,Blue,8440000,9
+CAR-0054,Kia,2019,Nigerian Used,113700.0,1.7,Petrol,Automatic,Ibadan,Dealer,Grey,2990000,7
+CAR-1420,Toyota,2015,Foreign Used (Tokunbo),133800.0,1.7,Petrol,Automatic,Lagos,Individual,Blue,2890000,11
+CAR-1470,Honda,2008,Foreign Used (Tokunbo),96400.0,3.0,Petrol,Automatic,Ibadan,Dealer,Black,1860000,18
+CAR-1190,Toyota,2020,Nigerian Used,61700.0,2.0,Petrol,Automatic,Ibadan,Dealer,Grey,5390000,6
+CAR-0604,Nissan,2021,Foreign Used (Tokunbo),76800.0,2.4,Petrol,Automatic,Kano,Individual,Red,5690000,5
+CAR-1322,Kia,2021,Foreign Used (Tokunbo),43700.0,2.9,Petrol,Automatic,Kano,Individual,Grey,4440000,5
+CAR-0362,Kia,2014,Nigerian Used,174900.0,3.1,Diesel,Automatic,Ibadan,Dealer,Black,1880000,12
+CAR-0693,Toyota,2014,Nigerian Used,85200.0,2.1,Hybrid,Manual,Ibadan,Dealer,Blue,3890000,12
+CAR-0778,Nissan,2011,Nigerian Used,202400.0,3.0,Petrol,Automatic,Lagos,Individual,Red,1800000,15
+CAR-0609,Lexus,2006,Nigerian Used,207800.0,2.2,Petrol,Automatic,Ibadan,Dealer,Silver,1550000,20
+CAR-0268,Honda,2013,Foreign Used (Tokunbo),132800.0,1.9,Petrol,Automatic,Kano,Individual,White,2180000,13
+CAR-1256,Toyota,2018,Nigerian Used,144750.0,2.1,Petrol,Automatic,Lagos,Dealer,Black,3320000,8
+CAR-0569,Toyota,2015,Nigerian Used,144200.0,3.6,Petrol,Manual,Ibadan,Dealer,Blue,3260000,11
+CAR-1497,Toyota,2013,Nigerian Used,119800.0,2.9,Petrol,Automatic,Kano,Dealer,White,2750000,13
+CAR-1148,Ford,2017,Nigerian Used,155200.0,3.0,Petrol,Automatic,Port Harcourt,Individual,Black,3430000,9
+CAR-0761,Lexus,2010,Nigerian Used,208900.0,1.5,Petrol,Automatic,Port Harcourt,Dealer,Grey,2100000,16
+CAR-0788,Toyota,2010,Foreign Used (Tokunbo),151400.0,1.2,Petrol,Automatic,Lagos,Individual,Silver,1790000,16
+CAR-0824,Toyota,2015,Nigerian Used,206900.0,2.5,Petrol,Automatic,Abuja,Dealer,Grey,2770000,11
+CAR-0295,Toyota,2014,Nigerian Used,113400.0,2.5,Petrol,Automatic,Ibadan,Dealer,Grey,2330000,12
+CAR-0921,Toyota,2011,Nigerian Used,266300.0,1.8,Petrol,Automatic,Lagos,Individual,Grey,1510000,15
+CAR-1417,Toyota,2013,Foreign Used (Tokunbo),178300.0,2.5,Petrol,Automatic,Lagos,Individual,Blue,2960000,13
+CAR-1068,Ford,2006,Foreign Used (Tokunbo),263500.0,2.2,Petrol,Manual,Ibadan,Individual,Grey,1060000,20
+CAR-0007,Ford,2013,Foreign Used (Tokunbo),193900.0,2.5,Petrol,Automatic,Abuja,Dealer,White,2600000,13
+CAR-0722,HYUNDAI,2007,Nigerian Used,211500.0,3.1,Petrol,Automatic,Ibadan,Dealer,Silver,1080000,19
+CAR-0245,Nissan,2012,Foreign Used (Tokunbo),141800.0,3.0,Petrol,Automatic,Port Harcourt,Individual,White,2430000,14
+CAR-0801,Toyota,2009,Nigerian Used,311200.0,2.1,Petrol,Automatic,Abuja,Dealer,Black,1220000,17
+CAR-0197,Lexus,2006,Foreign Used (Tokunbo),266300.0,3.9,Petrol,Automatic,Lagos,Dealer,Silver,2790000,20
+CAR-1290,MERCEDES-BENZ,2007,Foreign Used (Tokunbo),280000.0,2.9,Petrol,Manual,Port Harcourt,Individual,Grey,2540000,19
+CAR-0275,Mercedes-Benz,2020,Foreign Used (Tokunbo),35900.0,2.8,Petrol,Automatic,Ibadan,Individual,Red,9310000,6
+CAR-0396,Ford,2008,Nigerian Used,173000.0,2.7,Petrol,Automatic,Lagos,Dealer,Blue,1440000,18
+CAR-0790,Mercedes-Benz,2011,Nigerian Used,186000.0,2.4,Petrol,Automatic,Kano,Dealer,Silver,2930000,15
+CAR-1194,Mercedes-Benz,2015,Foreign Used (Tokunbo),144750.0,4.1,Petrol,Automatic,Port Harcourt,Dealer,Black,9050000,11
+CAR-1089,Honda,2021,Foreign Used (Tokunbo),72500.0,3.1,Petrol,Automatic,Lagos,Dealer,White,6860000,5
+CAR-0122,Honda,2008,Foreign Used (Tokunbo),188200.0,2.0,Hybrid,Automatic,Lagos,Dealer,Blue,2480000,18
+CAR-0267,Lexus,2022,Foreign Used (Tokunbo),39100.0,2.3,Petrol,Automatic,Abuja,Dealer,Blue,9800000,4
+CAR-0125,Toyota,2007,Nigerian Used,324600.0,1.9,Petrol,Automatic,Lagos,Dealer,White,1150000,19
+CAR-0855,Hyundai,2012,Foreign Used (Tokunbo),248000.0,3.1,Diesel,Automatic,Lagos,Individual,Black,2280000,14
+CAR-1074,Ford,2020,Nigerian Used,109300.0,2.4,Petrol,Automatic,Abuja,Individual,Grey,3610000,6
+CAR-0092,Lexus,2024,Brand New,200.0,3.8,Petrol,Automatic,Lagos,Individual,Grey,29950000,2
+CAR-1251,Toyota,2016,Nigerian Used,124200.0,2.7,Petrol,Automatic,Abuja,Dealer,Red,3070000,10
+CAR-0965,Lexus,2011,Foreign Used (Tokunbo),222300.0,2.8,Hybrid,Automatic,Ibadan,Dealer,Black,4340000,15
+CAR-0029,Nissan,2021,Foreign Used (Tokunbo),60500.0,2.8,Petrol,Automatic,Kano,Individual,Black,6660000,5
+CAR-1445,Toyota,2007,Nigerian Used,400000.0,2.4,Petrol,Automatic,Ibadan,Dealer,Grey,1040000,19
+CAR-0434,Honda,2016,Nigerian Used,197700.0,3.2,Petrol,Automatic,Abuja,Dealer,Black,2650000,10
+CAR-1252,Ford,2013,Nigerian Used,227000.0,2.9,Petrol,Automatic,Lagos,Dealer,Black,1860000,13
+CAR-1088,TOYOTA,2010,Foreign Used (Tokunbo),246300.0,3.1,Petrol,Automatic,Abuja,Individual,Black,1840000,16
+CAR-0346,Lexus,2016,Nigerian Used,105800.0,2.5,Petrol,Automatic,Lagos,Dealer,Red,4740000,10
+CAR-0905,Toyota,2019,Foreign Used (Tokunbo),87100.0,1.7,Petrol,Automatic,Port Harcourt,Dealer,Blue,4420000,7
+CAR-0436,Toyota,2011,Foreign Used (Tokunbo),173500.0,1.4,Diesel,Automatic,Ibadan,Individual,White,2290000,15
+CAR-0768,Nissan,2014,Nigerian Used,266500.0,3.3,Petrol,Automatic,Lagos,Individual,Grey,2450000,12
+CAR-1204,Honda,2018,Nigerian Used,124400.0,2.8,Petrol,Manual,Lagos,Dealer,Grey,3820000,8
+CAR-0839,Honda,2022,Nigerian Used,43900.0,1.9,Diesel,Automatic,Ibadan,Dealer,Blue,4770000,4
+CAR-1232,Ford,2021,Foreign Used (Tokunbo),46000.0,2.9,Petrol,Manual,Lagos,Individual,Red,6490000,5
+CAR-0713,Lexus,2010,Foreign Used (Tokunbo),194000.0,3.1,Petrol,Automatic,Lagos,Dealer,Silver,3290000,16
+CAR-0476,FORD,2006,Foreign Used (Tokunbo),348100.0,2.2,Petrol,Automatic,Lagos,Dealer,White,1190000,20
+CAR-0348,Toyota,2012,Foreign Used (Tokunbo),170300.0,3.2,Petrol,Automatic,Lagos,Individual,Black,2590000,14
+CAR-0590,Toyota,2008,Foreign Used (Tokunbo),237900.0,3.0,Petrol,Automatic,Lagos,Dealer,Red,1920000,18
+CAR-0419,Mercedes-Benz,2018,Nigerian Used,127300.0,3.6,Petrol,Automatic,Abuja,Dealer,Silver,8180000,8
+CAR-1341,Kia,2018,Nigerian Used,148300.0,1.7,Petrol,Automatic,Lagos,Dealer,Black,2900000,8
+CAR-0648,Mercedes-Benz,2017,Foreign Used (Tokunbo),91300.0,2.4,Petrol,Automatic,Ibadan,Dealer,Red,8580000,9
+CAR-0699,Toyota,2011,Foreign Used (Tokunbo),268600.0,2.3,Petrol,Automatic,Lagos,Dealer,White,2240000,15
+CAR-0794,Ford,2011,Foreign Used (Tokunbo),192600.0,3.3,Petrol,Automatic,Lagos,Dealer,Silver,3320000,15
+CAR-1336,Lexus,2021,Foreign Used (Tokunbo),50900.0,2.7,Petrol,Automatic,Abuja,Individual,White,9850000,5
+CAR-0382,Toyota,2017,Nigerian Used,180400.0,2.3,Diesel,Automatic,Abuja,Individual,Silver,3210000,9
+CAR-1140,Toyota,2014,Nigerian Used,237700.0,2.7,Hybrid,Automatic,Ibadan,Dealer,Black,3030000,12
+CAR-0358,Toyota,2018,Foreign Used (Tokunbo),114100.0,1.2,Petrol,Automatic,Abuja,Dealer,Black,3230000,8
+CAR-0046,Toyota,2020,Nigerian Used,130100.0,3.0,Petrol,Automatic,Lagos,Individual,White,4830000,6
+CAR-0470,Kia,2021,Nigerian Used,58500.0,3.8,Petrol,Automatic,Ibadan,Dealer,Silver,4690000,5
+CAR-0178,Toyota,2021,Nigerian Used,107200.0,2.2,Petrol,Automatic,Lagos,Dealer,Red,4910000,5
+CAR-1054,Toyota,2012,Nigerian Used,105300.0,3.2,Petrol,Automatic,Lagos,Individual,Silver,2830000,14
+CAR-1419,Kia,2019,Foreign Used (Tokunbo),56700.0,2.3,Petrol,Automatic,Ibadan,Dealer,Blue,4700000,7
+CAR-0168,Toyota,2022,Foreign Used (Tokunbo),25200.0,2.5,Diesel,Automatic,Port Harcourt,Individual,Silver,7040000,4
+CAR-1467,Lexus,2008,Nigerian Used,400000.0,3.6,Petrol,Manual,Lagos,Dealer,Black,2200000,18
+CAR-0734,Ford,2019,Nigerian Used,98800.0,2.0,Petrol,Automatic,Kano,Dealer,Silver,3460000,7
+CAR-0737,Toyota,2010,Nigerian Used,178400.0,1.7,Petrol,Manual,Ibadan,Dealer,Grey,1270000,16
+CAR-0842,Hyundai,2015,Foreign Used (Tokunbo),84100.0,2.2,Diesel,Automatic,Abuja,Individual,Blue,4080000,11
+CAR-0425,Mercedes-Benz,2007,Foreign Used (Tokunbo),210400.0,3.2,Petrol,Automatic,Lagos,Dealer,Red,3730000,19
+CAR-1152,Hyundai,2014,Foreign Used (Tokunbo),91300.0,2.3,Petrol,Automatic,Kano,Dealer,Black,2910000,12
+CAR-0215,Toyota,2013,Foreign Used (Tokunbo),141600.0,2.5,Petrol,Automatic,Lagos,Dealer,Red,3520000,13
+CAR-0059,Nissan,2016,Foreign Used (Tokunbo),79500.0,2.0,Petrol,Automatic,Port Harcourt,Individual,Black,3430000,10
+CAR-0614,Nissan,2023,Brand New,100.0,3.2,Petrol,Automatic,Lagos,Dealer,Blue,12780000,3
+CAR-0380,Toyota,2018,Foreign Used (Tokunbo),144750.0,2.4,Petrol,Automatic,Port Harcourt,Individual,White,4640000,8
+CAR-1401,Nissan,2011,Nigerian Used,184600.0,3.0,Petrol,Automatic,Lagos,Dealer,Blue,1580000,15
+CAR-0526,Mercedes-Benz,2009,Foreign Used (Tokunbo),163100.0,3.4,Petrol,Automatic,Abuja,Dealer,Silver,3430000,17
+CAR-0316,Honda,2018,Nigerian Used,106600.0,2.9,Petrol,Automatic,Lagos,Dealer,Silver,5220000,8
+CAR-1149,Toyota,2006,Foreign Used (Tokunbo),352800.0,2.0,Petrol,Automatic,Lagos,Dealer,Silver,1350000,20
+CAR-0607,Toyota,2011,Foreign Used (Tokunbo),144750.0,1.8,Petrol,Automatic,Lagos,Individual,White,2200000,15
+CAR-0486,HONDA,2019,Foreign Used (Tokunbo),144750.0,2.9,Petrol,Automatic,Lagos,Individual,Grey,6370000,7
+CAR-1240,Toyota,2006,Foreign Used (Tokunbo),289600.0,2.2,Petrol,Automatic,Kano,Dealer,Grey,1260000,20
+CAR-0910,Hyundai,2007,Nigerian Used,400000.0,2.7,Petrol,Automatic,Port Harcourt,Dealer,Red,1030000,19
+CAR-0627,Lexus,2016,Nigerian Used,236100.0,2.8,Petrol,Automatic,Port Harcourt,Individual,Red,3990000,10
+CAR-0262,TOYOTA,2018,Foreign Used (Tokunbo),74800.0,1.6,Petrol,Automatic,Ibadan,Dealer,Red,4480000,8
+CAR-0646,Honda,2017,Nigerian Used,88600.0,2.7,Petrol,Automatic,Abuja,Individual,Blue,3500000,9
+CAR-0574,Mercedes-Benz,2016,Nigerian Used,125800.0,3.1,Petrol,Manual,Lagos,Individual,White,6980000,10
+CAR-1362,TOYOTA,2018,Nigerian Used,62500.0,2.0,Petrol,Automatic,Ibadan,Dealer,Black,3840000,8
+CAR-0828,Lexus,2007,Nigerian Used,397800.0,2.9,Petrol,Manual,Abuja,Dealer,White,1770000,19
+CAR-0218,Lexus,2011,Nigerian Used,206700.0,2.8,Petrol,Automatic,Ibadan,Dealer,Silver,2840000,15
+CAR-1359,Ford,2021,Foreign Used (Tokunbo),55200.0,2.6,Petrol,Automatic,Lagos,Individual,Red,5340000,5
+CAR-1226,Lexus,2022,Nigerian Used,49100.0,4.2,Petrol,Automatic,Ibadan,Individual,White,10090000,4
+CAR-0233,Honda,2012,Nigerian Used,287000.0,3.3,Diesel,Automatic,Port Harcourt,Dealer,White,2300000,14
+CAR-1427,Honda,2022,Nigerian Used,39400.0,1.6,Hybrid,Automatic,Abuja,Individual,Black,5230000,4
+CAR-0591,Kia,2007,Foreign Used (Tokunbo),305000.0,2.6,Petrol,Automatic,Port Harcourt,Dealer,Black,1090000,19
+CAR-0319,mercedes-benz,2020,Foreign Used (Tokunbo),63200.0,2.9,Petrol,Automatic,Lagos,Dealer,Silver,9440000,6
+CAR-0740,Toyota,2009,Foreign Used (Tokunbo),190700.0,2.2,Petrol,Automatic,Lagos,Individual,Silver,2580000,17
+CAR-0628,Lexus,2011,Foreign Used (Tokunbo),152300.0,3.9,Hybrid,Automatic,Abuja,Dealer,Red,5270000,15
+CAR-1132,Lexus,2013,Nigerian Used,135100.0,3.2,Petrol,Automatic,Lagos,Dealer,Silver,4010000,13
+CAR-0207,Nissan,2007,Nigerian Used,210000.0,2.7,Petrol,Automatic,Port Harcourt,Individual,Red,900000,19
+CAR-0412,Hyundai,2020,Nigerian Used,64800.0,2.6,Petrol,Automatic,Port Harcourt,Individual,Silver,4360000,6
+CAR-1041,Nissan,2017,Foreign Used (Tokunbo),114800.0,3.6,Petrol,Automatic,Lagos,Individual,Silver,4080000,9
+CAR-0635,Toyota,2009,Nigerian Used,229200.0,2.8,Petrol,Automatic,Port Harcourt,Dealer,Blue,1820000,17
+CAR-0575,Toyota,2016,Nigerian Used,205300.0,2.1,Diesel,Automatic,Lagos,Dealer,White,2990000,10
+CAR-1292,Hyundai,2020,Foreign Used (Tokunbo),43400.0,2.9,Petrol,Automatic,Lagos,Dealer,Red,6560000,6
+CAR-0133,Lexus,2022,Foreign Used (Tokunbo),39700.0,3.5,Petrol,Automatic,Lagos,Dealer,Blue,14870000,4
+CAR-0769,Hyundai,2011,Foreign Used (Tokunbo),152500.0,2.7,Petrol,Automatic,Kano,Dealer,Red,1800000,15
+CAR-0325,Nissan,2011,Foreign Used (Tokunbo),319400.0,2.4,Diesel,Automatic,Lagos,Dealer,Grey,1610000,15
+CAR-0775,Ford,2015,Foreign Used (Tokunbo),70300.0,2.5,Petrol,Automatic,Lagos,Individual,Blue,4250000,11
+CAR-0242,Lexus,2023,Brand New,200.0,2.8,Petrol,Manual,Kano,Individual,White,16130000,3
+CAR-1422,Nissan,2010,Foreign Used (Tokunbo),19100.0,1.2,Diesel,Automatic,Abuja,Individual,Blue,2140000,16
+CAR-0376,Toyota,2020,Foreign Used (Tokunbo),72400.0,2.5,Petrol,Automatic,Lagos,Individual,Silver,5870000,6
+CAR-0880,Mercedes-Benz,2007,Nigerian Used,194200.0,3.3,Petrol,Automatic,Kano,Individual,Grey,2510000,19
+CAR-1045,Honda,2019,Foreign Used (Tokunbo),75800.0,1.4,Hybrid,Automatic,Lagos,Dealer,Black,5350000,7
+CAR-0929,Toyota,2006,Foreign Used (Tokunbo),372300.0,2.5,Petrol,Automatic,Ibadan,Individual,Red,1490000,20
+CAR-0482,Honda,2015,Nigerian Used,226600.0,2.5,Petrol,Automatic,Abuja,Dealer,White,2460000,11
+CAR-1154,Toyota,2011,Foreign Used (Tokunbo),222200.0,2.7,Hybrid,Automatic,Lagos,Dealer,Grey,3040000,15
+CAR-0873,Lexus,2009,Nigerian Used,137500.0,2.5,Petrol,Manual,Port Harcourt,Dealer,Silver,2440000,17
+CAR-0724,Honda,2010,Foreign Used (Tokunbo),262800.0,2.3,Petrol,Automatic,Lagos,Individual,Red,1820000,16
+CAR-0527,Ford,2012,Foreign Used (Tokunbo),124500.0,1.9,Petrol,Automatic,Port Harcourt,Dealer,Silver,2380000,14
+CAR-1339,Lexus,2014,Nigerian Used,203900.0,2.0,Petrol,Automatic,Ibadan,Individual,Blue,3770000,12
+CAR-1128,Kia,2011,Foreign Used (Tokunbo),144750.0,1.8,Petrol,Automatic,Abuja,Individual,Silver,1690000,15
+CAR-1260,Ford,2022,Nigerian Used,45700.0,3.0,Diesel,Automatic,Lagos,Individual,Silver,5070000,4
+CAR-0001,Nissan,2017,Nigerian Used,160200.0,2.6,Petrol,Automatic,Port Harcourt,Individual,Grey,2410000,9
+CAR-1402,Toyota,2010,Nigerian Used,295500.0,2.1,Petrol,Automatic,Port Harcourt,Individual,Grey,1580000,16
+CAR-0413,Toyota,2023,Brand New,200.0,2.2,Petrol,Automatic,Lagos,Dealer,Red,12210000,3
+CAR-1320,Lexus,2013,Nigerian Used,178200.0,4.0,Petrol,Automatic,Ibadan,Dealer,Grey,3940000,13
+CAR-0832,Toyota,2016,Nigerian Used,268400.0,2.2,Petrol,Automatic,Abuja,Individual,Blue,2420000,10
+CAR-1418,Kia,2018,Foreign Used (Tokunbo),91600.0,2.5,Petrol,Automatic,Lagos,Dealer,White,5040000,8
+CAR-0684,Toyota,2016,Foreign Used (Tokunbo),120900.0,2.3,Petrol,Automatic,Lagos,Dealer,Grey,4030000,10
+CAR-0338,Lexus,2021,Nigerian Used,82400.0,3.6,Diesel,Automatic,Lagos,Dealer,Red,7260000,5
+CAR-0631,Honda,2024,Brand New,100.0,2.6,Petrol,Automatic,Lagos,Dealer,Grey,13670000,2
+CAR-0612,Ford,2018,Foreign Used (Tokunbo),101600.0,1.7,Petrol,Automatic,Lagos,Individual,Silver,3650000,8
+CAR-0474,Mercedes-Benz,2009,Foreign Used (Tokunbo),260200.0,3.0,Diesel,Automatic,Lagos,Individual,White,3350000,17
+CAR-1130,Honda,2015,Nigerian Used,280600.0,2.0,Petrol,Automatic,Lagos,Dealer,Black,2090000,11
+CAR-1250,Nissan,2022,Foreign Used (Tokunbo),55500.0,1.7,Hybrid,Automatic,Abuja,Individual,White,7360000,4
+CAR-1375,Mercedes-Benz,2010,Foreign Used (Tokunbo),251100.0,3.1,Hybrid,Automatic,Kano,Individual,Blue,4200000,16
+CAR-0941,Ford,2008,Nigerian Used,400000.0,3.5,Petrol,Automatic,Ibadan,Dealer,Blue,1330000,18
+CAR-0304,Toyota,2008,Nigerian Used,252600.0,3.0,Petrol,Automatic,Lagos,Dealer,Blue,1470000,18
+CAR-0361,Toyota,2012,Foreign Used (Tokunbo),198300.0,2.7,Diesel,Automatic,Ibadan,Individual,Blue,2740000,14
+CAR-1050,Ford,2021,Foreign Used (Tokunbo),48600.0,2.0,Petrol,Automatic,Port Harcourt,Dealer,Grey,5930000,5
+CAR-0803,Toyota,2006,Foreign Used (Tokunbo),284900.0,1.9,Petrol,Manual,Ibadan,Dealer,Grey,1180000,20
+CAR-0623,Toyota,2010,Foreign Used (Tokunbo),186600.0,3.1,Petrol,Automatic,Abuja,Dealer,Black,2370000,16
+CAR-0633,Toyota,2020,Nigerian Used,77000.0,1.7,Petrol,Automatic,Lagos,Dealer,Blue,3760000,6
+CAR-0454,Nissan,2015,Foreign Used (Tokunbo),167200.0,2.0,Petrol,Automatic,Port Harcourt,Individual,White,2930000,11
+CAR-1267,Toyota,2013,Nigerian Used,227900.0,2.3,Petrol,Automatic,Ibadan,Individual,Silver,2220000,13
+CAR-0851,Toyota,2010,Nigerian Used,279200.0,2.0,Petrol,Automatic,Port Harcourt,Dealer,Red,1070000,16
+CAR-1293,Lexus,2016,Foreign Used (Tokunbo),129800.0,3.4,Petrol,Automatic,Ibadan,Dealer,Black,6530000,10
+CAR-0146,Honda,2022,Brand New,200.0,3.1,Petrol,Automatic,Lagos,Dealer,Red,10000000,4
+CAR-1257,Kia,2015,Foreign Used (Tokunbo),119500.0,3.0,Petrol,Automatic,Lagos,Dealer,White,3530000,11
+CAR-0166,Ford,2009,Foreign Used (Tokunbo),236700.0,2.5,Petrol,Automatic,Lagos,Individual,Red,2470000,17
+CAR-1311,Honda,2017,Foreign Used (Tokunbo),84900.0,1.7,Petrol,Automatic,Kano,Dealer,Grey,3420000,9
+CAR-0958,Toyota,2015,Foreign Used (Tokunbo),127600.0,2.8,Petrol,Automatic,Lagos,Individual,Silver,5220000,11
+CAR-0349,Honda,2006,Nigerian Used,400000.0,2.7,Petrol,Automatic,Lagos,Dealer,Blue,1120000,20
+CAR-0466,Toyota,2008,Foreign Used (Tokunbo),245100.0,2.0,Petrol,Automatic,Abuja,Individual,Black,1600000,18
+CAR-0191,Lexus,2010,Foreign Used (Tokunbo),181300.0,3.2,Petrol,Automatic,Port Harcourt,Dealer,Grey,4170000,16
+CAR-0863,Toyota,2017,Nigerian Used,66500.0,2.1,Petrol,Automatic,Ibadan,Dealer,Black,3910000,9
+CAR-0119,Toyota,2021,Foreign Used (Tokunbo),54700.0,2.6,Petrol,Automatic,Lagos,Dealer,Blue,6710000,5
+CAR-1184,Toyota,2008,Nigerian Used,267200.0,2.3,Petrol,Automatic,Port Harcourt,Dealer,Black,1330000,18
+CAR-0042,Toyota,2013,Foreign Used (Tokunbo),155100.0,1.8,Petrol,Automatic,Lagos,Individual,Red,2860000,13
+CAR-0879,Nissan,2016,Nigerian Used,111600.0,2.4,Petrol,Automatic,Lagos,Individual,Red,2990000,10
+CAR-1300,Nissan,2013,Nigerian Used,220300.0,3.5,Petrol,Automatic,Lagos,Individual,Blue,2190000,13
+CAR-0675,Mercedes-Benz,2009,Foreign Used (Tokunbo),129300.0,2.6,Petrol,Manual,Lagos,Individual,Red,4250000,17
+CAR-0243,ford,2024,Brand New,100.0,2.9,Petrol,Automatic,Abuja,Individual,Black,12430000,2
+CAR-1268,Toyota,2008,Foreign Used (Tokunbo),334600.0,2.6,Petrol,Automatic,Kano,Dealer,Blue,1720000,18
+CAR-0251,Toyota,2020,Nigerian Used,83300.0,3.8,Petrol,Manual,Port Harcourt,Dealer,Black,4380000,6
+CAR-0512,Honda,2023,Brand New,200.0,2.8,Petrol,Automatic,Abuja,Dealer,Blue,14500000,3
+CAR-0640,Lexus,2018,Nigerian Used,129700.0,3.3,Petrol,Automatic,Lagos,Dealer,Grey,6200000,8
+CAR-0715,Lexus,2011,Foreign Used (Tokunbo),198100.0,2.8,Petrol,Automatic,Ibadan,Individual,Silver,4030000,15
+CAR-0211,Nissan,2009,Nigerian Used,260600.0,2.3,Petrol,Automatic,Port Harcourt,Individual,Blue,1280000,17
+CAR-0524,Toyota,2021,Foreign Used (Tokunbo),27600.0,2.5,Petrol,Automatic,Lagos,Individual,White,6700000,5
+CAR-1452,Toyota,2017,Nigerian Used,193000.0,2.6,Hybrid,Automatic,Ibadan,Individual,White,3220000,9
+CAR-1162,Honda,2016,Nigerian Used,232900.0,1.8,Petrol,Automatic,Lagos,Dealer,White,2510000,10
+CAR-0370,Toyota,2020,Nigerian Used,118400.0,2.1,Petrol,Automatic,Abuja,Dealer,Black,4620000,6
+CAR-0749,Kia,2021,Foreign Used (Tokunbo),39900.0,3.8,Petrol,Automatic,Lagos,Individual,Silver,6030000,5
+CAR-1469,Toyota,2018,Nigerian Used,88100.0,2.5,Petrol,Automatic,Lagos,Individual,Grey,3510000,8
+CAR-0978,Hyundai,2018,Foreign Used (Tokunbo),108800.0,2.3,Petrol,Automatic,Port Harcourt,Dealer,White,4610000,8
+CAR-1326,Toyota,2016,Foreign Used (Tokunbo),101300.0,3.3,Petrol,Automatic,Ibadan,Individual,Grey,4520000,10
+CAR-0401,Toyota,2022,Nigerian Used,56200.0,2.3,Petrol,Automatic,Abuja,Dealer,Blue,6540000,4
+CAR-0009,Nissan,2015,Nigerian Used,178200.0,4.2,Diesel,Automatic,Lagos,Dealer,Black,2600000,11
+CAR-0004,Mercedes-Benz,2017,Foreign Used (Tokunbo),83400.0,1.3,Petrol,Automatic,Abuja,Individual,Grey,7310000,9
+CAR-1205,Honda,2011,Nigerian Used,252500.0,2.8,Petrol,Automatic,Lagos,Individual,Silver,1560000,15
+CAR-1046,Lexus,2012,Foreign Used (Tokunbo),255500.0,3.1,Hybrid,Automatic,Ibadan,Individual,Silver,4800000,14
+CAR-1398,Toyota,2009,Foreign Used (Tokunbo),154500.0,3.0,Petrol,Automatic,Ibadan,Individual,Grey,1920000,17
+CAR-1289,Kia,2015,Foreign Used (Tokunbo),76800.0,2.5,Petrol,Automatic,Lagos,Dealer,Grey,2930000,11
+CAR-1495,Toyota,2018,Foreign Used (Tokunbo),66100.0,3.0,Petrol,Automatic,Lagos,Individual,White,4620000,8
+CAR-1459,Kia,2018,Nigerian Used,75500.0,2.5,Petrol,Automatic,Lagos,Individual,Blue,2660000,8
+CAR-0075,Honda,2022,Nigerian Used,43400.0,3.9,Petrol,Manual,Lagos,Individual,Silver,5760000,4
+CAR-0423,Lexus,2016,Foreign Used (Tokunbo),190100.0,3.7,Diesel,Automatic,Ibadan,Dealer,Black,6940000,10
+CAR-0294,Kia,2024,Brand New,100.0,2.9,Petrol,Automatic,Lagos,Individual,Black,13930000,2
+CAR-0404,Nissan,2021,Nigerian Used,52700.0,2.1,Petrol,Automatic,Ibadan,Individual,Red,3720000,5
+CAR-1312,Toyota,2010,Foreign Used (Tokunbo),211200.0,2.1,Petrol,Manual,Lagos,Dealer,Red,1800000,16
+CAR-0738,Hyundai,2013,Nigerian Used,320200.0,2.1,Petrol,Automatic,Lagos,Dealer,Red,1620000,13
+CAR-0955,Hyundai,2022,Foreign Used (Tokunbo),30800.0,2.9,Petrol,Automatic,Lagos,Individual,Silver,7650000,4
+CAR-1364,Toyota,2010,Nigerian Used,272400.0,1.6,Petrol,Automatic,Lagos,Dealer,Silver,1880000,16
+CAR-0118,Hyundai,2020,Foreign Used (Tokunbo),77500.0,3.0,Petrol,Automatic,Lagos,Dealer,Black,5890000,6
+CAR-1002,Hyundai,2007,Nigerian Used,400000.0,1.9,Petrol,Automatic,Lagos,Individual,Black,1050000,19
+CAR-0158,Toyota,2015,Nigerian Used,239700.0,2.6,Diesel,Manual,Kano,Dealer,Grey,2070000,11
+CAR-0408,Toyota,2014,Nigerian Used,271400.0,3.7,Petrol,Automatic,Lagos,Dealer,Black,2370000,12
+CAR-0746,Lexus,2011,Nigerian Used,350800.0,2.5,Petrol,Automatic,Lagos,Individual,White,2640000,15
+CAR-0435,Honda,2019,Nigerian Used,116700.0,1.9,Petrol,Automatic,Lagos,Dealer,Red,4320000,7
+CAR-0127,Toyota,2008,Foreign Used (Tokunbo),143000.0,2.6,Petrol,Automatic,Lagos,Individual,Silver,2700000,18
+CAR-0331,Lexus,2017,Nigerian Used,125900.0,2.2,Petrol,Automatic,Lagos,Individual,Black,5600000,9
+CAR-0374,Toyota,2008,Nigerian Used,249100.0,3.3,Petrol,Automatic,Kano,Dealer,Silver,1560000,18
+CAR-1481,Ford,2013,Foreign Used (Tokunbo),130000.0,1.8,Hybrid,Automatic,Lagos,Individual,White,2910000,13
+CAR-1136,Toyota,2022,Nigerian Used,31600.0,2.4,Petrol,Automatic,Ibadan,Individual,Black,5660000,4
+CAR-0418,Kia,2015,Foreign Used (Tokunbo),83600.0,2.8,Petrol,Automatic,Port Harcourt,Dealer,Red,3400000,11
+CAR-0714,Toyota,2012,Foreign Used (Tokunbo),98500.0,2.2,Diesel,Automatic,Lagos,Dealer,Silver,2380000,14
+CAR-0945,Kia,2017,Nigerian Used,49900.0,1.6,Petrol,Automatic,Lagos,Dealer,Red,3010000,9
+CAR-1191,Honda,2006,Nigerian Used,400000.0,3.0,Petrol,Automatic,Abuja,Dealer,Blue,1120000,20
+CAR-0025,Ford,2013,Nigerian Used,301800.0,2.6,Petrol,Automatic,Port Harcourt,Dealer,Grey,1820000,13
+CAR-1153,Mercedes-Benz,2010,Foreign Used (Tokunbo),159800.0,3.0,Petrol,Automatic,Port Harcourt,Individual,Black,4220000,16
+CAR-1017,nissan,2013,Foreign Used (Tokunbo),127600.0,3.3,Petrol,Automatic,Lagos,Individual,Silver,2880000,13
+CAR-0305,HONDA,2018,Foreign Used (Tokunbo),106000.0,2.4,Petrol,Automatic,Lagos,Dealer,Black,4470000,8
+CAR-1296,Honda,2022,Foreign Used (Tokunbo),24900.0,2.6,Diesel,Automatic,Ibadan,Dealer,Red,6410000,4
+CAR-0670,Hyundai,2007,Foreign Used (Tokunbo),329600.0,1.8,Petrol,Automatic,Lagos,Individual,Silver,1280000,19
+CAR-0232,Honda,2009,Nigerian Used,370500.0,2.7,Petrol,Manual,Lagos,Individual,Black,1120000,17
+CAR-0067,Hyundai,2013,Foreign Used (Tokunbo),109800.0,2.0,Petrol,Automatic,Abuja,Dealer,White,2430000,13
+CAR-1173,Kia,2014,Nigerian Used,86100.0,1.5,Petrol,Automatic,Lagos,Dealer,Silver,1890000,12
+CAR-0367,Honda,2022,Brand New,100.0,2.5,Petrol,Automatic,Port Harcourt,Individual,White,9370000,4
+CAR-0521,Toyota,2016,Foreign Used (Tokunbo),107700.0,2.8,Petrol,Automatic,Abuja,Individual,Black,3540000,10
+CAR-0353,Hyundai,2022,Nigerian Used,44500.0,1.7,Petrol,Manual,Lagos,Dealer,Silver,4380000,4
+CAR-0718,Lexus,2009,Nigerian Used,206200.0,3.7,Petrol,Automatic,Lagos,Individual,Silver,2390000,17
+CAR-1366,Toyota,2016,Nigerian Used,276300.0,2.7,Petrol,Automatic,Ibadan,Dealer,Black,2990000,10
+CAR-0872,Hyundai,2020,Foreign Used (Tokunbo),49200.0,1.8,Petrol,Automatic,Abuja,Individual,Grey,5130000,6
+CAR-0062,Toyota,2022,Brand New,300.0,2.2,Petrol,Automatic,Lagos,Individual,Blue,10300000,4
+CAR-0730,Toyota,2023,Brand New,200.0,3.2,Petrol,Automatic,Ibadan,Dealer,Black,11980000,3
+CAR-0459,Mercedes-Benz,2016,Foreign Used (Tokunbo),186100.0,2.7,Petrol,Automatic,Lagos,Dealer,Black,6470000,10
+CAR-0354,Honda,2007,Foreign Used (Tokunbo),242800.0,1.9,Petrol,Automatic,Abuja,Dealer,White,1670000,19
+CAR-1357,Mercedes-Benz,2016,Nigerian Used,195300.0,3.3,Petrol,Automatic,Ibadan,Dealer,Black,5280000,10
+CAR-0859,Toyota,2009,Foreign Used (Tokunbo),224300.0,2.2,Petrol,Manual,Lagos,Dealer,Red,1850000,17
+CAR-1266,Hyundai,2014,Nigerian Used,191900.0,4.0,Diesel,Automatic,Lagos,Dealer,Black,3060000,12
+CAR-1395,Ford,2014,Nigerian Used,280100.0,2.3,Petrol,Automatic,Lagos,Dealer,Red,2120000,12
+CAR-0246,Hyundai,2015,Nigerian Used,144750.0,1.4,Petrol,Automatic,Abuja,Individual,White,2350000,11
+CAR-0422,Toyota,2010,Foreign Used (Tokunbo),118100.0,1.5,Petrol,Automatic,Lagos,Individual,Black,1710000,16
+CAR-1007,Kia,2006,Foreign Used (Tokunbo),322600.0,1.9,Petrol,Automatic,Abuja,Individual,White,1050000,20
+CAR-0904,Toyota,2011,Foreign Used (Tokunbo),199900.0,2.0,Petrol,Automatic,Lagos,Dealer,Black,1770000,15
+CAR-1206,Toyota,2008,Foreign Used (Tokunbo),113500.0,1.8,Petrol,Manual,Lagos,Dealer,Grey,1550000,18
+CAR-0307,Kia,2012,Nigerian Used,220500.0,2.9,Diesel,Automatic,Port Harcourt,Individual,White,1580000,14
+CAR-0390,ford,2022,Brand New,300.0,1.6,Petrol,Automatic,Ibadan,Individual,Blue,8750000,4
+CAR-0667,Honda,2022,Foreign Used (Tokunbo),31500.0,2.2,Petrol,Automatic,Lagos,Individual,Blue,6740000,4
+CAR-0827,Toyota,2010,Nigerian Used,208500.0,1.6,Petrol,Automatic,Lagos,Dealer,Red,1610000,16
+CAR-0427,Toyota,2007,Nigerian Used,383900.0,2.2,Petrol,Automatic,Abuja,Individual,White,1140000,19
+CAR-0514,Toyota,2022,Nigerian Used,55400.0,2.3,Petrol,Automatic,Port Harcourt,Dealer,Red,7120000,4
+CAR-0278,Nissan,2015,Nigerian Used,125900.0,3.0,Petrol,Automatic,Lagos,Dealer,Blue,3050000,11
+CAR-1321,Toyota,2014,Foreign Used (Tokunbo),155200.0,2.3,Petrol,Automatic,Kano,Dealer,Grey,3490000,12
+CAR-0395,Hyundai,2015,Foreign Used (Tokunbo),113800.0,2.5,Petrol,Automatic,Ibadan,Dealer,Blue,3280000,11
+CAR-0321,Toyota,2020,Foreign Used (Tokunbo),49500.0,1.3,Petrol,Automatic,Lagos,Dealer,White,6040000,6
+CAR-1271,Hyundai,2023,Brand New,0.0,3.1,Petrol,Automatic,Lagos,Individual,Blue,14200000,3
+CAR-1029,Kia,2009,Foreign Used (Tokunbo),305000.0,2.6,Diesel,Automatic,Abuja,Individual,Silver,1510000,17
+CAR-0703,KIA,2015,Nigerian Used,121300.0,2.9,Petrol,Automatic,Lagos,Individual,White,2200000,11
+CAR-1093,Ford,2006,Nigerian Used,248000.0,2.4,Petrol,Automatic,Ibadan,Dealer,White,1130000,20
+CAR-1158,Lexus,2010,Foreign Used (Tokunbo),268400.0,2.6,Petrol,Automatic,Lagos,Individual,White,3040000,16
+CAR-1436,Toyota,2015,Foreign Used (Tokunbo),137900.0,2.1,Hybrid,Automatic,Abuja,Individual,Red,4790000,11
+CAR-0086,Mercedes-Benz,2007,Foreign Used (Tokunbo),217900.0,3.4,Petrol,Automatic,Ibadan,Individual,Silver,2800000,19
+CAR-0181,Toyota,2024,Brand New,0.0,2.9,Petrol,Automatic,Ibadan,Individual,White,14850000,2
+CAR-0199,Nissan,2022,Foreign Used (Tokunbo),37700.0,3.4,Petrol,Automatic,Lagos,Individual,Grey,6590000,4
+CAR-0745,Toyota,2020,Nigerian Used,144750.0,2.1,Petrol,Automatic,Abuja,Dealer,Red,5060000,6
+CAR-0692,Toyota,2021,Foreign Used (Tokunbo),63400.0,2.9,Petrol,Automatic,Lagos,Individual,Silver,7030000,5
+CAR-0220,Toyota,2011,Foreign Used (Tokunbo),249500.0,2.1,Petrol,Automatic,Lagos,Individual,Silver,2210000,15
+CAR-0913,Honda,2017,Foreign Used (Tokunbo),106400.0,2.6,Hybrid,Automatic,Abuja,Dealer,Blue,5550000,9
+CAR-0909,Mercedes-Benz,2007,Nigerian Used,318100.0,2.6,Petrol,Automatic,Port Harcourt,Dealer,Black,1790000,19
+CAR-0973,Mercedes-Benz,2010,Foreign Used (Tokunbo),208200.0,3.0,Petrol,Automatic,Abuja,Dealer,Blue,3810000,16
+CAR-0101,Mercedes-Benz,2024,Brand New,200.0,2.4,Petrol,Automatic,Port Harcourt,Dealer,Blue,19270000,2
+CAR-1157,NISSAN,2019,Foreign Used (Tokunbo),26000.0,2.6,Diesel,Automatic,Lagos,Dealer,Grey,4910000,7
+CAR-0161,Ford,2007,Nigerian Used,233400.0,1.8,Petrol,Automatic,Kano,Individual,Red,1250000,19
+CAR-1414,Toyota,2023,Brand New,0.0,2.6,Petrol,Automatic,Abuja,Individual,Silver,10300000,3
+CAR-0147,Hyundai,2020,Foreign Used (Tokunbo),42900.0,3.5,Petrol,Automatic,Ibadan,Dealer,Black,5400000,6
+CAR-0783,Toyota,2020,Foreign Used (Tokunbo),144750.0,2.1,Petrol,Automatic,Lagos,Dealer,Blue,6510000,6
+CAR-1435,Lexus,2008,Foreign Used (Tokunbo),144750.0,2.9,Petrol,Automatic,Lagos,Dealer,Red,3370000,18
+CAR-0819,Hyundai,2009,Foreign Used (Tokunbo),146200.0,2.2,Petrol,Automatic,Abuja,Dealer,White,1580000,17
+CAR-0938,Nissan,2008,Foreign Used (Tokunbo),322200.0,1.7,Petrol,Automatic,Ibadan,Individual,Black,1190000,18
+CAR-1315,hyundai,2020,Foreign Used (Tokunbo),60900.0,2.6,Petrol,Manual,Lagos,Individual,Silver,4650000,6
+CAR-1383,Toyota,2013,Foreign Used (Tokunbo),125800.0,1.6,Petrol,Automatic,Abuja,Dealer,Silver,2770000,13
+CAR-1334,Hyundai,2013,Nigerian Used,100900.0,1.7,Petrol,Automatic,Ibadan,Dealer,White,1950000,13
+CAR-1448,Toyota,2014,Foreign Used (Tokunbo),126200.0,1.9,Petrol,Automatic,Port Harcourt,Dealer,Grey,2630000,12
+CAR-0754,Mercedes-Benz,2016,Nigerian Used,146400.0,2.4,Petrol,Automatic,Abuja,Dealer,Blue,6620000,10
+CAR-0598,Honda,2015,Foreign Used (Tokunbo),109700.0,2.0,Petrol,Automatic,Abuja,Dealer,Red,3240000,11
+CAR-1135,Kia,2014,Foreign Used (Tokunbo),138400.0,1.6,Diesel,Automatic,Kano,Dealer,Grey,2730000,12
+CAR-0405,Kia,2011,Foreign Used (Tokunbo),149900.0,3.2,Petrol,Automatic,Lagos,Individual,Grey,1890000,15
+CAR-1129,Nissan,2022,Foreign Used (Tokunbo),31500.0,1.6,Petrol,Automatic,Lagos,Individual,Grey,9010000,4
+CAR-0805,Toyota,2010,Nigerian Used,259500.0,1.9,Petrol,Automatic,Lagos,Dealer,Grey,1320000,16
+CAR-0030,Ford,2016,Foreign Used (Tokunbo),164800.0,1.9,Diesel,Automatic,Abuja,Individual,Silver,2400000,10
+CAR-0452,Honda,2007,Foreign Used (Tokunbo),221600.0,2.8,Petrol,Automatic,Lagos,Dealer,Black,1590000,19
+CAR-0270,Toyota,2009,Foreign Used (Tokunbo),315500.0,1.8,Hybrid,Automatic,Lagos,Dealer,White,1870000,17
+CAR-0224,Toyota,2020,Nigerian Used,59500.0,2.9,Petrol,Automatic,Lagos,Dealer,Red,5280000,6
+CAR-0363,Nissan,2013,Nigerian Used,129500.0,2.9,Petrol,Manual,Lagos,Individual,White,2160000,13
+CAR-0652,Honda,2010,Foreign Used (Tokunbo),233900.0,3.0,Petrol,Automatic,Ibadan,Individual,Black,2030000,16
+CAR-0280,Nissan,2013,Foreign Used (Tokunbo),137600.0,2.2,Petrol,Automatic,Lagos,Dealer,Black,2390000,13
+CAR-1352,Nissan,2024,Brand New,200.0,1.3,Petrol,Automatic,Ibadan,Individual,Black,11820000,2
+CAR-0023,Toyota,2009,Nigerian Used,307600.0,2.1,Petrol,Automatic,Port Harcourt,Individual,White,1470000,17
+CAR-0461,Lexus,2024,Brand New,0.0,2.6,Petrol,Automatic,Lagos,Dealer,Black,24260000,2
+CAR-0840,Nissan,2011,Nigerian Used,376500.0,2.9,Diesel,Automatic,Ibadan,Individual,Silver,1390000,15
+CAR-0129,Toyota,2015,Foreign Used (Tokunbo),128500.0,2.9,Petrol,Automatic,Abuja,Individual,Red,4420000,11
+CAR-1245,Lexus,2015,Foreign Used (Tokunbo),129700.0,3.4,Petrol,Automatic,Port Harcourt,Individual,Grey,5670000,11
+CAR-1380,Mercedes-Benz,2009,Foreign Used (Tokunbo),196500.0,4.0,Petrol,Automatic,Lagos,Dealer,Blue,4510000,17
+CAR-0235,Toyota,2024,Brand New,100.0,2.6,Petrol,Automatic,Kano,Dealer,Silver,14320000,2
+CAR-0083,Lexus,2012,Foreign Used (Tokunbo),227000.0,4.0,Petrol,Automatic,Kano,Dealer,Black,5630000,14
+CAR-0045,Toyota,2013,Foreign Used (Tokunbo),161700.0,2.7,Petrol,Manual,Lagos,Dealer,Grey,2420000,13
+CAR-0802,Lexus,2016,Nigerian Used,117100.0,3.0,Petrol,Automatic,Kano,Individual,Red,4450000,10
+CAR-0149,Toyota,2015,Nigerian Used,157500.0,2.1,Petrol,Automatic,Ibadan,Individual,Blue,2100000,11
+CAR-1118,Toyota,2011,Foreign Used (Tokunbo),214600.0,2.2,Petrol,Automatic,Abuja,Individual,Blue,2100000,15
+CAR-0540,Lexus,2018,Nigerian Used,77900.0,2.0,Petrol,Automatic,Lagos,Individual,Blue,6690000,8
+CAR-0529,Toyota,2021,Foreign Used (Tokunbo),69300.0,1.9,Petrol,Manual,Lagos,Dealer,Black,5430000,5
+CAR-0528,Lexus,2023,Brand New,200.0,4.4,Petrol,Automatic,Abuja,Individual,Red,27110000,3
+CAR-1388,Toyota,2012,Nigerian Used,263000.0,2.5,Petrol,Manual,Abuja,Dealer,White,2190000,14
+CAR-0041,Lexus,2014,Nigerian Used,367400.0,3.3,Petrol,Automatic,Abuja,Individual,Blue,2850000,12
+CAR-0337,Nissan,2016,Foreign Used (Tokunbo),104300.0,2.5,Petrol,Automatic,Ibadan,Dealer,Blue,3770000,10
+CAR-0189,Toyota,2023,Brand New,200.0,1.2,Petrol,Automatic,Port Harcourt,Individual,Black,10810000,3
+CAR-0499,Honda,2020,Nigerian Used,58800.0,3.4,Diesel,Manual,Lagos,Individual,Blue,4340000,6
+CAR-0925,Toyota,2009,Nigerian Used,267400.0,2.4,Petrol,Manual,Lagos,Dealer,Silver,2150000,17
+CAR-0347,Honda,2008,Foreign Used (Tokunbo),170200.0,2.7,Petrol,Automatic,Lagos,Individual,Grey,1850000,18
+CAR-1458,Nissan,2021,Nigerian Used,84000.0,2.4,Petrol,Automatic,Port Harcourt,Dealer,Grey,4220000,5
+CAR-1464,Honda,2017,Foreign Used (Tokunbo),65900.0,1.5,Petrol,Automatic,Port Harcourt,Individual,Red,3070000,9
+CAR-0097,Toyota,2012,Nigerian Used,185400.0,2.8,Diesel,Automatic,Kano,Dealer,Silver,2520000,14
+CAR-0323,Honda,2021,Nigerian Used,64900.0,2.4,Hybrid,Manual,Port Harcourt,Dealer,Blue,4290000,5
+CAR-1119,Ford,2010,Foreign Used (Tokunbo),107300.0,2.2,Petrol,Automatic,Lagos,Individual,Blue,2410000,16
+CAR-1474,Honda,2015,Foreign Used (Tokunbo),125900.0,2.6,Diesel,Automatic,Kano,Dealer,Blue,2940000,11
+CAR-0110,Toyota,2017,Nigerian Used,84000.0,2.6,Petrol,Automatic,Abuja,Individual,Blue,3970000,9
+CAR-1429,Honda,2010,Foreign Used (Tokunbo),168900.0,2.5,Petrol,Automatic,Lagos,Dealer,Grey,2300000,16
+CAR-0441,Honda,2006,Foreign Used (Tokunbo),144400.0,1.6,Petrol,Automatic,Ibadan,Individual,Black,1430000,20
+CAR-1036,Toyota,2018,Foreign Used (Tokunbo),99000.0,2.5,Petrol,Automatic,Port Harcourt,Dealer,White,5840000,8
+CAR-0852,Toyota,2017,Nigerian Used,121400.0,1.3,Petrol,Manual,Lagos,Individual,White,3010000,9
+CAR-1233,Toyota,2012,Foreign Used (Tokunbo),145800.0,2.9,Petrol,Automatic,Lagos,Individual,Black,2740000,14
+CAR-0570,Ford,2007,Foreign Used (Tokunbo),173500.0,2.4,Petrol,Automatic,Lagos,Dealer,White,1600000,19
+CAR-1284,Toyota,2011,Nigerian Used,394100.0,2.9,Petrol,Automatic,Abuja,Individual,Black,1670000,15
+CAR-0126,Honda,2022,Nigerian Used,45700.0,1.6,Petrol,Automatic,Kano,Dealer,Blue,4880000,4
+CAR-0071,Lexus,2012,Nigerian Used,249300.0,3.0,Petrol,Automatic,Abuja,Dealer,Blue,3080000,14
+CAR-0608,Honda,2009,Foreign Used (Tokunbo),145500.0,2.4,Petrol,Automatic,Abuja,Dealer,Black,2260000,17
+CAR-0549,Lexus,2016,Foreign Used (Tokunbo),71500.0,3.6,Petrol,Automatic,Lagos,Individual,Silver,7200000,10
+CAR-0292,Toyota,2022,Brand New,200.0,2.3,Petrol,Automatic,Port Harcourt,Dealer,Red,10490000,4
+CAR-1277,Toyota,2012,Nigerian Used,279200.0,1.9,Petrol,Automatic,Lagos,Dealer,White,1740000,14
+CAR-0582,Toyota,2020,Foreign Used (Tokunbo),52400.0,1.7,Petrol,Automatic,Abuja,Dealer,Silver,6000000,6
+CAR-1055,Toyota,2012,Foreign Used (Tokunbo),155600.0,2.6,Petrol,Automatic,Lagos,Dealer,Blue,2270000,14
+CAR-0151,Kia,2008,Foreign Used (Tokunbo),178600.0,3.4,Hybrid,Manual,Lagos,Individual,Grey,1810000,18
+CAR-0202,Honda,2017,Foreign Used (Tokunbo),120400.0,2.9,Diesel,Manual,Lagos,Dealer,Grey,3340000,9
+CAR-0626,Toyota,2009,Foreign Used (Tokunbo),288200.0,2.4,Petrol,Automatic,Abuja,Dealer,Black,1920000,17
+CAR-0764,Toyota,2011,Nigerian Used,188700.0,2.2,Petrol,Automatic,Abuja,Dealer,Grey,2030000,15
+CAR-1479,Lexus,2012,Foreign Used (Tokunbo),213000.0,3.3,Petrol,Automatic,Abuja,Dealer,Silver,5820000,14
+CAR-0624,Lexus,2006,Foreign Used (Tokunbo),191900.0,3.4,Petrol,Automatic,Ibadan,Dealer,White,2990000,20
+CAR-0356,Toyota,2017,Foreign Used (Tokunbo),144750.0,2.6,Petrol,Automatic,Ibadan,Dealer,Red,4480000,9
+CAR-0501,Toyota,2020,Foreign Used (Tokunbo),82300.0,4.1,Petrol,Automatic,Abuja,Dealer,Grey,8140000,6
+CAR-1386,Mercedes-Benz,2009,Nigerian Used,329500.0,3.8,Petrol,Automatic,Port Harcourt,Dealer,Silver,2870000,17
+CAR-1323,Honda,2015,Nigerian Used,131700.0,3.5,Petrol,Manual,Kano,Dealer,Silver,3010000,11
+CAR-0282,Lexus,2013,Foreign Used (Tokunbo),127200.0,2.9,Petrol,Automatic,Ibadan,Dealer,Red,5690000,13
+CAR-1264,Lexus,2019,Nigerian Used,97000.0,3.2,Diesel,Automatic,Port Harcourt,Individual,Grey,7830000,7
+CAR-0645,Lexus,2024,Brand New,0.0,3.5,Petrol,Automatic,Abuja,Dealer,Grey,21090000,2
+CAR-0580,Hyundai,2022,Foreign Used (Tokunbo),24500.0,2.2,Petrol,Automatic,Lagos,Dealer,Silver,5980000,4
+CAR-0944,Lexus,2018,Nigerian Used,130200.0,3.1,Petrol,Automatic,Lagos,Dealer,Red,7260000,8
+CAR-0567,Toyota,2011,Foreign Used (Tokunbo),166900.0,3.7,Diesel,Automatic,Abuja,Individual,Red,2340000,15
+CAR-0088,Hyundai,2014,Nigerian Used,195200.0,3.2,Petrol,Automatic,Abuja,Individual,Silver,2610000,12
+CAR-0281,Kia,2008,Nigerian Used,285600.0,2.6,Petrol,Automatic,Abuja,Dealer,Red,1240000,18
+CAR-0968,Honda,2013,Nigerian Used,206900.0,3.4,Petrol,Automatic,Port Harcourt,Dealer,White,2880000,13
+CAR-1186,Lexus,2017,Nigerian Used,102800.0,3.1,Petrol,Manual,Lagos,Dealer,Blue,5200000,9
+CAR-0657,Nissan,2007,Foreign Used (Tokunbo),308600.0,1.9,Petrol,Manual,Lagos,Dealer,White,1390000,19
+CAR-0669,Toyota,2011,Nigerian Used,159300.0,1.6,Petrol,Automatic,Lagos,Individual,Red,1630000,15
+CAR-1238,Toyota,2022,Foreign Used (Tokunbo),52600.0,3.2,Petrol,Automatic,Lagos,Dealer,Grey,8290000,4
+CAR-1490,Honda,2019,Foreign Used (Tokunbo),59100.0,2.5,Petrol,Automatic,Lagos,Dealer,Silver,5320000,7
+CAR-0817,kia,2016,Nigerian Used,55700.0,2.7,Diesel,Automatic,Ibadan,Dealer,White,4290000,10
+CAR-0024,Toyota,2020,Foreign Used (Tokunbo),39100.0,2.7,Diesel,Automatic,Lagos,Individual,Black,6750000,6
+CAR-0663,Honda,2007,Nigerian Used,250100.0,2.6,Petrol,Automatic,Lagos,Individual,Blue,1170000,19
+CAR-1025,Honda,2015,Nigerian Used,71900.0,2.1,Petrol,Automatic,Ibadan,Individual,White,3370000,11
+CAR-1198,Toyota,2022,Brand New,100.0,3.5,Petrol,Automatic,Abuja,Individual,Red,11900000,4
+CAR-0082,Lexus,2015,Nigerian Used,81000.0,3.8,Petrol,Automatic,Lagos,Dealer,Grey,5690000,11
+CAR-0757,Toyota,2022,Foreign Used (Tokunbo),31600.0,2.0,Petrol,Automatic,Lagos,Individual,Blue,5750000,4
+CAR-1276,Ford,2019,Nigerian Used,144750.0,2.5,Hybrid,Automatic,Ibadan,Dealer,Black,4810000,7
+CAR-0008,Honda,2021,Foreign Used (Tokunbo),45800.0,3.3,Diesel,Manual,Lagos,Dealer,Blue,6560000,5
+CAR-0496,HYUNDAI,2006,Nigerian Used,168400.0,2.4,Petrol,Manual,Lagos,Dealer,Black,1100000,20
+CAR-0952,Mercedes-Benz,2019,Nigerian Used,126500.0,2.6,Petrol,Automatic,Kano,Dealer,Grey,8200000,7
+CAR-1255,Toyota,2020,Nigerian Used,115600.0,2.8,Petrol,Automatic,Lagos,Dealer,Grey,7100000,6
+CAR-1499,Toyota,2012,Foreign Used (Tokunbo),241800.0,2.9,Petrol,Manual,Ibadan,Dealer,Red,1960000,14
+CAR-0238,Toyota,2018,Nigerian Used,150500.0,2.2,Hybrid,Manual,Lagos,Dealer,Silver,3380000,8
+CAR-0752,Lexus,2008,Nigerian Used,278700.0,2.2,Petrol,Automatic,Ibadan,Individual,Red,1860000,18
+CAR-1096,Toyota,2006,Nigerian Used,400000.0,2.4,Petrol,Automatic,Lagos,Individual,Grey,720000,20
+CAR-0261,Toyota,2007,Nigerian Used,400000.0,2.4,Diesel,Manual,Ibadan,Dealer,White,990000,19
+CAR-0107,Honda,2022,Brand New,0.0,3.7,Petrol,Automatic,Lagos,Dealer,Red,13400000,4
+CAR-0593,Kia,2020,Foreign Used (Tokunbo),62900.0,3.1,Petrol,Automatic,Ibadan,Dealer,Grey,5890000,6
+CAR-1351,Toyota,2007,Nigerian Used,177500.0,2.3,Petrol,Automatic,Lagos,Individual,Grey,1300000,19
+CAR-0927,Honda,2016,Nigerian Used,168200.0,3.2,Petrol,Automatic,Abuja,Individual,Black,2320000,10
+CAR-1494,Honda,2021,Nigerian Used,81000.0,1.7,Petrol,Automatic,Abuja,Individual,Silver,4060000,5
+CAR-0465,Nissan,2010,Foreign Used (Tokunbo),203000.0,1.8,Petrol,Automatic,Ibadan,Individual,Red,1800000,16
+CAR-1024,Mercedes-Benz,2014,Foreign Used (Tokunbo),200300.0,1.5,Petrol,Automatic,Abuja,Dealer,Silver,4000000,12
+CAR-0334,Toyota,2022,Foreign Used (Tokunbo),49000.0,2.7,Petrol,Automatic,Abuja,Dealer,Red,8340000,4
+CAR-1010,Honda,2016,Nigerian Used,197500.0,2.8,Petrol,Automatic,Lagos,Dealer,Blue,3120000,10
+CAR-1066,Honda,2024,Brand New,100.0,2.9,Petrol,Automatic,Port Harcourt,Dealer,Red,11870000,2
+CAR-0771,Honda,2006,Foreign Used (Tokunbo),229800.0,2.9,Petrol,Automatic,Lagos,Individual,Black,1670000,20
+CAR-1447,Lexus,2009,Nigerian Used,239700.0,2.5,Petrol,Automatic,Port Harcourt,Individual,Blue,2080000,17
+CAR-0611,Honda,2022,Foreign Used (Tokunbo),59500.0,2.6,Diesel,Automatic,Abuja,Individual,White,6870000,4
+CAR-0084,Toyota,2015,Nigerian Used,153300.0,3.3,Diesel,Automatic,Lagos,Dealer,Black,3430000,11
+CAR-0144,Toyota,2019,Foreign Used (Tokunbo),82800.0,2.6,Petrol,Automatic,Ibadan,Dealer,Blue,4890000,7
+CAR-0939,Toyota,2006,Nigerian Used,343200.0,3.1,Diesel,Automatic,Abuja,Individual,Grey,1130000,20
+CAR-0216,Honda,2011,Foreign Used (Tokunbo),267000.0,1.8,Petrol,Automatic,Lagos,Individual,Silver,1790000,15
+CAR-0312,Kia,2022,Foreign Used (Tokunbo),43500.0,3.1,Petrol,Automatic,Ibadan,Dealer,Black,5160000,4
+CAR-0751,Toyota,2022,Foreign Used (Tokunbo),30800.0,2.0,Petrol,Automatic,Ibadan,Individual,Grey,6500000,4
+CAR-1360,Ford,2013,Foreign Used (Tokunbo),143700.0,3.4,Petrol,Automatic,Port Harcourt,Individual,White,2700000,13
+CAR-1275,Toyota,2012,Nigerian Used,157400.0,2.0,Petrol,Automatic,Lagos,Dealer,Silver,2390000,14
+CAR-0432,Kia,2024,Brand New,200.0,2.7,Diesel,Automatic,Abuja,Dealer,Red,10400000,2
+CAR-1188,Hyundai,2009,Nigerian Used,308600.0,2.6,Petrol,Automatic,Ibadan,Dealer,Blue,1200000,17
+CAR-0271,Toyota,2013,Foreign Used (Tokunbo),229300.0,3.0,Petrol,Automatic,Lagos,Individual,Black,3380000,13
+CAR-1377,Toyota,2015,Nigerian Used,249600.0,2.8,Hybrid,Automatic,Kano,Dealer,Black,2480000,11
+CAR-1381,Honda,2014,Nigerian Used,228800.0,1.8,Petrol,Manual,Port Harcourt,Individual,Black,1790000,12
+CAR-1083,Kia,2021,Foreign Used (Tokunbo),47500.0,3.2,Petrol,Automatic,Ibadan,Individual,White,5060000,5
+CAR-0516,Kia,2020,Nigerian Used,82000.0,2.4,Petrol,Manual,Lagos,Dealer,Silver,3350000,6
+CAR-0498,Toyota,2008,Foreign Used (Tokunbo),327400.0,2.9,Petrol,Automatic,Kano,Dealer,Red,1990000,18
+CAR-0194,Nissan,2008,Nigerian Used,400000.0,1.2,Petrol,Manual,Abuja,Dealer,White,740000,18
+CAR-0497,Lexus,2006,Nigerian Used,270700.0,3.1,Petrol,Automatic,Abuja,Dealer,Red,1680000,20
+CAR-0870,Hyundai,2022,Brand New,144750.0,1.9,Diesel,Automatic,Lagos,Dealer,Silver,9930000,4
+CAR-1353,Toyota,2022,Brand New,300.0,2.4,Petrol,Automatic,Kano,Dealer,Red,12070000,4
+CAR-1081,Toyota,2013,Foreign Used (Tokunbo),105700.0,2.4,Petrol,Automatic,Kano,Dealer,Red,3270000,13
+CAR-0908,Toyota,2021,Nigerian Used,144750.0,2.0,Petrol,Automatic,Ibadan,Individual,Black,4500000,5
+CAR-1492,Hyundai,2008,Foreign Used (Tokunbo),204300.0,2.7,Petrol,Automatic,Kano,Individual,Silver,1590000,18
+CAR-1005,Toyota,2013,Foreign Used (Tokunbo),180200.0,1.6,Petrol,Manual,Port Harcourt,Dealer,Silver,2640000,13
+CAR-1392,Toyota,2019,Nigerian Used,88000.0,1.8,Petrol,Automatic,Lagos,Individual,Black,4110000,7
+CAR-0811,Honda,2018,Foreign Used (Tokunbo),122400.0,1.4,Diesel,Automatic,Ibadan,Individual,Red,3330000,8
+CAR-1406,Honda,2017,Foreign Used (Tokunbo),79300.0,2.0,Hybrid,Automatic,Port Harcourt,Individual,Grey,4440000,9
+CAR-0545,Hyundai,2009,Foreign Used (Tokunbo),253400.0,3.0,Petrol,Automatic,Abuja,Dealer,Black,1570000,17
+CAR-0308,Kia,2010,Foreign Used (Tokunbo),230300.0,3.4,Petrol,Automatic,Port Harcourt,Dealer,Grey,1940000,16
+CAR-1477,Toyota,2013,Foreign Used (Tokunbo),142500.0,2.6,Petrol,Automatic,Lagos,Dealer,Silver,3300000,13
+CAR-0339,Kia,2008,Nigerian Used,144750.0,2.4,Petrol,Automatic,Lagos,Dealer,Silver,1370000,18
+CAR-0366,Hyundai,2023,Brand New,200.0,1.4,Petrol,Automatic,Kano,Dealer,White,10340000,3
+CAR-0290,Honda,2022,Nigerian Used,28200.0,2.5,Diesel,Automatic,Lagos,Dealer,White,4420000,4
+CAR-1346,Lexus,2012,Foreign Used (Tokunbo),169800.0,2.8,Petrol,Automatic,Ibadan,Individual,White,4980000,14
+CAR-1102,Honda,2011,Foreign Used (Tokunbo),132100.0,2.5,Petrol,Automatic,Port Harcourt,Individual,Red,2830000,15
+CAR-1389,Lexus,2016,Nigerian Used,194500.0,2.9,Diesel,Automatic,Ibadan,Dealer,White,5850000,10
+CAR-0492,Nissan,2017,Nigerian Used,106700.0,3.8,Petrol,Automatic,Lagos,Dealer,Black,3530000,9
+CAR-1387,Nissan,2024,Brand New,100.0,2.5,Petrol,Automatic,Port Harcourt,Dealer,Red,13060000,2
+CAR-0711,Hyundai,2017,Nigerian Used,123400.0,2.9,Petrol,Manual,Ibadan,Dealer,Grey,2630000,9
+CAR-0849,Toyota,2021,Foreign Used (Tokunbo),70300.0,3.2,Petrol,Automatic,Kano,Individual,Black,6190000,5
+CAR-1475,Hyundai,2016,Nigerian Used,212000.0,2.5,Petrol,Automatic,Lagos,Individual,Black,2180000,10
+CAR-0901,Toyota,2016,Nigerian Used,219800.0,3.0,Petrol,Automatic,Lagos,Dealer,Silver,3400000,10
+CAR-1167,Lexus,2022,Brand New,200.0,2.6,Diesel,Automatic,Kano,Dealer,Red,22080000,4
+CAR-0882,Nissan,2010,Foreign Used (Tokunbo),238600.0,1.2,Petrol,Automatic,Kano,Individual,Silver,1910000,16
+CAR-1466,TOYOTA,2013,Nigerian Used,237800.0,2.6,Petrol,Automatic,Port Harcourt,Dealer,Silver,2100000,13
+CAR-0792,Lexus,2021,Foreign Used (Tokunbo),65400.0,2.5,Petrol,Automatic,Lagos,Dealer,Blue,10280000,5
+CAR-0951,Honda,2018,Nigerian Used,186900.0,3.0,Diesel,Automatic,Kano,Dealer,Grey,3390000,8
+CAR-0891,Lexus,2017,Nigerian Used,137100.0,2.2,Petrol,Automatic,Abuja,Dealer,Silver,7430000,9
+CAR-1183,Lexus,2012,Nigerian Used,242900.0,3.2,Petrol,Automatic,Lagos,Dealer,White,3900000,14
+CAR-0766,Toyota,2013,Foreign Used (Tokunbo),194900.0,2.3,Petrol,Automatic,Port Harcourt,Individual,Silver,2280000,13
+CAR-0826,Honda,2018,Nigerian Used,136900.0,2.1,Diesel,Automatic,Ibadan,Dealer,Black,2970000,8
+CAR-0988,Hyundai,2007,Nigerian Used,346600.0,2.5,Petrol,Automatic,Port Harcourt,Dealer,Blue,1070000,19
+CAR-1224,TOYOTA,2013,Foreign Used (Tokunbo),203000.0,2.7,Petrol,Automatic,Abuja,Individual,Silver,2660000,13
+CAR-0080,Ford,2020,Nigerian Used,56900.0,1.9,Petrol,Manual,Abuja,Dealer,Red,3560000,6
+CAR-1249,Hyundai,2019,Nigerian Used,122900.0,2.4,Petrol,Automatic,Lagos,Dealer,Silver,3660000,7
+CAR-0979,Hyundai,2013,Nigerian Used,217700.0,2.1,Petrol,Automatic,Lagos,Individual,Grey,1920000,13
+CAR-1342,Hyundai,2014,Foreign Used (Tokunbo),209900.0,2.6,Petrol,Automatic,Kano,Individual,Black,3170000,12
+CAR-0823,Mercedes-Benz,2009,Foreign Used (Tokunbo),204600.0,2.6,Petrol,Manual,Abuja,Individual,Black,3520000,17
+CAR-1202,Toyota,2013,Foreign Used (Tokunbo),95100.0,2.0,Petrol,Automatic,Abuja,Dealer,Blue,3120000,13
+CAR-1367,Toyota,2008,Foreign Used (Tokunbo),227400.0,2.2,Petrol,Automatic,Ibadan,Individual,Black,1920000,18
+CAR-0052,Nissan,2021,Nigerian Used,26700.0,2.6,Petrol,Automatic,Abuja,Dealer,Blue,5610000,5
+CAR-0109,Honda,2016,Foreign Used (Tokunbo),148400.0,2.5,Petrol,Automatic,Kano,Dealer,Blue,3100000,10
+CAR-0522,Lexus,2012,Nigerian Used,163300.0,4.4,Petrol,Automatic,Kano,Dealer,White,3920000,14
+CAR-1222,Mercedes-Benz,2014,Nigerian Used,175500.0,1.7,Petrol,Automatic,Abuja,Dealer,Red,4840000,12
+CAR-1113,Nissan,2006,Foreign Used (Tokunbo),100900.0,2.6,Petrol,Automatic,Lagos,Individual,Red,1410000,20
+CAR-0195,Toyota,2013,Foreign Used (Tokunbo),156400.0,3.1,Petrol,Automatic,Abuja,Dealer,White,2590000,13
+CAR-1060,Honda,2013,Foreign Used (Tokunbo),124300.0,3.2,Petrol,Automatic,Kano,Individual,Blue,2750000,13
+CAR-0076,Nissan,2014,Nigerian Used,222800.0,1.9,Petrol,Automatic,Lagos,Dealer,Blue,2710000,12
+CAR-0428,Ford,2022,Nigerian Used,42500.0,2.6,Petrol,Automatic,Ibadan,Dealer,Silver,5960000,4
+CAR-0162,Toyota,2019,Foreign Used (Tokunbo),92600.0,2.2,Petrol,Automatic,Abuja,Individual,White,5100000,7
+CAR-0918,Mercedes-Benz,2008,Foreign Used (Tokunbo),144750.0,3.3,Petrol,Automatic,Ibadan,Dealer,Black,3160000,18
+CAR-0759,Toyota,2020,Foreign Used (Tokunbo),55900.0,3.4,Petrol,Manual,Ibadan,Dealer,Grey,7000000,6
+CAR-0117,Toyota,2015,Nigerian Used,202300.0,2.5,Petrol,Automatic,Port Harcourt,Dealer,Grey,2540000,11
+CAR-1019,Hyundai,2021,Nigerian Used,87700.0,1.7,Petrol,Automatic,Lagos,Individual,White,3740000,5
+CAR-0058,Toyota,2014,Nigerian Used,70400.0,2.0,Petrol,Automatic,Abuja,Dealer,Blue,2520000,12
+CAR-0257,Lexus,2012,Foreign Used (Tokunbo),227000.0,2.3,Petrol,Automatic,Lagos,Dealer,Grey,4540000,14
+CAR-1014,Toyota,2013,Foreign Used (Tokunbo),176600.0,2.6,Petrol,Automatic,Lagos,Dealer,White,3660000,13
+CAR-0196,Hyundai,2022,Nigerian Used,47800.0,1.4,Diesel,Automatic,Abuja,Individual,Black,4640000,4
+CAR-0487,Toyota,2023,Brand New,200.0,2.3,Petrol,Automatic,Lagos,Individual,Blue,14070000,3
+CAR-0763,Ford,2015,Foreign Used (Tokunbo),85400.0,1.7,Petrol,Manual,Lagos,Dealer,Grey,3070000,11
+CAR-0106,Honda,2012,Nigerian Used,299700.0,2.3,Petrol,Automatic,Abuja,Dealer,Black,1760000,14
+CAR-0885,Honda,2014,Nigerian Used,197000.0,2.3,Petrol,Automatic,Lagos,Dealer,Red,2560000,12
+CAR-1462,Nissan,2007,Foreign Used (Tokunbo),223000.0,2.7,Petrol,Automatic,Kano,Individual,Red,1450000,19
+CAR-0269,Ford,2016,Foreign Used (Tokunbo),143800.0,2.5,Diesel,Automatic,Abuja,Dealer,Black,3180000,10
+CAR-0781,Toyota,2020,Foreign Used (Tokunbo),71600.0,2.3,Petrol,Automatic,Kano,Dealer,White,7830000,6
+CAR-0708,Kia,2020,Foreign Used (Tokunbo),64700.0,1.2,Petrol,Automatic,Ibadan,Dealer,Silver,3400000,6
+CAR-0799,Toyota,2013,Nigerian Used,112400.0,1.8,Petrol,Automatic,Kano,Individual,Black,2270000,13
+CAR-0179,Honda,2015,Nigerian Used,203500.0,2.1,Hybrid,Automatic,Ibadan,Dealer,Silver,2470000,11
+CAR-0490,Toyota,2023,Brand New,100.0,2.3,Petrol,Automatic,Lagos,Dealer,Grey,12140000,3
+CAR-0173,Mercedes-Benz,2009,Nigerian Used,144750.0,3.1,Petrol,Automatic,Port Harcourt,Individual,White,2020000,17
+CAR-0369,Toyota,2013,Nigerian Used,223500.0,3.1,Petrol,Automatic,Ibadan,Individual,Blue,2220000,13
+CAR-1061,Toyota,2007,Nigerian Used,280400.0,2.7,Petrol,Automatic,Lagos,Dealer,Grey,1060000,19
+CAR-0977,Toyota,2013,Nigerian Used,230700.0,3.1,Petrol,Automatic,Ibadan,Dealer,Black,2660000,13
+CAR-0789,Toyota,2019,Nigerian Used,83400.0,1.8,Petrol,Automatic,Port Harcourt,Individual,Grey,3650000,7
+CAR-1403,Ford,2016,Nigerian Used,60400.0,2.0,Petrol,Automatic,Abuja,Dealer,Black,3340000,10
+CAR-0671,Toyota,2018,Foreign Used (Tokunbo),118600.0,4.2,Petrol,Automatic,Ibadan,Individual,Grey,5560000,8
+CAR-0616,Toyota,2020,Nigerian Used,81900.0,2.9,Petrol,Automatic,Abuja,Dealer,White,5460000,6
+CAR-0344,Honda,2014,Foreign Used (Tokunbo),69600.0,2.0,Petrol,Automatic,Abuja,Dealer,Silver,3300000,12
+CAR-0786,Honda,2015,Nigerian Used,271000.0,2.0,Petrol,Automatic,Kano,Dealer,Silver,1980000,11
+CAR-0739,Mercedes-Benz,2007,Nigerian Used,400000.0,2.5,Petrol,Automatic,Lagos,Dealer,Red,1770000,19
+CAR-1265,Toyota,2014,Nigerian Used,146200.0,2.8,Petrol,Automatic,Lagos,Dealer,Black,2850000,12
+CAR-0438,Honda,2018,Nigerian Used,141900.0,3.0,Petrol,Automatic,Kano,Individual,White,3390000,8
+CAR-0906,Toyota,2008,Nigerian Used,309800.0,2.7,Petrol,Automatic,Lagos,Dealer,Grey,1790000,18
+CAR-0111,Nissan,2010,Nigerian Used,400000.0,2.6,Petrol,Automatic,Port Harcourt,Dealer,Red,1140000,16
+CAR-0112,Honda,2006,Foreign Used (Tokunbo),389900.0,2.7,Petrol,Automatic,Ibadan,Dealer,Red,1270000,20
+CAR-0489,Honda,2006,Foreign Used (Tokunbo),332200.0,2.2,Diesel,Automatic,Abuja,Dealer,Red,1220000,20
+CAR-1033,Kia,2016,Foreign Used (Tokunbo),116900.0,2.0,Diesel,Automatic,Lagos,Individual,Black,3010000,10
+CAR-1231,Toyota,2011,Foreign Used (Tokunbo),94400.0,2.9,Petrol,Manual,Lagos,Dealer,Blue,2810000,15
+CAR-0729,Toyota,2017,Nigerian Used,177000.0,1.8,Petrol,Automatic,Lagos,Individual,Black,3260000,9
+CAR-0402,Toyota,2010,Foreign Used (Tokunbo),152500.0,2.0,Petrol,Manual,Abuja,Dealer,Black,1650000,16
+CAR-0433,TOYOTA,2021,Foreign Used (Tokunbo),64900.0,2.8,Petrol,Automatic,Port Harcourt,Dealer,Silver,5530000,5
+CAR-0352,Lexus,2007,Nigerian Used,398800.0,2.5,Petrol,Automatic,Abuja,Individual,Silver,1780000,19
+CAR-0542,Toyota,2019,Foreign Used (Tokunbo),69700.0,2.2,Petrol,Automatic,Abuja,Individual,Grey,5550000,7
+CAR-0357,Kia,2014,Nigerian Used,147500.0,1.9,Hybrid,Manual,Kano,Dealer,Silver,2290000,12
+CAR-1125,Honda,2012,Foreign Used (Tokunbo),120700.0,2.4,Petrol,Automatic,Lagos,Dealer,Blue,2840000,14
+CAR-0483,Toyota,2010,Foreign Used (Tokunbo),96100.0,3.5,Petrol,Automatic,Abuja,Dealer,Red,2280000,16
+CAR-0845,Hyundai,2009,Foreign Used (Tokunbo),188000.0,2.3,Petrol,Automatic,Port Harcourt,Dealer,Blue,1810000,17
+CAR-1404,ford,2016,Nigerian Used,158100.0,2.7,Petrol,Automatic,Lagos,Dealer,White,2940000,10
+CAR-0547,Mercedes-Benz,2012,Nigerian Used,130900.0,2.7,Petrol,Automatic,Lagos,Individual,White,4990000,14
+CAR-0471,Ford,2019,Nigerian Used,153100.0,2.2,Diesel,Automatic,Lagos,Individual,Grey,2870000,7
+CAR-0520,Nissan,2016,Foreign Used (Tokunbo),82800.0,1.2,Petrol,Automatic,Lagos,Individual,Black,3770000,10
+CAR-0578,Honda,2016,Foreign Used (Tokunbo),144750.0,2.5,Petrol,Automatic,Ibadan,Individual,Silver,3740000,10
+CAR-0881,Honda,2014,Foreign Used (Tokunbo),158800.0,2.7,Petrol,Automatic,Abuja,Individual,Red,3130000,12
+CAR-1298,Honda,2016,Foreign Used (Tokunbo),102300.0,2.2,Petrol,Automatic,Abuja,Dealer,Red,3560000,10
+CAR-0429,Lexus,2010,Foreign Used (Tokunbo),189600.0,3.1,Petrol,Automatic,Kano,Individual,White,2600000,16
+CAR-1120,Toyota,2019,Foreign Used (Tokunbo),81700.0,3.4,Diesel,Automatic,Lagos,Dealer,Grey,7360000,7
+CAR-1273,Nissan,2012,Nigerian Used,287000.0,2.5,Hybrid,Automatic,Abuja,Dealer,Grey,2060000,14
+CAR-0033,Nissan,2013,Foreign Used (Tokunbo),149100.0,1.8,Petrol,Automatic,Lagos,Individual,Silver,2560000,13
+CAR-0967,Honda,2015,Foreign Used (Tokunbo),99600.0,2.0,Diesel,Automatic,Abuja,Dealer,Silver,2770000,11
+CAR-1067,Mercedes-Benz,2022,Brand New,0.0,4.0,Petrol,Manual,Lagos,Individual,Silver,20330000,4
+CAR-0586,Toyota,2016,Nigerian Used,158600.0,3.9,Petrol,Automatic,Lagos,Dealer,Grey,3670000,10
+CAR-0577,Hyundai,2007,Foreign Used (Tokunbo),173600.0,2.5,Petrol,Automatic,Lagos,Individual,White,1940000,19
+CAR-0021,Lexus,2007,Nigerian Used,203600.0,3.2,Petrol,Automatic,Ibadan,Dealer,Grey,2220000,19
+CAR-1175,Toyota,2009,Nigerian Used,312600.0,2.5,Petrol,Manual,Lagos,Dealer,White,1410000,17
+CAR-0902,Nissan,2009,Nigerian Used,343400.0,2.5,Diesel,Manual,Port Harcourt,Dealer,Black,950000,17
+CAR-0326,Toyota,2022,Brand New,300.0,2.9,Petrol,Automatic,Kano,Individual,Black,12630000,4
+CAR-0517,Toyota,2006,Nigerian Used,280100.0,2.5,Petrol,Automatic,Kano,Individual,Red,850000,20
+CAR-0328,Lexus,2017,Nigerian Used,144750.0,2.7,Petrol,Automatic,Ibadan,Individual,Grey,5500000,9
+CAR-1211,Honda,2022,Brand New,300.0,3.1,Petrol,Automatic,Kano,Individual,Black,10890000,4
+CAR-0445,Mercedes-Benz,2012,Nigerian Used,171300.0,2.8,Petrol,Automatic,Lagos,Dealer,White,4960000,14
+CAR-0105,Mercedes-Benz,2013,Nigerian Used,139600.0,3.5,Petrol,Automatic,Lagos,Dealer,Grey,6010000,13
+CAR-1047,Toyota,2009,Nigerian Used,206400.0,2.4,Petrol,Automatic,Lagos,Individual,Red,1440000,17
+CAR-0090,Honda,2020,Foreign Used (Tokunbo),69900.0,3.1,Petrol,Automatic,Abuja,Dealer,Grey,6020000,6
+CAR-1355,Kia,2015,Foreign Used (Tokunbo),129600.0,4.6,Petrol,Automatic,Ibadan,Individual,Red,4110000,11
+CAR-0986,Ford,2007,Nigerian Used,168100.0,2.0,Petrol,Automatic,Port Harcourt,Dealer,Grey,1140000,19
+CAR-0055,Toyota,2017,Nigerian Used,78000.0,2.3,Petrol,Automatic,Lagos,Dealer,White,4800000,9
+CAR-0389,Toyota,2019,Foreign Used (Tokunbo),69500.0,3.0,Petrol,Automatic,Ibadan,Dealer,Silver,6240000,7
+CAR-0315,Toyota,2022,Nigerian Used,63600.0,1.7,Petrol,Automatic,Port Harcourt,Dealer,Black,4980000,4
+CAR-1133,Nissan,2006,Foreign Used (Tokunbo),166200.0,2.6,Petrol,Automatic,Abuja,Dealer,White,1640000,20
+CAR-1039,Honda,2023,Brand New,200.0,2.7,Petrol,Automatic,Ibadan,Dealer,Grey,10990000,3
+CAR-1214,Toyota,2011,Nigerian Used,117600.0,1.7,Diesel,Automatic,Abuja,Dealer,Blue,2110000,15
+CAR-0343,Mercedes-Benz,2010,Nigerian Used,377600.0,2.5,Petrol,Automatic,Abuja,Individual,Silver,2440000,16
+CAR-0203,Toyota,2020,Nigerian Used,147400.0,1.8,Petrol,Automatic,Lagos,Dealer,Blue,4450000,6
+CAR-0037,Lexus,2010,Foreign Used (Tokunbo),193800.0,4.1,Petrol,Automatic,Abuja,Dealer,Silver,4100000,16
+CAR-1411,Nissan,2013,Foreign Used (Tokunbo),116000.0,2.1,Diesel,Automatic,Abuja,Individual,Black,2620000,13
+CAR-0317,Ford,2024,Brand New,100.0,2.5,Diesel,Automatic,Ibadan,Dealer,Grey,13030000,2
+CAR-0180,Ford,2014,Nigerian Used,144400.0,2.5,Petrol,Automatic,Lagos,Individual,Silver,2130000,12
+CAR-0360,Toyota,2006,Foreign Used (Tokunbo),295200.0,2.0,Petrol,Manual,Lagos,Dealer,Red,1280000,20
+CAR-0719,Hyundai,2022,Foreign Used (Tokunbo),45600.0,3.2,Diesel,Automatic,Port Harcourt,Dealer,Silver,6220000,4
+CAR-0572,Nissan,2020,Nigerian Used,144750.0,2.3,Petrol,Automatic,Lagos,Dealer,Silver,4910000,6
+CAR-0508,Hyundai,2015,Foreign Used (Tokunbo),125600.0,3.2,Petrol,Automatic,Abuja,Individual,Grey,3310000,11
+CAR-0484,Toyota,2010,Foreign Used (Tokunbo),269800.0,2.5,Petrol,Automatic,Lagos,Individual,Silver,2010000,16
+CAR-0259,Honda,2009,Nigerian Used,234800.0,2.2,Petrol,Automatic,Ibadan,Individual,Silver,1170000,17
+CAR-1220,Mercedes-Benz,2021,Foreign Used (Tokunbo),23900.0,4.6,Petrol,Automatic,Kano,Individual,White,16640000,5
+CAR-0152,Kia,2016,Foreign Used (Tokunbo),148400.0,1.7,Petrol,Automatic,Lagos,Dealer,Black,3690000,10
+CAR-0550,Toyota,2015,Foreign Used (Tokunbo),97200.0,2.8,Petrol,Automatic,Kano,Individual,Silver,4230000,11
+CAR-1476,Lexus,2021,Foreign Used (Tokunbo),74400.0,3.8,Petrol,Automatic,Lagos,Individual,Red,12780000,5
+CAR-0140,Mercedes-Benz,2015,Foreign Used (Tokunbo),168200.0,3.1,Petrol,Automatic,Ibadan,Individual,Red,4820000,11
+CAR-0449,Honda,2020,Foreign Used (Tokunbo),108400.0,1.8,Petrol,Automatic,Ibadan,Dealer,Grey,5600000,6
+CAR-0159,Honda,2011,Nigerian Used,334300.0,2.5,Petrol,Automatic,Lagos,Individual,Grey,1720000,15
+CAR-1087,Toyota,2021,Nigerian Used,76700.0,1.9,Petrol,Automatic,Lagos,Dealer,White,4610000,5
+CAR-0539,Nissan,2017,Foreign Used (Tokunbo),134200.0,1.9,Petrol,Automatic,Ibadan,Dealer,Black,3110000,9
+CAR-0991,Nissan,2017,Foreign Used (Tokunbo),144750.0,1.7,Petrol,Automatic,Port Harcourt,Dealer,White,3090000,9
+CAR-1210,Hyundai,2020,Foreign Used (Tokunbo),52400.0,2.3,Petrol,Automatic,Ibadan,Dealer,Blue,7580000,6
+CAR-1085,Lexus,2010,Nigerian Used,144750.0,2.8,Petrol,Automatic,Port Harcourt,Dealer,Blue,2700000,16
+CAR-1288,Honda,2022,Foreign Used (Tokunbo),32300.0,2.8,Petrol,Automatic,Kano,Dealer,Blue,4850000,4
+CAR-0984,Toyota,2010,Nigerian Used,173000.0,1.7,Petrol,Automatic,Lagos,Individual,Black,1600000,16
+CAR-0298,Toyota,2014,Nigerian Used,217100.0,1.2,Petrol,Automatic,Ibadan,Dealer,Silver,1980000,12
+CAR-1192,Lexus,2017,Nigerian Used,84400.0,4.0,Petrol,Automatic,Port Harcourt,Dealer,Red,5410000,9
+CAR-1104,Hyundai,2009,Nigerian Used,333200.0,4.1,Petrol,Manual,Lagos,Dealer,White,1640000,17
+CAR-0854,Ford,2009,Nigerian Used,218900.0,3.1,Petrol,Automatic,Port Harcourt,Dealer,White,1230000,17
+CAR-1215,Honda,2009,Foreign Used (Tokunbo),217500.0,1.5,Petrol,Automatic,Abuja,Individual,Silver,1610000,17
+CAR-0378,Honda,2013,Foreign Used (Tokunbo),174100.0,3.0,Petrol,Automatic,Abuja,Individual,Blue,3130000,13
+CAR-0190,Hyundai,2008,Nigerian Used,274800.0,2.6,Petrol,Automatic,Lagos,Individual,Grey,1630000,18
+CAR-1078,Toyota,2017,Nigerian Used,155700.0,2.1,Petrol,Automatic,Kano,Dealer,Blue,4020000,9
+CAR-0135,Toyota,2014,Nigerian Used,211200.0,2.0,Petrol,Automatic,Kano,Dealer,Grey,2490000,12
+CAR-0115,Honda,2010,Foreign Used (Tokunbo),159100.0,2.1,Petrol,Manual,Port Harcourt,Individual,Blue,1540000,16
+CAR-1021,Toyota,2019,Nigerian Used,118400.0,2.8,Petrol,Automatic,Port Harcourt,Dealer,Red,4340000,7
+CAR-1172,Toyota,2022,Foreign Used (Tokunbo),26700.0,2.8,Petrol,Automatic,Lagos,Individual,Red,6620000,4
+CAR-0709,Toyota,2009,Foreign Used (Tokunbo),63600.0,2.5,Petrol,Automatic,Port Harcourt,Dealer,White,2150000,17
+CAR-0843,Kia,2015,Nigerian Used,187600.0,1.9,Petrol,Automatic,Abuja,Dealer,Silver,2580000,11
+CAR-0306,Toyota,2021,Foreign Used (Tokunbo),50400.0,2.7,Diesel,Automatic,Lagos,Dealer,Silver,7220000,5
+CAR-0935,Toyota,2014,Nigerian Used,219900.0,2.5,Petrol,Automatic,Lagos,Dealer,White,2840000,12
+CAR-1187,nissan,2021,Nigerian Used,43000.0,3.9,Petrol,Automatic,Port Harcourt,Dealer,White,4870000,5
+CAR-0721,Lexus,2021,Foreign Used (Tokunbo),57100.0,2.6,Petrol,Automatic,Lagos,Individual,Blue,8980000,5
+CAR-1432,Ford,2019,Foreign Used (Tokunbo),144750.0,2.8,Diesel,Automatic,Lagos,Dealer,Silver,5270000,7
+CAR-1086,Hyundai,2016,Nigerian Used,142800.0,3.8,Petrol,Automatic,Abuja,Individual,Blue,3200000,10
+CAR-0672,Kia,2010,Nigerian Used,395000.0,3.0,Petrol,Automatic,Ibadan,Dealer,White,1420000,16
+CAR-0400,Mercedes-Benz,2008,Foreign Used (Tokunbo),155000.0,3.6,Petrol,Automatic,Lagos,Dealer,Grey,4730000,18
+CAR-0912,Nissan,2014,Foreign Used (Tokunbo),177900.0,2.6,Petrol,Automatic,Ibadan,Dealer,Blue,2120000,12
+CAR-0056,Hyundai,2009,Foreign Used (Tokunbo),269000.0,2.8,Petrol,Automatic,Lagos,Dealer,Black,1910000,17
+CAR-1453,Kia,2008,Foreign Used (Tokunbo),214800.0,1.6,Petrol,Automatic,Ibadan,Dealer,White,1340000,18
+CAR-0966,Mercedes-Benz,2023,Brand New,300.0,2.5,Petrol,Automatic,Lagos,Dealer,Blue,17970000,3
+CAR-0012,Hyundai,2022,Nigerian Used,45200.0,2.1,Petrol,Automatic,Ibadan,Dealer,Grey,4430000,4
+CAR-0150,Nissan,2006,Nigerian Used,400000.0,2.0,Hybrid,Automatic,Lagos,Dealer,Silver,840000,20
+CAR-1139,HONDA,2008,Foreign Used (Tokunbo),242400.0,2.5,Diesel,Automatic,Ibadan,Dealer,Grey,1630000,18
+CAR-0896,Toyota,2006,Nigerian Used,319900.0,1.2,Petrol,Manual,Lagos,Individual,White,720000,20
+CAR-0502,Toyota,2020,Foreign Used (Tokunbo),56100.0,1.8,Petrol,Automatic,Lagos,Dealer,White,5670000,6
+CAR-1397,Honda,2009,Foreign Used (Tokunbo),257300.0,1.5,Petrol,Automatic,Lagos,Dealer,Red,1430000,17
+CAR-1079,Kia,2021,Nigerian Used,110200.0,2.5,Petrol,Manual,Lagos,Dealer,Black,5030000,5
+CAR-0948,Honda,2013,Foreign Used (Tokunbo),139500.0,2.3,Petrol,Automatic,Ibadan,Dealer,Silver,3090000,13
+CAR-0371,Hyundai,2016,Foreign Used (Tokunbo),90800.0,1.9,Petrol,Automatic,Port Harcourt,Dealer,Black,3860000,10
+CAR-0641,Toyota,2016,Nigerian Used,123100.0,2.1,Petrol,Automatic,Ibadan,Individual,Black,3390000,10
+CAR-0584,Lexus,2013,Nigerian Used,201000.0,2.9,Petrol,Automatic,Lagos,Dealer,Blue,3830000,13
+CAR-0355,Honda,2011,Foreign Used (Tokunbo),271000.0,3.6,Petrol,Automatic,Abuja,Dealer,Red,2410000,15
+CAR-0464,Toyota,2019,Foreign Used (Tokunbo),39300.0,2.6,Hybrid,Automatic,Port Harcourt,Dealer,Blue,5740000,7
+CAR-0658,Lexus,2010,Nigerian Used,51400.0,3.4,Petrol,Automatic,Lagos,Dealer,White,3090000,16
+CAR-0258,Toyota,2009,Nigerian Used,267200.0,4.3,Petrol,Automatic,Kano,Dealer,White,1760000,17
+CAR-0552,Hyundai,2017,Nigerian Used,137900.0,2.9,Petrol,Automatic,Abuja,Individual,Black,2810000,9
+CAR-1223,Kia,2006,Nigerian Used,331800.0,1.2,Petrol,Automatic,Ibadan,Dealer,Black,750000,20
+CAR-0610,Toyota,2010,Nigerian Used,122400.0,2.3,Petrol,Automatic,Lagos,Individual,Grey,1830000,16
+CAR-0164,Lexus,2019,Nigerian Used,81400.0,3.1,Petrol,Automatic,Port Harcourt,Dealer,Silver,7080000,7
+CAR-0237,Toyota,2011,Nigerian Used,-1.0,1.8,Petrol,Automatic,Ibadan,Dealer,White,1860000,15
+CAR-0439,Toyota,2012,Nigerian Used,233400.0,2.5,Petrol,Automatic,Ibadan,Dealer,Red,2210000,14
+CAR-1031,Toyota,2010,Nigerian Used,244700.0,2.5,Petrol,Automatic,Lagos,Dealer,Blue,1690000,16
+CAR-0809,Lexus,2018,Foreign Used (Tokunbo),118600.0,4.1,Petrol,Automatic,Lagos,Individual,Grey,9430000,8
+CAR-0506,Nissan,2006,Nigerian Used,349000.0,2.6,Petrol,Automatic,Lagos,Dealer,Black,700000,20
+CAR-0299,Mercedes-Benz,2019,Foreign Used (Tokunbo),82900.0,2.6,Petrol,Automatic,Lagos,Dealer,Blue,12620000,7
+CAR-0548,Ford,2007,Nigerian Used,144750.0,2.1,Diesel,Automatic,Lagos,Dealer,White,950000,19
+CAR-0065,Nissan,2022,Nigerian Used,52300.0,1.9,Petrol,Automatic,Lagos,Dealer,Red,4070000,4
+CAR-1015,Kia,2018,Nigerian Used,81500.0,3.4,Petrol,Automatic,Port Harcourt,Dealer,White,3350000,8
+CAR-0841,Kia,2020,Foreign Used (Tokunbo),49300.0,2.4,Hybrid,Automatic,Abuja,Individual,Black,4980000,6
+CAR-0970,Toyota,2023,Brand New,0.0,2.2,Petrol,Automatic,Lagos,Dealer,Black,13370000,3
+CAR-1182,Kia,2018,Nigerian Used,124400.0,2.0,Diesel,Automatic,Lagos,Dealer,Red,3100000,8
+CAR-1230,Ford,2017,Nigerian Used,197800.0,2.5,Petrol,Manual,Lagos,Individual,Grey,2730000,9
+CAR-0615,Nissan,2014,Foreign Used (Tokunbo),113000.0,3.6,Petrol,Automatic,Ibadan,Dealer,Grey,2970000,12
+CAR-0213,Lexus,2023,Brand New,300.0,3.7,Petrol,Automatic,Lagos,Individual,Black,20580000,3
+CAR-0359,Honda,2014,Foreign Used (Tokunbo),108700.0,1.5,Petrol,Automatic,Lagos,Dealer,Blue,2880000,12
+CAR-0997,Ford,2020,Foreign Used (Tokunbo),70000.0,2.5,Petrol,Automatic,Kano,Dealer,Grey,5630000,6
+CAR-1248,Kia,2010,Foreign Used (Tokunbo),122500.0,1.2,Petrol,Automatic,Lagos,Individual,Red,1660000,16
+CAR-1282,Toyota,2011,Foreign Used (Tokunbo),187700.0,2.2,Diesel,Manual,Port Harcourt,Individual,White,2000000,15
+CAR-0773,Hyundai,2021,Nigerian Used,72000.0,2.7,Petrol,Automatic,Lagos,Dealer,Black,4320000,5
+CAR-1151,Lexus,2006,Foreign Used (Tokunbo),156000.0,2.0,Diesel,Automatic,Port Harcourt,Individual,Silver,2300000,20
+CAR-0687,Hyundai,2007,Foreign Used (Tokunbo),237500.0,3.0,Petrol,Automatic,Kano,Dealer,Red,1420000,19
+CAR-1413,Mercedes-Benz,2016,Nigerian Used,143000.0,3.3,Petrol,Automatic,Abuja,Dealer,Silver,7800000,10
+CAR-1243,Honda,2019,Foreign Used (Tokunbo),105400.0,3.2,Petrol,Automatic,Abuja,Dealer,Black,5620000,7
+CAR-0999,KIA,2012,Nigerian Used,199400.0,3.3,Petrol,Automatic,Ibadan,Individual,Red,1750000,14
+CAR-1030,Toyota,2011,Nigerian Used,251900.0,2.0,Hybrid,Automatic,Abuja,Individual,Blue,1670000,15
+CAR-0554,Honda,2013,Foreign Used (Tokunbo),193100.0,2.6,Petrol,Automatic,Ibadan,Dealer,Blue,2460000,13
+CAR-0074,Kia,2021,Nigerian Used,92900.0,2.3,Petrol,Automatic,Abuja,Dealer,Blue,4560000,5
+CAR-1203,Honda,2016,Nigerian Used,178600.0,2.4,Petrol,Automatic,Kano,Dealer,Silver,3840000,10
+CAR-1340,Kia,2017,Foreign Used (Tokunbo),118900.0,2.0,Petrol,Automatic,Lagos,Dealer,Black,2510000,9
+CAR-1178,Mercedes-Benz,2007,Nigerian Used,269900.0,2.6,Petrol,Manual,Ibadan,Dealer,Black,2090000,19
+CAR-0856,Toyota,2010,Foreign Used (Tokunbo),166200.0,2.5,Diesel,Automatic,Abuja,Dealer,Red,2470000,16
+CAR-0138,Nissan,2019,Foreign Used (Tokunbo),84000.0,1.9,Petrol,Automatic,Ibadan,Individual,Red,4510000,7
+CAR-1071,Toyota,2011,Nigerian Used,266900.0,2.3,Diesel,Automatic,Abuja,Individual,Grey,1650000,15
+CAR-1018,Toyota,2023,Brand New,0.0,2.4,Petrol,Automatic,Lagos,Individual,White,9080000,3
+CAR-0934,Lexus,2012,Foreign Used (Tokunbo),214700.0,2.5,Petrol,Automatic,Ibadan,Individual,Black,3500000,14
+CAR-1001,Nissan,2013,Foreign Used (Tokunbo),112900.0,2.8,Petrol,Automatic,Lagos,Dealer,Blue,2980000,13
+CAR-0972,Nissan,2023,Brand New,200.0,2.3,Diesel,Automatic,Abuja,Individual,White,12570000,3
+CAR-0028,Lexus,2017,Foreign Used (Tokunbo),117500.0,2.8,Petrol,Automatic,Lagos,Individual,White,8320000,9
+CAR-0227,Hyundai,2009,Foreign Used (Tokunbo),299900.0,2.7,Petrol,Manual,Lagos,Individual,Red,1540000,17
+CAR-0077,Ford,2013,Foreign Used (Tokunbo),187000.0,1.9,Petrol,Automatic,Lagos,Dealer,Grey,2650000,13
+CAR-0980,Mercedes-Benz,2014,Foreign Used (Tokunbo),104600.0,2.1,Diesel,Automatic,Lagos,Individual,Silver,7020000,12
+CAR-0975,Toyota,2020,Foreign Used (Tokunbo),64400.0,2.4,Petrol,Automatic,Kano,Individual,Silver,5780000,6
+CAR-0142,Ford,2006,Nigerian Used,318100.0,3.2,Petrol,Automatic,Kano,Dealer,Black,980000,20
+CAR-1023,Honda,2023,Brand New,300.0,1.7,Petrol,Automatic,Ibadan,Individual,White,11510000,3
+CAR-0993,Ford,2017,Nigerian Used,123800.0,1.8,Petrol,Automatic,Kano,Individual,Grey,2600000,9
+CAR-0594,Mercedes-Benz,2011,Nigerian Used,293200.0,3.4,Petrol,Automatic,Lagos,Dealer,Silver,4050000,15
+CAR-1126,Toyota,2017,Foreign Used (Tokunbo),31200.0,3.1,Petrol,Automatic,Abuja,Dealer,Silver,4840000,9
+CAR-0089,Toyota,2007,Nigerian Used,198200.0,3.0,Petrol,Automatic,Port Harcourt,Dealer,White,1530000,19
+CAR-0128,Hyundai,2019,Foreign Used (Tokunbo),50700.0,1.8,Petrol,Automatic,Ibadan,Dealer,Black,4770000,7
+CAR-0302,Mercedes-Benz,2014,Foreign Used (Tokunbo),150000.0,3.4,Diesel,Manual,Abuja,Dealer,White,6030000,12
+CAR-1059,Lexus,2015,Foreign Used (Tokunbo),142200.0,3.0,Petrol,Automatic,Ibadan,Individual,Red,5650000,11
+CAR-1455,Toyota,2006,Nigerian Used,361100.0,2.2,Petrol,Automatic,Lagos,Dealer,White,1100000,20
+CAR-1372,Kia,2021,Foreign Used (Tokunbo),62500.0,3.5,Petrol,Automatic,Lagos,Dealer,Black,6960000,5
+CAR-0491,Ford,2020,Nigerian Used,98600.0,2.0,Hybrid,Automatic,Lagos,Dealer,Black,4620000,6
+CAR-1373,Kia,2022,Nigerian Used,94000.0,2.0,Petrol,Automatic,Lagos,Dealer,Blue,3850000,4
+CAR-0230,Ford,2022,Foreign Used (Tokunbo),49100.0,2.5,Petrol,Automatic,Lagos,Individual,Grey,5950000,4
+CAR-1011,Mercedes-Benz,2017,Nigerian Used,110500.0,4.2,Diesel,Automatic,Ibadan,Dealer,Red,6690000,9
+CAR-0579,Hyundai,2006,Foreign Used (Tokunbo),264900.0,2.6,Petrol,Automatic,Kano,Dealer,Blue,1350000,20
+CAR-0725,Nissan,2011,Nigerian Used,235700.0,3.3,Petrol,Automatic,Abuja,Individual,Black,1760000,15
+CAR-0286,Toyota,2006,Nigerian Used,400000.0,2.3,Petrol,Automatic,Port Harcourt,Dealer,White,1060000,20
+CAR-1097,Kia,2019,Nigerian Used,122400.0,2.1,Petrol,Automatic,Lagos,Dealer,Silver,3040000,7
+CAR-0310,Toyota,2019,Nigerian Used,89600.0,2.8,Petrol,Automatic,Port Harcourt,Dealer,White,3380000,7
+CAR-0536,Toyota,2008,Foreign Used (Tokunbo),136700.0,2.7,Petrol,Automatic,Abuja,Individual,Red,1730000,18
+CAR-0017,Honda,2008,Nigerian Used,400000.0,2.3,Petrol,Automatic,Ibadan,Dealer,Blue,1350000,18
+CAR-1168,Nissan,2020,Foreign Used (Tokunbo),40700.0,2.3,Petrol,Automatic,Lagos,Dealer,Grey,5910000,6
+CAR-0123,Honda,2017,Nigerian Used,106000.0,2.3,Hybrid,Automatic,Ibadan,Individual,Blue,4470000,9
+CAR-0777,Kia,2006,Nigerian Used,400000.0,2.1,Petrol,Automatic,Lagos,Dealer,White,970000,20
+CAR-1347,Nissan,2019,Nigerian Used,113100.0,1.5,Petrol,Automatic,Lagos,Dealer,Blue,4580000,7
+CAR-1111,Toyota,2007,Foreign Used (Tokunbo),130700.0,1.7,Petrol,Automatic,Ibadan,Dealer,White,1950000,19
+CAR-1460,Hyundai,2014,Foreign Used (Tokunbo),121100.0,2.2,Petrol,Automatic,Ibadan,Dealer,Grey,2730000,12
+CAR-1415,Toyota,2014,Foreign Used (Tokunbo),144750.0,2.4,Diesel,Automatic,Abuja,Dealer,Silver,3140000,12
+CAR-0228,Toyota,2012,Nigerian Used,157400.0,3.1,Petrol,Automatic,Port Harcourt,Individual,White,2350000,14
+CAR-0032,Mercedes-Benz,2012,Nigerian Used,144750.0,3.6,Petrol,Automatic,Lagos,Dealer,Blue,5420000,14
+CAR-0762,LEXUS,2012,Foreign Used (Tokunbo),166900.0,2.2,Petrol,Automatic,Ibadan,Dealer,White,3860000,14
+CAR-1408,Hyundai,2010,Nigerian Used,214400.0,3.8,Petrol,Automatic,Kano,Individual,Silver,1920000,16
+CAR-1181,Nissan,2017,Foreign Used (Tokunbo),84300.0,2.2,Petrol,Automatic,Kano,Dealer,White,3500000,9
+CAR-0825,Honda,2006,Foreign Used (Tokunbo),194200.0,1.2,Diesel,Automatic,Kano,Dealer,Grey,1290000,20
+CAR-0907,Kia,2013,Nigerian Used,261800.0,3.1,Petrol,Manual,Lagos,Dealer,Grey,2240000,13
+CAR-0560,Kia,2007,Nigerian Used,365500.0,2.1,Petrol,Manual,Port Harcourt,Dealer,Red,670000,19
+CAR-0391,Mercedes-Benz,2020,Foreign Used (Tokunbo),56600.0,2.3,Petrol,Automatic,Abuja,Dealer,Red,9590000,6
+CAR-1325,Toyota,2017,Nigerian Used,88100.0,2.5,Petrol,Automatic,Ibadan,Dealer,Blue,4050000,9
+CAR-1166,Toyota,2010,Nigerian Used,286200.0,2.8,Petrol,Automatic,Lagos,Dealer,Red,1990000,16
+CAR-1317,Toyota,2009,Nigerian Used,331700.0,2.5,Petrol,Automatic,Ibadan,Dealer,Silver,1380000,17
+CAR-0651,Mercedes-Benz,2019,Foreign Used (Tokunbo),51900.0,2.8,Petrol,Manual,Lagos,Dealer,White,7230000,7
+CAR-1496,Kia,2012,Nigerian Used,170100.0,1.8,Petrol,Manual,Ibadan,Dealer,Silver,1580000,14
+CAR-0853,Toyota,2019,Foreign Used (Tokunbo),90900.0,1.5,Petrol,Manual,Ibadan,Dealer,Silver,4680000,7
+CAR-0120,Toyota,2015,Nigerian Used,161400.0,1.2,Petrol,Automatic,Lagos,Dealer,Blue,2030000,11
+CAR-1451,Ford,2013,Nigerian Used,144750.0,2.0,Diesel,Automatic,Lagos,Individual,Grey,2020000,13
+CAR-0291,Honda,2007,Foreign Used (Tokunbo),248400.0,2.2,Petrol,Automatic,Ibadan,Dealer,Blue,1500000,19
+CAR-0867,Mercedes-Benz,2011,Foreign Used (Tokunbo),153400.0,2.5,Petrol,Automatic,Lagos,Dealer,Blue,3600000,15
+CAR-1314,Hyundai,2021,Nigerian Used,37300.0,2.4,Petrol,Automatic,Kano,Dealer,White,4860000,5
+CAR-0537,Mercedes-Benz,2011,Nigerian Used,365000.0,2.6,Petrol,Automatic,Abuja,Individual,Red,2810000,15
+CAR-0479,Mercedes-Benz,2006,Nigerian Used,323800.0,1.8,Petrol,Automatic,Ibadan,Individual,Grey,1800000,20
+CAR-0710,Ford,2021,Nigerian Used,97600.0,2.2,Petrol,Automatic,Abuja,Individual,Black,5340000,5
+CAR-0676,Mercedes-Benz,2008,Nigerian Used,312800.0,3.1,Petrol,Automatic,Abuja,Dealer,Black,2280000,18
+CAR-0132,Hyundai,2017,Foreign Used (Tokunbo),142700.0,2.6,Petrol,Automatic,Ibadan,Dealer,Grey,3480000,9
+CAR-0241,Mercedes-Benz,2019,Nigerian Used,119300.0,2.8,Petrol,Automatic,Kano,Individual,White,7840000,7
+CAR-0488,Mercedes-Benz,2010,Nigerian Used,275800.0,3.2,Petrol,Automatic,Port Harcourt,Individual,Blue,3100000,16
+CAR-0468,Toyota,2022,Nigerian Used,61600.0,2.5,Petrol,Automatic,Ibadan,Individual,Black,5280000,4
+CAR-1423,Honda,2017,Foreign Used (Tokunbo),92000.0,2.1,Petrol,Manual,Lagos,Dealer,Black,4790000,9
+CAR-0320,Mercedes-Benz,2015,Nigerian Used,145900.0,2.7,Petrol,Manual,Port Harcourt,Individual,Red,4590000,11
+CAR-1121,Nissan,2006,Foreign Used (Tokunbo),276200.0,3.1,Petrol,Automatic,Kano,Individual,Black,960000,20
+CAR-1428,Kia,2007,Foreign Used (Tokunbo),144750.0,2.2,Petrol,Automatic,Abuja,Dealer,White,1620000,19
+CAR-0431,Toyota,2006,Foreign Used (Tokunbo),346400.0,2.9,Diesel,Automatic,Port Harcourt,Dealer,White,1330000,20
+CAR-0720,Toyota,2016,Foreign Used (Tokunbo),79200.0,2.5,Diesel,Automatic,Lagos,Dealer,White,4640000,10
+CAR-0457,Ford,2011,Nigerian Used,343100.0,1.2,Petrol,Automatic,Kano,Individual,Black,1330000,15
+CAR-1150,Hyundai,2010,Nigerian Used,397300.0,2.9,Petrol,Automatic,Lagos,Individual,Grey,1170000,16
+CAR-0455,Nissan,2017,Foreign Used (Tokunbo),144750.0,3.3,Petrol,Manual,Lagos,Dealer,Blue,3890000,9
+CAR-0530,Toyota,2017,Foreign Used (Tokunbo),171900.0,2.8,Petrol,Automatic,Abuja,Dealer,White,4630000,9
+CAR-0706,Hyundai,2006,Foreign Used (Tokunbo),293400.0,2.1,Petrol,Automatic,Port Harcourt,Individual,Grey,1210000,20
+CAR-1099,Nissan,2015,Nigerian Used,90100.0,3.1,Petrol,Automatic,Ibadan,Individual,Red,3080000,11
+CAR-0208,Toyota,2020,Nigerian Used,143800.0,2.2,Petrol,Automatic,Abuja,Dealer,Black,4400000,6
+CAR-0681,Ford,2015,Nigerian Used,162600.0,2.4,Petrol,Automatic,Lagos,Individual,Red,2520000,11
+CAR-0995,Kia,2011,Nigerian Used,197700.0,2.4,Petrol,Automatic,Ibadan,Individual,Red,1340000,15
+CAR-0897,Honda,2021,Foreign Used (Tokunbo),49500.0,3.0,Petrol,Automatic,Abuja,Dealer,White,6000000,5
+CAR-0124,Hyundai,2007,Foreign Used (Tokunbo),183300.0,2.4,Petrol,Automatic,Abuja,Dealer,White,1410000,19
+CAR-0081,Lexus,2023,Brand New,200.0,2.4,Petrol,Automatic,Abuja,Dealer,White,20730000,3
+CAR-0903,Ford,2012,Nigerian Used,298300.0,2.8,Petrol,Automatic,Ibadan,Individual,Silver,1670000,14
+CAR-1228,Nissan,2012,Nigerian Used,215000.0,3.0,Petrol,Automatic,Lagos,Dealer,Grey,1980000,14
+CAR-0226,Toyota,2023,Brand New,0.0,1.2,Petrol,Manual,Ibadan,Dealer,Black,9420000,3
+CAR-0642,Toyota,2011,Foreign Used (Tokunbo),135200.0,2.3,Petrol,Automatic,Kano,Dealer,Silver,2290000,15
+CAR-1082,Ford,2016,Foreign Used (Tokunbo),119900.0,1.7,Petrol,Automatic,Ibadan,Individual,Blue,2650000,10
+CAR-1051,Toyota,2006,Foreign Used (Tokunbo),191800.0,2.6,Petrol,Automatic,Kano,Dealer,Blue,1270000,20
+CAR-0688,Kia,2023,Brand New,100.0,2.1,Petrol,Automatic,Ibadan,Individual,Silver,8450000,3
+CAR-1236,Lexus,2007,Foreign Used (Tokunbo),244600.0,3.8,Petrol,Automatic,Kano,Individual,Grey,2390000,19
+CAR-1179,Lexus,2016,Nigerian Used,214000.0,3.5,Petrol,Automatic,Lagos,Dealer,Grey,5170000,10
+CAR-1020,Toyota,2016,Foreign Used (Tokunbo),120100.0,1.7,Petrol,Manual,Abuja,Dealer,White,3600000,10
+CAR-1241,Nissan,2009,Foreign Used (Tokunbo),198800.0,1.9,Petrol,Automatic,Lagos,Dealer,Grey,1920000,17
+CAR-0444,Nissan,2007,Nigerian Used,270700.0,2.2,Petrol,Automatic,Kano,Individual,Grey,1010000,19
+CAR-0810,mercedes-benz,2012,Nigerian Used,292700.0,3.8,Petrol,Automatic,Ibadan,Dealer,White,3980000,14
+CAR-1480,Honda,2012,Foreign Used (Tokunbo),231700.0,2.5,Petrol,Automatic,Abuja,Individual,Grey,1930000,14
+CAR-0003,Kia,2008,Nigerian Used,296900.0,1.4,Petrol,Automatic,Abuja,Individual,Grey,1010000,18
+CAR-0875,Honda,2023,Brand New,0.0,2.8,Petrol,Automatic,Lagos,Dealer,Black,12200000,3
+CAR-1421,Honda,2020,Nigerian Used,102200.0,2.1,Diesel,Manual,Lagos,Dealer,White,3450000,6
+CAR-0874,Hyundai,2011,Nigerian Used,176200.0,2.8,Petrol,Automatic,Lagos,Dealer,Blue,1790000,15
+CAR-0318,Honda,2014,Nigerian Used,130800.0,1.2,Petrol,Automatic,Abuja,Dealer,Black,2550000,12
+CAR-1185,Toyota,2013,Nigerian Used,126400.0,2.5,Petrol,Automatic,Abuja,Individual,Black,2420000,13
+CAR-0044,Toyota,2011,Foreign Used (Tokunbo),242100.0,2.8,Petrol,Automatic,Abuja,Dealer,Black,2170000,15
+CAR-1424,Honda,2020,Nigerian Used,77200.0,2.7,Petrol,Automatic,Ibadan,Dealer,Grey,4470000,6
+CAR-1244,Honda,2018,Foreign Used (Tokunbo),125500.0,2.7,Petrol,Automatic,Abuja,Dealer,Red,4170000,8
+CAR-0961,Toyota,2006,Foreign Used (Tokunbo),224800.0,2.5,Petrol,Automatic,Abuja,Dealer,Grey,1760000,20
+CAR-1004,Hyundai,2009,Nigerian Used,190400.0,1.2,Petrol,Automatic,Lagos,Individual,Grey,1160000,17
+CAR-0969,Honda,2011,Nigerian Used,186900.0,2.7,Petrol,Manual,Ibadan,Dealer,Grey,2010000,15
+CAR-0239,Kia,2017,Foreign Used (Tokunbo),88700.0,2.3,Petrol,Manual,Port Harcourt,Dealer,White,2910000,9
+CAR-0831,Toyota,2016,Foreign Used (Tokunbo),128800.0,2.3,Petrol,Automatic,Port Harcourt,Dealer,Red,4480000,10
+CAR-0072,Nissan,2021,Foreign Used (Tokunbo),76800.0,2.5,Diesel,Automatic,Port Harcourt,Dealer,White,5590000,5
+CAR-0345,Nissan,2022,Nigerian Used,63700.0,3.2,Petrol,Automatic,Ibadan,Dealer,Black,4960000,4
+CAR-1124,Toyota,2020,Nigerian Used,144750.0,1.9,Petrol,Automatic,Abuja,Dealer,Black,4070000,6
+CAR-0477,Toyota,2011,Foreign Used (Tokunbo),193200.0,2.5,Petrol,Automatic,Ibadan,Dealer,Grey,2270000,15
+CAR-1171,toyota,2016,Foreign Used (Tokunbo),144750.0,2.9,Petrol,Automatic,Port Harcourt,Dealer,Red,3860000,10
+CAR-1032,Toyota,2006,Foreign Used (Tokunbo),370700.0,2.6,Petrol,Automatic,Abuja,Individual,White,1210000,20
+CAR-0889,Lexus,2007,Foreign Used (Tokunbo),75900.0,3.6,Petrol,Automatic,Lagos,Dealer,Blue,3370000,19
+CAR-0953,Toyota,2009,Foreign Used (Tokunbo),258100.0,1.9,Petrol,Automatic,Port Harcourt,Dealer,Blue,1960000,17
+CAR-0185,Hyundai,2021,Foreign Used (Tokunbo),50900.0,2.4,Petrol,Automatic,Abuja,Dealer,Blue,5490000,5
+CAR-0351,Toyota,2012,Nigerian Used,222500.0,3.6,Petrol,Automatic,Port Harcourt,Individual,Red,2890000,14
+CAR-0660,Mercedes-Benz,2007,Foreign Used (Tokunbo),151700.0,3.5,Petrol,Automatic,Abuja,Dealer,Blue,3270000,19
+CAR-1261,Honda,2023,Brand New,0.0,1.5,Petrol,Automatic,Port Harcourt,Individual,White,8720000,3
+CAR-0622,Toyota,2007,Nigerian Used,172800.0,2.4,Petrol,Automatic,Abuja,Dealer,Black,1330000,19
+CAR-0341,Toyota,2015,Nigerian Used,261300.0,1.9,Petrol,Automatic,Lagos,Dealer,Grey,2380000,11
+CAR-0654,Honda,2018,Foreign Used (Tokunbo),84000.0,3.1,Petrol,Automatic,Lagos,Dealer,Blue,5070000,8
+CAR-0256,Honda,2010,Foreign Used (Tokunbo),195300.0,1.5,Petrol,Automatic,Lagos,Dealer,Grey,1920000,16
+CAR-0079,Toyota,2018,Foreign Used (Tokunbo),93700.0,1.9,Petrol,Automatic,Ibadan,Individual,Blue,4330000,8
+CAR-1070,Toyota,2009,Nigerian Used,400000.0,2.8,Petrol,Automatic,Ibadan,Dealer,Black,1530000,17
+CAR-0716,toyota,2017,Foreign Used (Tokunbo),92900.0,2.5,Petrol,Automatic,Ibadan,Dealer,Grey,3350000,9
+CAR-0877,Toyota,2011,Nigerian Used,155500.0,1.2,Petrol,Automatic,Lagos,Dealer,Blue,1590000,15
+CAR-1473,Hyundai,2016,Foreign Used (Tokunbo),111000.0,2.6,Hybrid,Automatic,Port Harcourt,Individual,Black,4540000,10
+CAR-0814,Honda,2016,Nigerian Used,176200.0,3.4,Petrol,Manual,Port Harcourt,Individual,Silver,2590000,10
+CAR-0014,Toyota,2017,Nigerian Used,116600.0,2.4,Petrol,Automatic,Port Harcourt,Individual,Grey,4180000,9
+CAR-0813,Toyota,2014,Foreign Used (Tokunbo),102100.0,1.4,Diesel,Manual,Lagos,Individual,Grey,2470000,12
+CAR-1131,Mercedes-Benz,2019,Foreign Used (Tokunbo),67200.0,2.6,Hybrid,Automatic,Port Harcourt,Individual,Red,11010000,7
+CAR-1147,Toyota,2006,Nigerian Used,400000.0,2.6,Petrol,Automatic,Abuja,Individual,Blue,1070000,20
+CAR-0505,Mercedes-Benz,2008,Foreign Used (Tokunbo),118000.0,4.3,Petrol,Automatic,Ibadan,Dealer,White,4530000,18
+CAR-1022,Mercedes-Benz,2008,Foreign Used (Tokunbo),137800.0,3.4,Petrol,Automatic,Lagos,Dealer,Grey,3960000,18
+CAR-0375,Toyota,2022,Foreign Used (Tokunbo),144750.0,2.2,Petrol,Automatic,Abuja,Dealer,Grey,6830000,4
+CAR-0301,Hyundai,2019,Foreign Used (Tokunbo),80500.0,1.7,Diesel,Automatic,Abuja,Dealer,Blue,4490000,7
+CAR-0829,Ford,2016,Nigerian Used,204500.0,2.1,Petrol,Manual,Port Harcourt,Individual,Silver,2820000,10
+CAR-0694,Toyota,2018,Nigerian Used,106800.0,1.9,Petrol,Manual,Lagos,Dealer,Blue,4550000,8
+CAR-0223,Nissan,2014,Foreign Used (Tokunbo),150200.0,2.4,Petrol,Automatic,Port Harcourt,Dealer,Black,4090000,12
+CAR-0451,Hyundai,2008,Foreign Used (Tokunbo),228200.0,1.8,Diesel,Automatic,Port Harcourt,Individual,Silver,1430000,18
+CAR-0779,Lexus,2022,Brand New,200.0,3.5,Petrol,Automatic,Ibadan,Individual,White,16190000,4
+CAR-0677,Toyota,2022,Nigerian Used,55300.0,2.8,Petrol,Manual,Abuja,Individual,White,4800000,4
+CAR-0192,Mercedes-Benz,2008,Foreign Used (Tokunbo),156400.0,3.7,Petrol,Automatic,Ibadan,Individual,Blue,3400000,18
+CAR-1219,Toyota,2008,Foreign Used (Tokunbo),144750.0,2.0,Petrol,Automatic,Port Harcourt,Individual,Red,1590000,18
+CAR-0892,Toyota,2006,Foreign Used (Tokunbo),163000.0,1.7,Petrol,Manual,Abuja,Dealer,Blue,1500000,20
+CAR-0895,Honda,2020,Nigerian Used,87300.0,1.6,Petrol,Automatic,Kano,Individual,Grey,4950000,6
+CAR-1009,Toyota,2010,Nigerian Used,108900.0,2.5,Petrol,Automatic,Lagos,Dealer,Grey,1930000,16
+CAR-1385,Hyundai,2023,Brand New,100.0,2.3,Petrol,Automatic,Abuja,Dealer,White,10810000,3
+CAR-0774,Hyundai,2020,Foreign Used (Tokunbo),77000.0,2.1,Petrol,Automatic,Lagos,Individual,Grey,5060000,6
+CAR-1371,Toyota,2010,Nigerian Used,270000.0,1.4,Petrol,Automatic,Abuja,Individual,Grey,1270000,16
+CAR-0136,Nissan,2007,Nigerian Used,400000.0,2.7,Petrol,Automatic,Ibadan,Dealer,Grey,990000,19
+CAR-0407,Mercedes-Benz,2008,Foreign Used (Tokunbo),250800.0,2.9,Petrol,Automatic,Abuja,Individual,Black,3300000,18
+CAR-1280,Toyota,2023,Brand New,300.0,2.7,Petrol,Automatic,Port Harcourt,Dealer,Grey,10710000,3
+CAR-0800,Toyota,2020,Foreign Used (Tokunbo),49500.0,2.8,Petrol,Automatic,Lagos,Dealer,Grey,5620000,6
+CAR-0284,Toyota,2006,Nigerian Used,360000.0,2.3,Petrol,Automatic,Port Harcourt,Individual,Blue,820000,20
+CAR-0883,Toyota,2008,Foreign Used (Tokunbo),158200.0,1.7,Diesel,Automatic,Lagos,Individual,White,1630000,18
+CAR-0964,Lexus,2021,Nigerian Used,85600.0,3.3,Petrol,Automatic,Ibadan,Dealer,Grey,9280000,5
+CAR-0047,Toyota,2011,Foreign Used (Tokunbo),5000.0,1.5,Petrol,Automatic,Lagos,Individual,Blue,3070000,15
+CAR-1044,Kia,2022,Foreign Used (Tokunbo),25400.0,1.2,Petrol,Automatic,Lagos,Dealer,Grey,5910000,4
+CAR-1337,Toyota,2019,Foreign Used (Tokunbo),91300.0,3.1,Petrol,Automatic,Ibadan,Individual,Black,4860000,7
+CAR-1283,Toyota,2013,Nigerian Used,179300.0,2.5,Petrol,Automatic,Ibadan,Individual,Grey,2390000,13
+CAR-1439,Ford,2018,Nigerian Used,122900.0,2.4,Petrol,Automatic,Abuja,Dealer,Red,3440000,8
+CAR-0036,Lexus,2006,Nigerian Used,282900.0,3.8,Petrol,Automatic,Lagos,Individual,Blue,2100000,20
+CAR-0494,Toyota,2008,Nigerian Used,343700.0,3.1,Petrol,Automatic,Kano,Dealer,Red,1120000,18
+CAR-0636,Lexus,2008,Nigerian Used,266300.0,2.5,Petrol,Automatic,Lagos,Dealer,White,2580000,18
+CAR-1242,Nissan,2014,Nigerian Used,204700.0,2.4,Petrol,Automatic,Kano,Dealer,Black,2120000,12
+CAR-0254,Lexus,2020,Foreign Used (Tokunbo),37900.0,4.1,Petrol,Automatic,Port Harcourt,Dealer,Black,10040000,6
+CAR-0682,Kia,2009,Nigerian Used,159000.0,3.0,Petrol,Automatic,Lagos,Individual,Grey,1620000,17
+CAR-0717,Toyota,2016,Nigerian Used,156200.0,2.8,Petrol,Automatic,Ibadan,Individual,Black,3640000,10
+CAR-0456,Hyundai,2009,Nigerian Used,239000.0,2.5,Petrol,Automatic,Ibadan,Dealer,Grey,1180000,17
+CAR-0198,Nissan,2014,Foreign Used (Tokunbo),161400.0,2.9,Petrol,Automatic,Ibadan,Dealer,Grey,3040000,12
+CAR-0393,Lexus,2013,Foreign Used (Tokunbo),183800.0,2.6,Petrol,Automatic,Kano,Dealer,Silver,3910000,13
+CAR-1270,Honda,2018,Foreign Used (Tokunbo),88500.0,2.5,Petrol,Automatic,Lagos,Individual,Grey,4820000,8
+CAR-1146,Mercedes-Benz,2011,Foreign Used (Tokunbo),170400.0,3.8,Petrol,Automatic,Abuja,Individual,Grey,6260000,15
+CAR-1035,Toyota,2014,Foreign Used (Tokunbo),106600.0,2.5,Petrol,Automatic,Port Harcourt,Individual,Blue,3040000,12
+CAR-0480,Lexus,2007,Nigerian Used,272800.0,2.0,Petrol,Automatic,Lagos,Individual,Red,2000000,19
+CAR-1437,Toyota,2009,Nigerian Used,248300.0,2.3,Petrol,Automatic,Abuja,Dealer,Blue,1740000,17
+CAR-0848,Nissan,2016,Nigerian Used,119700.0,3.3,Petrol,Automatic,Lagos,Dealer,White,3220000,10
+CAR-0188,Toyota,2012,Foreign Used (Tokunbo),226400.0,3.4,Petrol,Automatic,Abuja,Individual,Red,2610000,14
+CAR-0697,Ford,2007,Nigerian Used,217700.0,2.5,Petrol,Automatic,Abuja,Dealer,Blue,1230000,19
+CAR-0747,Ford,2010,Foreign Used (Tokunbo),114800.0,1.6,Petrol,Automatic,Port Harcourt,Dealer,Blue,2530000,16
+CAR-1304,Lexus,2010,Foreign Used (Tokunbo),221100.0,2.6,Petrol,Automatic,Lagos,Dealer,White,3250000,16
+CAR-0770,Honda,2016,Nigerian Used,163200.0,1.9,Petrol,Automatic,Lagos,Individual,Red,2780000,10
+CAR-1052,Honda,2008,Foreign Used (Tokunbo),198700.0,2.8,Petrol,Automatic,Abuja,Dealer,Black,2180000,18
+CAR-1197,Lexus,2008,Foreign Used (Tokunbo),240300.0,3.5,Petrol,Automatic,Lagos,Dealer,Black,3230000,18
+CAR-0229,Hyundai,2019,Nigerian Used,35400.0,2.3,Petrol,Automatic,Lagos,Individual,Red,3410000,7
+CAR-0420,Hyundai,2019,Nigerian Used,121100.0,2.5,Petrol,Automatic,Ibadan,Individual,White,3090000,7
+CAR-1072,Ford,2022,Foreign Used (Tokunbo),24300.0,2.6,Petrol,Automatic,Ibadan,Individual,Grey,5800000,4
+CAR-1062,Toyota,2013,Nigerian Used,179300.0,3.3,Petrol,Automatic,Port Harcourt,Individual,White,2790000,13
+CAR-0388,Toyota,2021,Nigerian Used,91300.0,2.1,Petrol,Automatic,Port Harcourt,Dealer,White,4510000,5
+CAR-0510,Kia,2022,Brand New,100.0,2.5,Petrol,Automatic,Abuja,Individual,Red,8000000,4
+CAR-1095,Honda,2020,Foreign Used (Tokunbo),69000.0,2.1,Petrol,Automatic,Ibadan,Individual,Silver,5540000,6
+CAR-0994,Toyota,2008,Nigerian Used,400000.0,2.4,Petrol,Manual,Abuja,Dealer,Grey,840000,18
+CAR-1358,Hyundai,2014,Foreign Used (Tokunbo),183900.0,3.2,Petrol,Automatic,Abuja,Individual,Red,3040000,12
+CAR-1253,Honda,2018,Nigerian Used,108300.0,2.4,Petrol,Automatic,Lagos,Dealer,Red,3520000,8
+CAR-0678,Toyota,2017,Nigerian Used,106700.0,2.5,Petrol,Manual,Port Harcourt,Dealer,Red,2240000,9
+CAR-0595,Nissan,2017,Nigerian Used,188400.0,2.0,Petrol,Automatic,Port Harcourt,Individual,Silver,2760000,9
+CAR-0704,Toyota,2008,Nigerian Used,296800.0,1.4,Petrol,Automatic,Lagos,Dealer,Blue,900000,18
+CAR-1442,Ford,2006,Foreign Used (Tokunbo),251700.0,1.2,Petrol,Automatic,Abuja,Dealer,Black,1240000,20
+CAR-0342,Nissan,2012,Foreign Used (Tokunbo),112600.0,1.7,Petrol,Automatic,Ibadan,Dealer,Black,2050000,14
+CAR-0959,Toyota,2022,Foreign Used (Tokunbo),34800.0,2.9,Petrol,Automatic,Port Harcourt,Dealer,Grey,7740000,4
+CAR-0876,Toyota,2022,Brand New,300.0,1.4,Diesel,Automatic,Abuja,Dealer,Red,9110000,4
+CAR-0411,TOYOTA,2016,Nigerian Used,111200.0,2.9,Petrol,Manual,Lagos,Dealer,Blue,3330000,10
+CAR-0297,Hyundai,2007,Nigerian Used,166700.0,2.3,Petrol,Automatic,Abuja,Individual,Black,990000,19
+CAR-1378,Hyundai,2024,Brand New,200.0,3.4,Hybrid,Automatic,Abuja,Individual,Blue,12830000,2
+CAR-1112,Nissan,2014,Nigerian Used,142500.0,2.4,Diesel,Automatic,Lagos,Dealer,White,2580000,12
+CAR-0564,Nissan,2011,Nigerian Used,153600.0,1.5,Petrol,Automatic,Lagos,Individual,Red,1510000,15
+CAR-1090,Mercedes-Benz,2011,Nigerian Used,246900.0,3.1,Petrol,Automatic,Lagos,Dealer,Blue,2960000,15
+CAR-0733,Honda,2014,Foreign Used (Tokunbo),169800.0,3.5,Petrol,Automatic,Abuja,Individual,Blue,3190000,12
+CAR-0130,Honda,2020,Nigerian Used,73400.0,2.1,Petrol,Automatic,Abuja,Dealer,Blue,4680000,6
+CAR-0469,Ford,2022,Nigerian Used,53100.0,2.2,Petrol,Manual,Kano,Individual,Red,6100000,4
+CAR-0403,Toyota,2014,Foreign Used (Tokunbo),124400.0,1.2,Petrol,Automatic,Abuja,Individual,Red,3110000,12
+CAR-0458,Nissan,2010,Nigerian Used,229600.0,2.0,Petrol,Automatic,Port Harcourt,Dealer,Blue,1350000,16
+CAR-1254,Toyota,2017,Foreign Used (Tokunbo),57900.0,2.5,Hybrid,Automatic,Lagos,Dealer,Red,4350000,9
+CAR-1159,Nissan,2017,Foreign Used (Tokunbo),166900.0,3.2,Diesel,Automatic,Lagos,Individual,Silver,3970000,9
+CAR-0942,Toyota,2016,Foreign Used (Tokunbo),144750.0,2.8,Petrol,Automatic,Lagos,Dealer,Red,4660000,10
+CAR-0364,Toyota,2010,Nigerian Used,144750.0,2.8,Petrol,Automatic,Lagos,Dealer,Blue,1280000,16
+CAR-0200,Lexus,2015,Nigerian Used,144750.0,2.6,Petrol,Automatic,Port Harcourt,Dealer,Grey,5010000,11
+CAR-0513,Honda,2007,Foreign Used (Tokunbo),148900.0,1.7,Petrol,Manual,Port Harcourt,Individual,Grey,1790000,19
+CAR-0409,Toyota,2012,Foreign Used (Tokunbo),176100.0,2.2,Petrol,Automatic,Ibadan,Individual,Black,2050000,14
+CAR-0121,Nissan,2006,Nigerian Used,235700.0,2.2,Petrol,Automatic,Kano,Individual,Silver,850000,20
+CAR-1468,Kia,2019,Foreign Used (Tokunbo),59300.0,2.7,Petrol,Automatic,Lagos,Dealer,White,5290000,7
+CAR-1295,Toyota,2014,Foreign Used (Tokunbo),144750.0,2.3,Petrol,Automatic,Lagos,Individual,Black,3370000,12
+CAR-1286,Ford,2016,Foreign Used (Tokunbo),167900.0,2.6,Petrol,Automatic,Lagos,Dealer,Grey,3710000,10
+CAR-1258,Hyundai,2052,Nigerian Used,181800.0,2.7,Hybrid,Automatic,Ibadan,Individual,Silver,2030000,-26
+CAR-1091,Toyota,2020,Foreign Used (Tokunbo),92200.0,3.8,Petrol,Automatic,Lagos,Individual,White,6860000,6
+CAR-1382,Toyota,2008,Foreign Used (Tokunbo),127700.0,2.1,Diesel,Manual,Lagos,Dealer,Red,2030000,18
+CAR-0141,Toyota,2052,Foreign Used (Tokunbo),124800.0,1.6,Petrol,Automatic,Lagos,Dealer,Red,2470000,-26
+CAR-0797,Kia,2015,Foreign Used (Tokunbo),45800.0,2.8,Petrol,Automatic,Ibadan,Dealer,Blue,4330000,11
+CAR-1155,Toyota,2014,Foreign Used (Tokunbo),130800.0,2.5,Petrol,Manual,Abuja,Individual,Grey,3330000,12
+CAR-0053,Honda,2017,Foreign Used (Tokunbo),114300.0,2.3,Petrol,Automatic,Lagos,Dealer,Red,3500000,9
+CAR-1247,Hyundai,2006,Foreign Used (Tokunbo),299300.0,2.4,Petrol,Automatic,Lagos,Dealer,Grey,1110000,20
+CAR-0475,Hyundai,2010,Nigerian Used,189200.0,1.9,Petrol,Automatic,Lagos,Dealer,Silver,1230000,16
+CAR-1229,Mercedes-Benz,2009,Foreign Used (Tokunbo),126400.0,2.4,Petrol,Automatic,Port Harcourt,Individual,Grey,4630000,17
+CAR-0782,Nissan,2020,Foreign Used (Tokunbo),64300.0,2.4,Petrol,Automatic,Port Harcourt,Individual,Grey,4810000,6
+CAR-1485,Honda,2016,Foreign Used (Tokunbo),131100.0,3.1,Petrol,Automatic,Lagos,Dealer,Grey,4280000,10
+CAR-1199,Toyota,2052,Foreign Used (Tokunbo),185700.0,3.0,Petrol,Automatic,Abuja,Dealer,White,2150000,-26
+CAR-0205,Ford,2006,Nigerian Used,400000.0,2.7,Petrol,Automatic,Lagos,Dealer,Red,1140000,20
+CAR-1043,Toyota,2018,Nigerian Used,73500.0,3.3,Diesel,Automatic,Lagos,Dealer,Black,4570000,8
+CAR-0167,Lexus,2016,Nigerian Used,148900.0,1.5,Petrol,Automatic,Lagos,Individual,Silver,4600000,10
+CAR-1478,Mercedes-Benz,2011,Foreign Used (Tokunbo),175200.0,2.0,Petrol,Automatic,Kano,Individual,White,3800000,15
+CAR-0696,Kia,2009,Nigerian Used,320600.0,1.8,Petrol,Manual,Kano,Individual,Red,760000,17
+CAR-0866,Ford,2021,Nigerian Used,59800.0,2.7,Petrol,Manual,Port Harcourt,Dealer,Blue,4450000,5
+CAR-0134,Toyota,2010,Nigerian Used,203800.0,2.7,Petrol,Automatic,Kano,Dealer,Red,1990000,16
+CAR-0518,Nissan,2018,Nigerian Used,149600.0,2.6,Petrol,Automatic,Kano,Dealer,Blue,3300000,8
+CAR-0193,Toyota,2012,Nigerian Used,182500.0,1.9,Petrol,Automatic,Port Harcourt,Individual,Silver,2290000,14
+CAR-1110,Nissan,2022,Foreign Used (Tokunbo),26900.0,2.4,Petrol,Automatic,Lagos,Individual,Black,5610000,4
+CAR-0742,Mercedes-Benz,2008,Foreign Used (Tokunbo),294100.0,2.8,Petrol,Automatic,Port Harcourt,Individual,Black,3120000,18
+CAR-1425,Ford,2010,Foreign Used (Tokunbo),194900.0,2.1,Petrol,Automatic,Lagos,Dealer,Red,1930000,16
+CAR-1098,Honda,2018,Nigerian Used,114600.0,2.8,Petrol,Automatic,Lagos,Individual,Grey,4670000,8
+CAR-0214,Honda,2011,Foreign Used (Tokunbo),191700.0,1.3,Petrol,Automatic,Lagos,Individual,White,1860000,15
+CAR-0546,Toyota,2021,Nigerian Used,88800.0,2.3,Petrol,Automatic,Lagos,Individual,Black,5510000,5
+CAR-0148,Kia,2017,Nigerian Used,195900.0,2.3,Petrol,Automatic,Ibadan,Individual,Black,2750000,9
+CAR-0599,Hyundai,2014,Nigerian Used,208700.0,2.4,Petrol,Automatic,Lagos,Dealer,Black,1840000,12
+CAR-0864,Hyundai,2011,Foreign Used (Tokunbo),136500.0,1.8,Petrol,Automatic,Ibadan,Dealer,Black,2550000,15
+CAR-0187,Toyota,2007,Nigerian Used,234800.0,2.9,Petrol,Automatic,Lagos,Individual,White,1190000,19
+CAR-0776,Toyota,2021,Foreign Used (Tokunbo),50500.0,2.5,Petrol,Automatic,Ibadan,Individual,White,5660000,5
+CAR-0847,Lexus,2007,Nigerian Used,346300.0,2.7,Petrol,Automatic,Lagos,Individual,White,1730000,19
+CAR-0426,Honda,2009,Nigerian Used,197100.0,1.6,Hybrid,Automatic,Lagos,Dealer,Silver,1580000,17
+CAR-0534,Kia,2011,Nigerian Used,335800.0,2.7,Petrol,Automatic,Port Harcourt,Individual,White,1470000,15
+CAR-0837,Nissan,2010,Foreign Used (Tokunbo),168200.0,2.0,Petrol,Automatic,Kano,Individual,Grey,1570000,16
+CAR-1259,Lexus,2006,Nigerian Used,400000.0,2.5,Diesel,Automatic,Lagos,Individual,Black,1740000,20
+CAR-0807,Honda,2017,Nigerian Used,255300.0,2.9,Hybrid,Manual,Lagos,Dealer,Black,2740000,9
+CAR-0890,Nissan,2018,Nigerian Used,175200.0,2.5,Diesel,Automatic,Lagos,Dealer,Black,3280000,8
+CAR-1433,Toyota,2024,Brand New,100.0,3.5,Diesel,Automatic,Abuja,Individual,Grey,17080000,2
+CAR-0035,Honda,2012,Nigerian Used,155500.0,2.9,Petrol,Automatic,Lagos,Individual,Silver,2610000,14
+CAR-0285,Honda,2006,Nigerian Used,400000.0,3.0,Petrol,Automatic,Lagos,Dealer,Grey,810000,20
+CAR-0222,Mercedes-Benz,2019,Nigerian Used,11700.0,3.2,Petrol,Automatic,Abuja,Individual,Grey,10020000,7
+CAR-0744,Hyundai,2017,Foreign Used (Tokunbo),144750.0,1.8,Petrol,Automatic,Lagos,Dealer,White,3530000,9
+CAR-0556,Toyota,2018,Nigerian Used,52200.0,1.8,Petrol,Automatic,Port Harcourt,Dealer,Silver,3540000,8
+CAR-0034,Kia,2021,Foreign Used (Tokunbo),51400.0,1.9,Petrol,Automatic,Kano,Individual,Red,5550000,5
+CAR-0040,Honda,2016,Nigerian Used,174300.0,1.4,Petrol,Automatic,Lagos,Dealer,Blue,2490000,10
+CAR-0340,Lexus,2016,Foreign Used (Tokunbo),90300.0,2.6,Petrol,Automatic,Kano,Dealer,Blue,8750000,10
+CAR-1239,Mercedes-Benz,2015,Foreign Used (Tokunbo),120300.0,3.4,Petrol,Automatic,Ibadan,Individual,Silver,5920000,11
+CAR-1498,Honda,2021,Nigerian Used,79000.0,2.9,Petrol,Manual,Lagos,Individual,Silver,5020000,5
+CAR-1209,Honda,2016,Nigerian Used,142600.0,2.1,Petrol,Automatic,Port Harcourt,Dealer,Blue,2890000,10
+CAR-0322,Lexus,2014,Foreign Used (Tokunbo),139800.0,3.7,Hybrid,Automatic,Ibadan,Dealer,Silver,7010000,12
+CAR-0862,Hyundai,2021,Foreign Used (Tokunbo),41500.0,3.1,Petrol,Automatic,Lagos,Individual,Black,5690000,5
+CAR-0787,Toyota,2013,Foreign Used (Tokunbo),105900.0,2.4,Petrol,Automatic,Ibadan,Dealer,Red,3410000,13
+CAR-0005,Toyota,2021,Foreign Used (Tokunbo),61600.0,1.2,Petrol,Automatic,Abuja,Individual,Blue,6120000,5
+CAR-0932,Toyota,2017,Foreign Used (Tokunbo),122600.0,2.2,Petrol,Automatic,Lagos,Dealer,Red,4890000,9
+CAR-0760,Honda,2012,Nigerian Used,160400.0,2.8,Petrol,Automatic,Lagos,Dealer,White,2310000,14
+CAR-0365,Toyota,2016,Nigerian Used,77100.0,1.7,Petrol,Automatic,Abuja,Dealer,Silver,3320000,10
+CAR-0274,Toyota,2019,Nigerian Used,126100.0,3.3,Petrol,Automatic,Abuja,Dealer,Silver,5110000,7
+CAR-1143,Nissan,2009,Foreign Used (Tokunbo),248700.0,2.3,Diesel,Manual,Abuja,Individual,Silver,1750000,17
+CAR-1117,Mercedes-Benz,2014,Foreign Used (Tokunbo),143500.0,3.4,Petrol,Automatic,Lagos,Dealer,Silver,6340000,12
+CAR-0655,toyota,2017,Foreign Used (Tokunbo),64200.0,2.7,Petrol,Automatic,Kano,Dealer,Red,3880000,9
+CAR-1376,Ford,2009,Foreign Used (Tokunbo),154200.0,1.9,Petrol,Automatic,Kano,Dealer,Silver,1410000,17
+CAR-0643,Kia,2011,Foreign Used (Tokunbo),191100.0,1.8,Petrol,Automatic,Abuja,Dealer,Grey,2080000,15
+CAR-1137,Hyundai,2021,Nigerian Used,73900.0,2.9,Diesel,Manual,Lagos,Individual,Grey,5020000,5
+CAR-0865,Nissan,2007,Nigerian Used,144750.0,2.9,Petrol,Automatic,Abuja,Individual,Blue,1450000,19
+CAR-0915,Nissan,2017,Foreign Used (Tokunbo),80100.0,2.7,Petrol,Manual,Kano,Individual,Grey,4040000,9
+CAR-1262,Lexus,2018,Foreign Used (Tokunbo),73800.0,3.0,Petrol,Automatic,Lagos,Individual,Grey,7770000,8
+CAR-0073,Honda,2024,Brand New,0.0,2.5,Petrol,Automatic,Kano,Individual,Black,11620000,2
+CAR-0649,Lexus,2011,Foreign Used (Tokunbo),143800.0,3.4,Petrol,Automatic,Abuja,Individual,Black,4340000,15
+CAR-0816,Hyundai,2019,Nigerian Used,158300.0,2.6,Petrol,Automatic,Lagos,Dealer,White,3450000,7
+CAR-1412,Lexus,2006,Foreign Used (Tokunbo),146400.0,3.7,Petrol,Manual,Abuja,Individual,Red,2430000,20
+CAR-0495,Lexus,2020,Foreign Used (Tokunbo),144750.0,4.0,Petrol,Automatic,Kano,Individual,Grey,9610000,6
+CAR-0818,Toyota,2012,Foreign Used (Tokunbo),155200.0,2.2,Petrol,Automatic,Abuja,Dealer,Black,2920000,14
+CAR-1330,Toyota,2007,Nigerian Used,274800.0,2.3,Petrol,Manual,Lagos,Individual,Blue,1150000,19
+CAR-0103,Honda,2016,Foreign Used (Tokunbo),106900.0,1.9,Petrol,Automatic,Lagos,Individual,Red,3720000,10
+CAR-0440,Hyundai,2016,Nigerian Used,163900.0,2.5,Petrol,Automatic,Lagos,Dealer,Black,2440000,10
+CAR-1333,Mercedes-Benz,2019,Nigerian Used,79000.0,2.7,Petrol,Manual,Lagos,Individual,Blue,6040000,7
+CAR-1343,Lexus,2008,Nigerian Used,345800.0,2.7,Petrol,Automatic,Kano,Dealer,White,2120000,18
+CAR-0565,Lexus,2012,Foreign Used (Tokunbo),197500.0,2.2,Petrol,Automatic,Abuja,Individual,Red,4190000,14
+CAR-1028,Toyota,2011,Foreign Used (Tokunbo),259700.0,2.4,Petrol,Automatic,Lagos,Individual,Black,1700000,15
+CAR-0618,Hyundai,2021,Nigerian Used,101000.0,2.5,Diesel,Automatic,Abuja,Dealer,Silver,4080000,5
+CAR-0020,Honda,2013,Nigerian Used,234300.0,2.0,Diesel,Automatic,Abuja,Dealer,White,2190000,13
+CAR-0680,Hyundai,2019,Foreign Used (Tokunbo),62300.0,2.6,Diesel,Manual,Ibadan,Individual,Black,4160000,7
+CAR-0755,Toyota,2007,Nigerian Used,184200.0,2.0,Petrol,Automatic,Port Harcourt,Dealer,Grey,1070000,19
+CAR-0603,Lexus,2012,Foreign Used (Tokunbo),188200.0,3.0,Petrol,Automatic,Abuja,Individual,White,4820000,14
+CAR-1313,Mercedes-Benz,2012,Nigerian Used,317800.0,3.1,Petrol,Automatic,Lagos,Dealer,Blue,3510000,14
+CAR-0209,Toyota,2006,Foreign Used (Tokunbo),223800.0,2.4,Petrol,Automatic,Kano,Individual,Blue,1520000,20
+CAR-1463,Toyota,2020,Foreign Used (Tokunbo),78400.0,2.5,Petrol,Automatic,Abuja,Dealer,Grey,6510000,6
+CAR-1109,Toyota,2022,Brand New,0.0,1.4,Petrol,Manual,Abuja,Dealer,Black,8810000,4
+CAR-0414,toyota,2010,Nigerian Used,279300.0,2.5,Petrol,Manual,Lagos,Dealer,Red,1710000,16
+CAR-0430,Ford,2011,Nigerian Used,190200.0,2.0,Hybrid,Manual,Port Harcourt,Individual,Red,1290000,15
+CAR-1207,Toyota,2018,Foreign Used (Tokunbo),86900.0,2.5,Petrol,Automatic,Abuja,Dealer,Blue,5790000,8
+CAR-1441,Kia,2013,Foreign Used (Tokunbo),182500.0,2.1,Diesel,Automatic,Lagos,Dealer,Red,2380000,13
+CAR-0985,Lexus,2011,Foreign Used (Tokunbo),159700.0,4.1,Petrol,Automatic,Lagos,Dealer,Silver,4500000,15
+CAR-1048,Hyundai,2011,Nigerian Used,198200.0,1.9,Petrol,Automatic,Ibadan,Dealer,Blue,1430000,15
+CAR-0276,Hyundai,2007,Foreign Used (Tokunbo),126600.0,2.1,Hybrid,Automatic,Port Harcourt,Dealer,Black,1730000,19
+CAR-0311,Lexus,2020,Foreign Used (Tokunbo),82800.0,2.7,Diesel,Automatic,Port Harcourt,Dealer,Silver,7900000,6
+CAR-0210,Nissan,2012,Foreign Used (Tokunbo),196200.0,2.2,Diesel,Automatic,Lagos,Dealer,Silver,2370000,14
+CAR-0589,Kia,2018,Nigerian Used,142900.0,2.5,Petrol,Manual,Ibadan,Dealer,Blue,2450000,8
+CAR-0634,Hyundai,2013,Nigerian Used,217900.0,3.0,Petrol,Automatic,Ibadan,Individual,Grey,2080000,13
+CAR-0450,Hyundai,2009,Nigerian Used,251700.0,1.5,Petrol,Manual,Lagos,Individual,Silver,1270000,17
+CAR-0949,Toyota,2020,Foreign Used (Tokunbo),54600.0,3.6,Petrol,Automatic,Port Harcourt,Dealer,Black,7050000,6
+CAR-1000,Ford,2012,Nigerian Used,276200.0,2.4,Petrol,Manual,Ibadan,Dealer,White,1790000,14
+CAR-0447,Nissan,2009,Nigerian Used,348200.0,2.8,Petrol,Manual,Abuja,Individual,Grey,1460000,17
+CAR-1234,Toyota,2019,Nigerian Used,77200.0,2.5,Petrol,Automatic,Kano,Dealer,Red,4060000,7
+CAR-0293,Hyundai,2018,Nigerian Used,86400.0,1.7,Petrol,Automatic,Lagos,Individual,Black,3370000,8
+CAR-1269,Toyota,2012,Foreign Used (Tokunbo),182000.0,2.5,Petrol,Automatic,Port Harcourt,Individual,Grey,3010000,14
+CAR-0960,Honda,2016,Nigerian Used,83300.0,2.4,Petrol,Automatic,Ibadan,Dealer,Black,3550000,10
+CAR-0834,Nissan,2017,Nigerian Used,108000.0,2.2,Diesel,Automatic,Port Harcourt,Dealer,Silver,3220000,9
+CAR-0923,Toyota,2016,Foreign Used (Tokunbo),130200.0,3.3,Petrol,Automatic,Ibadan,Dealer,Blue,3460000,10
+CAR-0473,Kia,2010,Nigerian Used,376500.0,2.2,Petrol,Automatic,Lagos,Dealer,Silver,1370000,16
+CAR-0460,Nissan,2014,Nigerian Used,236800.0,2.5,Petrol,Automatic,Ibadan,Individual,Black,2070000,12
+CAR-0869,Honda,2015,Foreign Used (Tokunbo),113000.0,2.0,Petrol,Automatic,Ibadan,Dealer,Grey,3180000,11
+CAR-0154,Toyota,2012,Nigerian Used,298400.0,2.0,Petrol,Automatic,Lagos,Dealer,Blue,1360000,14
+CAR-0013,Lexus,2021,Nigerian Used,97300.0,1.9,Petrol,Automatic,Lagos,Individual,White,7360000,5
+CAR-0313,Lexus,2016,Foreign Used (Tokunbo),118000.0,3.4,Petrol,Automatic,Kano,Dealer,Silver,7040000,10
+CAR-0100,Mercedes-Benz,2009,Nigerian Used,270800.0,2.3,Petrol,Manual,Kano,Dealer,Silver,2380000,17
+CAR-0519,Toyota,2007,Foreign Used (Tokunbo),288700.0,2.4,Petrol,Automatic,Ibadan,Individual,Black,1750000,19
+CAR-0674,Lexus,2015,Foreign Used (Tokunbo),141500.0,3.5,Petrol,Automatic,Lagos,Individual,Silver,6640000,11
+CAR-0791,Ford,2016,Nigerian Used,148300.0,2.4,Petrol,Automatic,Kano,Dealer,Grey,3320000,10
+CAR-0637,Lexus,2019,Nigerian Used,144750.0,3.0,Petrol,Automatic,Abuja,Dealer,Black,12420000,7
+CAR-0386,Lexus,2017,Nigerian Used,216300.0,2.8,Petrol,Manual,Lagos,Dealer,Black,4610000,9
+CAR-0562,Mercedes-Benz,2008,Nigerian Used,261600.0,3.0,Petrol,Automatic,Port Harcourt,Dealer,Red,2590000,18
+CAR-1327,Toyota,2021,Nigerian Used,76400.0,2.9,Petrol,Automatic,Ibadan,Dealer,Silver,6440000,5
+CAR-0467,Honda,2016,Foreign Used (Tokunbo),100500.0,1.8,Petrol,Automatic,Lagos,Dealer,White,3840000,10
+CAR-0139,Lexus,2024,Brand New,200.0,1.2,Diesel,Automatic,Ibadan,Individual,Black,19130000,2
+CAR-0954,Toyota,2009,Nigerian Used,259600.0,3.7,Petrol,Automatic,Ibadan,Dealer,Grey,1580000,17
+CAR-0515,Lexus,2011,Foreign Used (Tokunbo),262200.0,2.9,Hybrid,Automatic,Port Harcourt,Individual,Blue,3940000,15
+CAR-0601,Toyota,2018,Nigerian Used,98100.0,1.9,Petrol,Automatic,Port Harcourt,Individual,Red,3260000,8
+CAR-0919,Toyota,2009,Nigerian Used,262500.0,2.7,Petrol,Automatic,Port Harcourt,Dealer,Blue,1530000,17
+CAR-0094,Mercedes-Benz,2009,Nigerian Used,144750.0,2.9,Petrol,Automatic,Lagos,Dealer,Blue,3140000,17
+CAR-1431,Toyota,2021,Nigerian Used,57900.0,1.8,Petrol,Automatic,Port Harcourt,Dealer,White,4850000,5
+CAR-1161,Lexus,2006,Nigerian Used,400000.0,3.9,Petrol,Automatic,Lagos,Dealer,Silver,2040000,20
+CAR-1034,Mercedes-Benz,2024,Brand New,200.0,3.3,Petrol,Automatic,Lagos,Dealer,Red,25380000,2
+CAR-1278,Toyota,2007,Nigerian Used,360800.0,2.4,Petrol,Automatic,Lagos,Dealer,Blue,1130000,19
+CAR-0796,Honda,2010,Foreign Used (Tokunbo),208600.0,1.3,Petrol,Manual,Lagos,Dealer,Silver,1670000,16
+CAR-0795,Lexus,2011,Nigerian Used,249600.0,2.7,Petrol,Automatic,Kano,Dealer,Black,3820000,15
+CAR-0061,Hyundai,2010,Nigerian Used,342300.0,2.0,Petrol,Automatic,Kano,Individual,Black,1160000,16
+CAR-0264,Toyota,2006,Foreign Used (Tokunbo),328400.0,3.7,Petrol,Automatic,Kano,Dealer,Red,1310000,20
+CAR-0098,Toyota,2020,Foreign Used (Tokunbo),86200.0,2.5,Petrol,Automatic,Abuja,Individual,White,4880000,6
+CAR-1297,Toyota,2018,Foreign Used (Tokunbo),97400.0,2.3,Petrol,Automatic,Lagos,Dealer,Black,4650000,8

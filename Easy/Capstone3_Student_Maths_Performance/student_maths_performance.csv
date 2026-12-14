@@ -1,0 +1,1216 @@
+student_id,school_type,lga,gender,age,study_hours_week,attendance,extra_lessons,parent_education,has_maths_textbook,distance_to_school_km,internet_at_home,mock_exam_score,passed_maths
+STU-0192,Public,Ogbomoso North,Female,16,6.8,85%,No,No formal education,Yes,0.7,No,60.0,Yes
+STU-0914,private,Ibarapa Central,Male,16,10.9,66%,No,No formal education,No,5.8,Yes,66.0,Yes
+STU-0368,Public,Ogbomoso North,Female,18,6.1,79%,Yes,Tertiary,No,1.7,No,66.0,Yes
+STU-0142,Public,Saki West,Female,17,10.5,95%,No,Secondary,No,0.4,Yes,45.0,No
+STU-1047,Public,Oyo East,Male,16,,65%,No,Primary,Yes,2.4,Yes,27.0,Yes
+STU-0180,Public,Ibarapa Central,Female,16,17.3,91%,Yes,Secondary,Yes,7.9,Yes,75.0,Yes
+STU-0716,Public,Ogbomoso North,Female,18,18.2,88%,No,Secondary,No,5.6,No,63.0,Yes
+STU-0762,Public,Ibarapa Central,Female,17,5.3,68%,Yes,Secondary,No,3.5,Yes,39.0,No
+STU-0253,Public,Ibadan North,Female,18,13.7,85%,No,Tertiary,No,1.0,No,61.0,No
+STU-1156,Private,Ogbomoso North,Male,17,2.9,82%,Yes,Primary,No,0.5,Yes,37.0,No
+STU-0864,Public,Saki West,Male,16,7.3,82%,NO,Primary,Yes,0.2,Yes,64.0,Yes
+STU-1052,Public,Oyo East,Female,16,9.3,63%,No,Secondary,Yes,10.8,No,60.0,Yes
+STU-0694,Public,Ibadan South-West,Female,17,3.1,80%,No,Primary,Yes,2.3,Yes,53.0,Yes
+STU-0581,Public,Ibadan North,Male,16,6.7,85%,No,Tertiary,No,3.1,Yes,46.0,Yes
+STU-0188,Public,Saki West,Male,18,4.1,66%,No,Tertiary,Yes,0.5,Yes,62.0,Yes
+STU-0450,Mission,Ibarapa Central,Male,16,6.0,85%,No,Secondary,Yes,0.6,Yes,38.0,No
+STU-0535,Public,Ibarapa Central,Female,16,5.7,78%,No,Secondary,No,1.2,Yes,,Yes
+STU-0445,Public,Ibadan North,Female,16,12.7,81%,No,Tertiary,Yes,8.9,No,69.0,Yes
+STU-0120,Public,Oyo East,Female,17,6.4,95%,Yes,No formal education,Yes,3.5,No,66.0,Yes
+STU-0609,Public,Ibadan South-West,Female,16,8.1,74%,Yes,Tertiary,Yes,2.7,No,44.0,No
+STU-0619,Public,Ogbomoso North,Male,17,2.2,86%,Yes,Primary,Yes,0.2,No,57.0,Yes
+STU-0146,Mission,Ibadan South-West,Male,17,8.4,90%,No,Primary,Yes,2.6,No,73.0,Yes
+STU-0621,Private,Ogbomoso North,Female,16,2.1,100%,No,Tertiary,No,10.8,Yes,90.0,Yes
+STU-0362,Mission,Iseyin,Female,18,10.3,72%,Yes,Primary,No,0.2,No,64.0,Yes
+STU-1035,Public,Oyo East,Female,16,2.4,72%,Yes,Primary,No,5.8,Yes,30.0,No
+STU-0186,Public,Ibadan South-West,Male,16,2.6,91%,No,No formal education,Yes,0.3,Yes,54.0,Yes
+STU-1019,Public,Saki West,Female,17,15.2,84%,No,Tertiary,Yes,11.0,Yes,82.0,Yes
+STU-0824,Public,Ibarapa Central,Male,16,7.5,89%,Yes,Tertiary,Yes,5.5,No,,Yes
+STU-0226,Public,Ogbomoso North,Male,17,3.5,82%,No,Secondary,Yes,0.3,No,81.0,Yes
+STU-0584,Mission,Saki West,Male,17,1.6,91%,No,Primary,No,2.5,Yes,43.0,Yes
+STU-1031,Private,Ogbomoso North,Male,16,1.5,88%,No,Secondary,No,0.7,Yes,49.0,Yes
+STU-0497,Mission,Iseyin,Male,16,5.2,91%,Yes,Primary,Yes,3.9,No,59.0,Yes
+STU-0059,Mission,Ogbomoso North,Female,16,10.9,92%,Yes,No formal education,No,5.2,No,58.0,No
+STU-0962,Mission,Saki West,Male,17,5.6,80%,Yes,Tertiary,No,6.4,Yes,73.0,Yes
+STU-0318,PUBLIC,Ibadan South-West,Female,16,4.9,76%,No,Secondary,No,10.1,No,16.0,No
+STU-1189,Public,Ogbomoso North,Female,17,5.3,76%,NO,Secondary,Yes,4.0,No,70.0,Yes
+STU-0001,Public,Ibadan South-West,Male,19,6.7,100%,No,Secondary,No,1.1,No,85.0,Yes
+STU-0938,Private,Iseyin,Male,16,5.1,91%,No,No formal education,No,1.3,No,52.0,Yes
+STU-0202,Private,Ibarapa Central,Male,17,5.5,65%,Yes,Tertiary,No,2.2,Yes,26.0,No
+STU-0642,Public,Ibadan South-West,Female,17,2.0,82%,No,Secondary,No,2.5,No,53.0,Yes
+STU-0441,Public,Ibadan South-West,Male,16,8.1,73%,No,Primary,No,0.8,Yes,65.0,Yes
+STU-1032,Private,Ibadan South-West,Male,16,3.0,90%,Yes,Secondary,Yes,6.3,Yes,66.0,Yes
+STU-0659,Private,Ibadan North,Male,15,1.4,94%,No,Secondary,Yes,1.0,Yes,54.0,Yes
+STU-0894,Public,Ibarapa Central,Female,18,2.7,83%,Yes,Secondary,Yes,5.5,No,45.0,Yes
+STU-0698,Public,Saki West,Female,17,9.1,83%,No,Secondary,Yes,2.7,No,61.0,Yes
+STU-0317,Public,Ibadan South-West,Male,18,9.1,79%,Yes,Primary,Yes,1.1,No,55.0,No
+STU-0077,Mission,Saki West,Male,17,10.6,78%,Yes,Secondary,No,2.7,Yes,54.0,No
+STU-0771,Private,Ibadan North,Female,16,10.2,84%,Yes,Secondary,No,2.2,Yes,45.0,Yes
+STU-0326,Public,Ibadan North,Female,17,2.3,92%,No,Primary,Yes,13.5,Yes,63.0,Yes
+STU-0268,Public,Ibadan North,Male,16,,78%,No,Primary,No,0.3,No,54.0,Yes
+STU-0696,Public,Ogbomoso North,Male,15,1.3,81%,No,Tertiary,Yes,2.6,No,68.0,Yes
+STU-0089,Public,Iseyin,Female,17,4.6,81%,Yes,Primary,Yes,2.8,No,83.0,No
+STU-1088,Mission,Saki West,Male,16,9.6,92%,No,Secondary,Yes,4.8,Yes,60.0,Yes
+STU-1008,Public,Iseyin,Female,19,5.2,98%,No,Secondary,Yes,2.2,No,74.0,Yes
+STU-0746,public,Ogbomoso North,Male,19,3.8,97%,NO,Secondary,Yes,0.2,No,78.0,Yes
+STU-0836,Mission,Iseyin,Male,17,12.5,85%,No,Tertiary,No,7.2,No,54.0,No
+STU-0868,Public,Iseyin,Male,17,7.7,74%,Yes,Tertiary,No,0.3,No,39.0,No
+STU-0600,Public,Iseyin,Female,16,7.8,77%,No,Tertiary,Yes,7.5,Yes,50.0,No
+STU-0682,Mission,Iseyin,Female,17,16.5,81%,No,Primary,No,3.7,No,46.0,No
+STU-0065,Private,Saki West,Male,19,9.9,89%,Yes,Primary,Yes,4.9,Yes,71.0,Yes
+STU-1045,Mission,Ogbomoso North,Female,18,3.2,75%,No,Secondary,No,0.8,Yes,65.0,Yes
+STU-0996,Private,Saki West,Female,17,12.4,89%,Yes,Tertiary,No,0.4,No,71.0,Yes
+STU-0200,Public,Ogbomoso North,Female,17,7.3,91%,No,Tertiary,No,0.8,No,42.0,No
+STU-0632,Public,Ogbomoso North,Female,18,7.2,78%,No,Tertiary,Yes,3.1,No,67.0,Yes
+STU-1106,Public,Saki West,Male,17,13.9,78%,Yes,Secondary,No,3.9,No,51.0,Yes
+STU-0517,Public,Ibarapa Central,Female,15,5.7,78%,NO,Secondary,No,4.6,No,45.0,No
+STU-1076,Public,Iseyin,Female,17,3.3,78%,Yes,Secondary,No,6.2,Yes,42.0,No
+STU-0428,Public,Iseyin,Female,16,6.1,89%,No,No formal education,Yes,1.0,No,75.0,Yes
+STU-1132,Private,Ibadan North,Female,17,6.2,99%,No,Tertiary,Yes,2.6,No,47.0,No
+STU-0637,Public,Iseyin,Female,17,5.6,78%,Yes,Tertiary,Yes,7.1,Yes,59.0,No
+STU-0572,public,Iseyin,Male,19,11.5,70%,No,Secondary,Yes,0.2,Yes,68.0,Yes
+STU-0033,Private,Ibarapa Central,Female,16,2.2,81%,Yes,Secondary,Yes,2.5,No,87.0,Yes
+STU-0443,Public,Ibarapa Central,Female,17,6.2,74%,No,Secondary,Yes,4.4,Yes,53.0,No
+STU-0851,Public,Saki West,Female,18,1.9,96%,No,Primary,No,4.3,No,47.0,No
+STU-1058,Mission,Ibadan South-West,Female,18,9.9,72%,No,Primary,Yes,8.3,Yes,77.0,Yes
+STU-0387,Public,Ibadan North,Male,16,6.2,73%,Yes,Primary,No,1.6,No,61.0,Yes
+STU-0217,Public,Ibadan North,Female,16,1.3,68%,No,Tertiary,Yes,2.0,No,22.0,No
+STU-0563,Private,Oyo East,Male,17,8.0,78%,No,Primary,Yes,3.7,No,82.0,Yes
+STU-0521,Public,Oyo East,Female,15,10.1,86%,Yes,Secondary,Yes,7.1,No,58.0,Yes
+STU-0217,Public,Ibadan North,Female,16,1.3,68%,No,Tertiary,Yes,2.0,No,22.0,No
+STU-0898,Public,Ibadan North,Male,16,8.6,86%,Yes,Tertiary,No,2.0,Yes,62.0,No
+STU-0187,Mission,Oyo East,Male,16,7.1,73%,No,Secondary,No,3.3,No,43.0,Yes
+STU-0047,Public,Ibadan South-West,Male,17,3.6,81%,Yes,Primary,No,0.2,Yes,40.0,No
+STU-1091, Mission,Ibadan North,Male,16,5.3,77%,No,No formal education,No,0.5,No,44.0,No
+STU-0353,Private,Oyo East,Female,16,11.1,100%,No,Secondary,No,4.5,No,52.0,Yes
+STU-0863,Public,Saki West,Male,17,19.0,80%,Yes,No formal education,Yes,5.7,Yes,75.0,Yes
+STU-0386,Private,Ogbomoso North,Female,18,5.2,96%,No,No formal education,Yes,0.6,Yes,61.0,Yes
+STU-1015,Private,Ibarapa Central,Female,17,6.4,70%,Yes,Secondary,Yes,7.0,No,58.0,Yes
+STU-0074,Public,Iseyin,Male,16,21.1,77%,No,Primary,No,0.9,Yes,69.0,Yes
+STU-0379,Public,Saki West,Male,17,9.0,71%,Yes,No formal education,No,0.4,No,71.0,Yes
+STU-1167,Private,Ogbomoso North,Female,16,8.1,95%,No,Tertiary,Yes,1.9,Yes,42.0,No
+STU-0030,Private,Ibadan North,Male,16,4.6,100%,Yes,Tertiary,Yes,0.2,Yes,67.0,No
+STU-0978,Public,Oyo East,Female,16,3.0,100%,No,Secondary,Yes,0.9,Yes,70.0,Yes
+STU-0507,Public,Iseyin,Female,17,6.3,85%,Yes,Primary,Yes,2.4,No,75.0,Yes
+STU-0599,Mission,Iseyin,Female,18,7.8,93%,Yes,Secondary,No,10.1,Yes,66.0,Yes
+STU-0973,Private,Iseyin,Female,17,7.3,88%,No,No formal education,Yes,0.4,No,41.0,Yes
+STU-1178,Public,Ibadan South-West,Male,17,3.6,92%,No,Secondary,No,1.1,Yes,35.0,Yes
+STU-0466,Mission,Iseyin,Female,16,7.4,87%,Yes,Primary,No,5.0,No,45.0,No
+STU-0620,Private,Oyo East,Male,15,8.5,100%,No,Tertiary,Yes,0.2,No,63.0,Yes
+STU-0593,Public,Ogbomoso North,Male,16,,80%,No,Primary,Yes,1.5,Yes,51.0,Yes
+STU-0291,Private ,Ibarapa Central,Female,17,5.7,70%,Yes,Primary,Yes,7.6,Yes,57.0,No
+STU-0159,Public,Ibadan South-West,Male,19,6.7,90%,Yes,Tertiary,Yes,0.7,No,58.0,Yes
+STU-0198,Private,Ibadan North,Female,16,8.3,78%,Yes,Primary,No,1.7,Yes,68.0,Yes
+STU-0895,Private,Ibarapa Central,Female,17,2.2,98%,Yes,Tertiary,No,0.8,Yes,52.0,No
+STU-0247,Public,Ibadan North,Female,17,4.4,77%,Yes,Secondary,No,6.2,Yes,81.0,Yes
+STU-0232,Private,Ogbomoso North,Female,16,5.3,93%,No,Primary,No,1.1,No,60.0,No
+STU-0122,Public,Oyo East,Male,18,2.1,93%,Yes,Tertiary,Yes,0.2,Yes,65.0,Yes
+STU-0702,Public,Iseyin,Female,16,2.4,72%,Yes,Tertiary,No,1.0,No,,No
+STU-0314,Public,Saki West,Male,17,7.2,71%,Yes,Secondary,Yes,2.6,Yes,,No
+STU-1056,Private,Ogbomoso North,Male,15,8.1,74%,YES,Tertiary,Yes,0.2,Yes,71.0,No
+STU-0468,Mission,Ogbomoso North,Female,18,7.4,83%,No,Secondary,Yes,0.4,No,51.0,No
+STU-0129,Public,Ibadan North,Female,17,8.6,76%,No,Secondary,Yes,0.7,No,51.0,No
+STU-1079,Private,Ibadan South-West,Male,17,7.7,87%,No,Secondary,Yes,2.2,Yes,73.0,Yes
+STU-0634,Mission,Ibadan South-West,Female,17,13.5,82%,No,Secondary,Yes,1.4,No,48.0,Yes
+STU-0834,Public,Oyo East,Male,18,2.4,80%,No,Secondary,Yes,1.6,No,52.0,Yes
+STU-0277,Private,Ibarapa Central,Female,16,3.4,80%,Yes,Primary,No,1.5,Yes,53.0,Yes
+STU-0408,Private,Ibadan South-West,Male,19,,100%,No,Secondary,Yes,8.7,No,58.0,Yes
+STU-0015,Private,Ogbomoso North,Male,18,2.5,97%,No,Secondary,Yes,0.4,Yes,52.0,Yes
+STU-0803,Public,Ibadan South-West,Male,16,,95%,Yes,Tertiary,Yes,3.4,No,71.0,Yes
+STU-0375,Public,Ibarapa Central,Female,15,0.8,83%,No,Tertiary,Yes,4.9,Yes,37.0,No
+STU-1057,Public,Ibadan South-West,Female,17,6.2,86%,Yes,No formal education,No,0.5,No,50.0,No
+STU-0896,Mission ,Ibadan South-West,Male,17,13.0,57%,No,Secondary,Yes,9.5,No,,Yes
+STU-0392,Private,Oyo East,Male,15,6.6,67%,No,Secondary,Yes,5.7,Yes,57.0,Yes
+STU-0861,Mission,Iseyin,Female,16,4.2,81%,Yes,No formal education,No,0.7,Yes,65.0,Yes
+STU-0947, Private,Ogbomoso North,Female,17,10.2,75%,No,Tertiary,Yes,5.9,No,86.0,Yes
+STU-0779,Mission,Oyo East,Male,15,3.3,65%,No,Primary,No,0.2,No,39.0,No
+STU-0162,private,Ogbomoso North,Female,17,4.5,70%,No,Secondary,No,2.4,Yes,44.0,Yes
+STU-0685,Public,Saki West,Male,17,6.4,85%,Yes,Secondary,Yes,0.8,No,68.0,Yes
+STU-0023,Public,Saki West,Female,18,7.5,100%,No,Tertiary,Yes,0.9,Yes,59.0,Yes
+STU-0019,Mission,Ibadan North,Female,18,4.8,65%,Yes,Tertiary,No,13.3,No,50.0,Yes
+STU-0132,Public,Ibadan North,Male,17,3.7,65%,No,Primary,Yes,2.2,No,49.0,Yes
+STU-0257,Private,Oyo East,Male,17,4.0,87%,No,Tertiary,No,0.9,No,36.0,No
+STU-1124,Private,Oyo East,Female,17,5.4,93%,No,Secondary,Yes,4.0,Yes,68.0,Yes
+STU-1181, Public,Ibadan North,Male,18,9.1,83%,No,Secondary,No,4.9,No,66.0,Yes
+STU-0961,Public,Ibadan North,Female,16,5.7,83%,No,Tertiary,No,2.1,No,77.0,Yes
+STU-1151,Public,Oyo East,Female,18,9.3,71%,NO,Tertiary,Yes,2.3,Yes,47.0,No
+STU-0130,Mission,Oyo East,Female,16,12.8,87%,No,Primary,No,3.0,No,62.0,Yes
+STU-1128,Public,Ibadan South-West,Male,17,10.9,100%,No,Tertiary,No,1.0,No,55.0,Yes
+STU-0652,Public,Saki West,Female,15,8.0,62%,Yes,Tertiary,Yes,0.8,No,70.0,Yes
+STU-0648,Public ,Iseyin,Female,16,4.0,84%,Yes,Secondary,Yes,1.2,Yes,61.0,No
+STU-0263,Mission,Ibadan North,Female,16,,86%,No,Primary,No,2.1,No,43.0,No
+STU-0724,Public,Ibarapa Central,Female,16,6.4,89%,Yes,Secondary,No,6.2,No,59.0,Yes
+STU-1182,Public,Oyo East,Female,16,2.3,83%,Yes,Tertiary,Yes,1.7,No,74.0,Yes
+STU-0417,Public,Saki West,Male,17,1.6,71%,No,Secondary,Yes,1.2,Yes,62.0,No
+STU-0935,Public,Saki West,Female,16,11.0,77%,NO,Secondary,No,4.4,No,62.0,Yes
+STU-0960,Private,Iseyin,Female,16,7.9,78%,Yes,Secondary,Yes,5.4,No,92.0,Yes
+STU-0183,Public,Ibadan South-West,Male,17,5.7,66%,Yes,Tertiary,Yes,5.5,Yes,72.0,Yes
+STU-0286,Mission ,Ibadan North,Female,16,7.4,87%,No,Primary,No,3.4,No,60.0,No
+STU-0101,Private,Oyo East,Male,17,,97%,No,Tertiary,No,1.4,Yes,64.0,Yes
+STU-0734,Mission,Ibarapa Central,Female,18,15.1,91%,No,No formal education,Yes,1.8,No,70.0,Yes
+STU-0710,Mission,Ibarapa Central,Female,15,3.4,83%,Yes,Secondary,No,4.3,No,50.0,Yes
+STU-0218,Public,Ogbomoso North,Male,17,9.3,65%,No,No formal education,Yes,5.6,Yes,48.0,No
+STU-0691,Private,Saki West,Male,15,5.3,89%,No,Secondary,No,3.9,Yes,44.0,No
+STU-0753,Public,Ibadan North,Male,15,1.8,96%,No,No formal education,No,3.2,No,61.0,Yes
+STU-0076,Public,Ibarapa Central,Female,16,3.4,82%,No,Secondary,Yes,4.6,Yes,58.0,Yes
+STU-0590,Public,Ibarapa Central,Female,17,,42%,No,Primary,No,0.4,No,47.0,No
+STU-0338,Public,Oyo East,Female,17,8.4,79%,No,Primary,No,4.1,Yes,999.0,Yes
+STU-0498,Mission,Ogbomoso North,Female,16,9.5,100%,No,Secondary,No,1.4,No,64.0,Yes
+STU-0269,Public,Ibadan North,Female,16,15.7,93%,No,Primary,Yes,2.1,Yes,63.0,Yes
+STU-0095,Public,Ogbomoso North,Male,17,9.1,94%,No,Secondary,Yes,8.0,No,64.0,Yes
+STU-0236,Private,Ogbomoso North,Male,15,3.3,76%,No,Primary,Yes,4.6,No,,Yes
+STU-0094,Private,Ibarapa Central,Female,18,2.9,80%,Yes,Secondary,Yes,2.9,Yes,75.0,Yes
+STU-0063,Public,Ogbomoso North,Female,17,0.9,73%,Yes,No formal education,No,7.6,No,50.0,No
+STU-0687,Public,Saki West,Male,16,4.7,88%,No,Primary,Yes,0.6,Yes,77.0,Yes
+STU-0788,Mission,Saki West,Female,16,4.7,94%,No,Secondary,No,0.2,Yes,54.0,Yes
+STU-1037,Mission,Iseyin,Female,17,3.6,80%,Yes,Tertiary,Yes,1.5,No,59.0,No
+STU-0460,Public,Iseyin,Male,17,8.1,70%,NO,Secondary,No,0.4,Yes,61.0,Yes
+STU-1029,Public,Ibadan North,Male,17,7.0,56%,Yes,Secondary,No,5.5,Yes,46.0,No
+STU-0229,Public,Saki West,Female,16,1.2,80%,Yes,Primary,No,2.2,Yes,59.0,No
+STU-1118,Private,Ibarapa Central,Male,17,5.0,80%,Yes,Secondary,Yes,1.6,No,69.0,Yes
+STU-0300,Public,Saki West,Male,19,8.3,81%,Yes,Primary,Yes,1.6,Yes,51.0,Yes
+STU-0793,Public,Saki West,Female,17,3.4,100%,No,Tertiary,Yes,6.5,Yes,68.0,Yes
+STU-0995,Public,Iseyin,Female,18,3.5,75%,Yes,Secondary,No,7.2,Yes,62.0,No
+STU-0352,Public,Ibadan North,Male,17,4.1,91%,Yes,Secondary,No,1.6,Yes,43.0,No
+STU-0755,Public,Ogbomoso North,Male,18,10.4,75%,No,Tertiary,No,2.2,No,55.0,Yes
+STU-0051,Public,Ogbomoso North,Female,16,5.0,100%,YES,Secondary,Yes,1.0,No,76.0,No
+STU-0486,Public,Iseyin,Female,16,4.8,85%,No,Tertiary,No,6.4,No,83.0,Yes
+STU-0055,Public,Iseyin,Male,19,5.0,75%,Yes,Tertiary,Yes,5.8,Yes,65.0,Yes
+STU-0327,Public,Iseyin,Female,18,6.0,91%,No,Secondary,No,0.3,No,57.0,Yes
+STU-0873,Public,Iseyin,Female,17,,73%,No,Primary,No,5.6,Yes,,Yes
+STU-0715,Public,Ibadan South-West,Female,18,3.1,80%,Yes,Primary,Yes,9.4,Yes,26.0,No
+STU-0725,Private,Ibadan South-West,Female,17,7.7,69%,No,Tertiary,Yes,4.0,No,55.0,No
+STU-1149,Mission,Ibadan South-West,Female,17,10.8,85%,Yes,Secondary,No,2.3,No,60.0,Yes
+STU-0944,Public,Ogbomoso North,Female,18,8.4,83%,YES,Secondary,Yes,2.1,Yes,81.0,Yes
+STU-0306,Public,Oyo East,Male,19,10.0,66%,No,Secondary,Yes,4.9,No,39.0,No
+STU-0808,Private,Saki West,Female,16,5.7,73%,Yes,Primary,No,2.6,No,55.0,Yes
+STU-0390,Mission,Ogbomoso North,Male,16,11.3,90%,Yes,Secondary,Yes,0.2,Yes,63.0,Yes
+STU-0208,Public,Ogbomoso North,Female,16,5.3,90%,Yes,Primary,No,1.4,No,51.0,Yes
+STU-0239,Public,Saki West,Female,17,2.6,81%,No,Tertiary,Yes,0.5,No,73.0,Yes
+STU-0034,Public,Ibadan North,Male,16,13.2,86%,Yes,Secondary,No,0.3,Yes,62.0,Yes
+STU-1087,Private,Ogbomoso North,Male,18,3.7,100%,Yes,Primary,Yes,11.5,No,70.0,Yes
+STU-0075,Public,Saki West,Male,18,3.4,72%,No,Tertiary,Yes,3.3,No,58.0,Yes
+STU-0940,Public,Ibarapa Central,Female,17,17.0,76%,No,Tertiary,No,1.5,Yes,85.0,Yes
+STU-0933,Private,Oyo East,Female,18,5.7,90%,No,Primary,Yes,2.7,Yes,81.0,Yes
+STU-1003,Private,Ibadan North,Female,16,3.4,91%,Yes,Secondary,No,2.0,No,45.0,No
+STU-0316,Private,Oyo East,Female,18,3.5,88%,No,Tertiary,Yes,5.4,No,62.0,Yes
+STU-0963,Private,Saki West,Female,17,14.3,93%,No,Secondary,Yes,0.2,Yes,81.0,Yes
+STU-0465,Public,Saki West,Female,17,,91%,NO,Tertiary,Yes,6.7,No,53.0,No
+STU-0042,Public,Saki West,Female,15,15.7,84%,No,No formal education,Yes,0.2,No,73.0,Yes
+STU-0611,Private,Oyo East,Male,18,8.1,100%,No,Secondary,Yes,0.5,No,65.0,Yes
+STU-0968,Private,Ibadan South-West,Female,16,4.0,83%,No,Primary,No,0.3,Yes,51.0,Yes
+STU-0213,Public,Ibarapa Central,Female,15,10.2,82%,Yes,No formal education,Yes,5.5,No,55.0,Yes
+STU-1196,Public,Ibarapa Central,Female,15,4.8,79%,Yes,Primary,No,1.0,No,52.0,Yes
+STU-1030,Private,Oyo East,Male,18,4.2,100%,No,Tertiary,Yes,4.1,Yes,82.0,Yes
+STU-0102,Private,Iseyin,Female,15,7.7,87%,No,Secondary,Yes,2.0,Yes,66.0,Yes
+STU-0311,Public,Iseyin,Male,16,3.7,87%,No,Primary,Yes,0.4,Yes,50.0,Yes
+STU-0533, Public,Oyo East,Male,16,6.9,67%,No,Tertiary,Yes,4.9,No,67.0,No
+STU-0749,Public,Ibarapa Central,Female,16,,63%,Yes,No formal education,Yes,0.8,No,33.0,No
+STU-0980,Public,Ibarapa Central,Female,16,,76%,No,No formal education,Yes,5.7,Yes,53.0,Yes
+STU-0809,Private,Ibadan North,Female,17,7.0,71%,No,Tertiary,No,0.2,No,61.0,Yes
+STU-1116,Private,Iseyin,Male,15,7.5,81%,No,Secondary,Yes,7.8,Yes,54.0,No
+STU-0531,Mission,Iseyin,Male,16,8.1,94%,Yes,Tertiary,Yes,0.8,No,70.0,No
+STU-0709,Public,Saki West,Female,17,3.7,83%,No,Primary,Yes,2.0,No,55.0,Yes
+STU-0369,Public,Ibarapa Central,Male,16,5.0,88%,Yes,Secondary,Yes,0.4,Yes,63.0,No
+STU-0573,Public,Ibadan North,Female,17,3.5,70%,Yes,Secondary,Yes,4.5,Yes,59.0,Yes
+STU-0538,Private,Ibadan South-West,Female,16,6.2,78%,No,Secondary,Yes,0.7,Yes,53.0,Yes
+STU-1034,Mission,Ogbomoso North,Male,15,6.3,80%,Yes,Primary,Yes,1.2,Yes,49.0,Yes
+STU-0485,Private,Iseyin,Female,19,10.1,78%,No,Primary,No,1.9,Yes,70.0,Yes
+STU-0024,Public,Ibadan North,Female,16,10.9,100%,Yes,Tertiary,No,7.2,No,57.0,Yes
+STU-0237,Private,Ibadan North,Male,17,3.7,100%,YES,Tertiary,No,2.4,No,60.0,Yes
+STU-1080,Mission,Iseyin,Female,18,,82%,Yes,Primary,Yes,0.4,No,53.0,Yes
+STU-1138,Public,Saki West,Female,17,8.9,80%,No,Primary,No,7.9,No,63.0,Yes
+STU-0066,Public,Iseyin,Female,17,5.9,71%,NO,Tertiary,Yes,0.4,Yes,50.0,Yes
+STU-1180,Public,Ibarapa Central,Female,16,12.8,68%,No,Secondary,Yes,6.1,Yes,70.0,No
+STU-0918,Private,Ibadan South-West,Male,16,4.3,84%,No,Tertiary,Yes,2.4,Yes,73.0,Yes
+STU-0429,Public,Saki West,Female,17,7.2,85%,Yes,Tertiary,No,4.4,No,60.0,No
+STU-1021,Private,Saki West,Female,17,5.8,70%,No,Primary,Yes,0.9,Yes,43.0,No
+STU-0639,Public,Iseyin,Male,17,10.1,77%,Yes,Secondary,Yes,4.1,Yes,61.0,No
+STU-0292,Mission,Ogbomoso North,Male,17,,96%,No,Tertiary,Yes,0.6,Yes,73.0,Yes
+STU-0222,Private,Ibadan South-West,Female,16,8.4,99%,No,Secondary,Yes,5.0,Yes,71.0,Yes
+STU-0086,Private,Oyo East,Female,16,7.2,100%,No,Tertiary,Yes,1.2,Yes,63.0,Yes
+STU-0707,Mission,Ibarapa Central,Male,18,9.6,78%,Yes,Secondary,Yes,2.3,Yes,90.0,Yes
+STU-0313,Private,Ogbomoso North,Female,16,14.5,80%,No,Secondary,No,0.6,No,60.0,No
+STU-0274,Public,Ibadan South-West,Male,19,2.1,88%,Yes,Secondary,No,0.2,No,62.0,Yes
+STU-0067,Public,Ibadan North,Female,16,1.1,81%,Yes,Secondary,Yes,10.4,Yes,63.0,No
+STU-0930,Public,Ibadan South-West,Male,19,9.4,82%,NO,Secondary,Yes,1.2,Yes,,Yes
+STU-0977,Private,Ibadan North,Male,16,3.4,91%,No,Tertiary,No,2.4,No,68.0,Yes
+STU-0493,Private,Saki West,Female,15,6.0,86%,No,Tertiary,Yes,3.7,Yes,58.0,Yes
+STU-0524,Mission,Ibarapa Central,Female,16,7.7,100%,No,Secondary,No,12.6,Yes,77.0,Yes
+STU-1055,Public,Ogbomoso North,Male,18,1.7,79%,Yes,Tertiary,No,2.5,No,41.0,No
+STU-0097,Public,Ogbomoso North,Female,16,5.3,74%,No,Secondary,No,0.6,Yes,71.0,Yes
+STU-0150,Public,Oyo East,Male,16,9.2,89%,No,Tertiary,No,9.1,No,65.0,No
+STU-1134,Private,Oyo East,Male,19,5.8,77%,No,Secondary,Yes,1.0,No,51.0,No
+STU-0301,Public ,Ogbomoso North,Male,17,6.1,58%,No,No formal education,No,0.2,No,51.0,Yes
+STU-0881,Public,Ibadan South-West,Male,16,3.7,93%,No,No formal education,Yes,3.7,Yes,51.0,No
+STU-0555,Public,Iseyin,Female,16,4.3,90%,Yes,Secondary,Yes,0.2,Yes,56.0,Yes
+STU-0945,Public,Saki West,Male,17,11.3,95%,No,Secondary,No,0.6,No,47.0,Yes
+STU-0064,Mission,Ogbomoso North,Female,17,6.1,85%,No,Secondary,No,0.6,No,58.0,Yes
+STU-0955,Public,Ibadan North,Female,16,4.9,86%,Yes,Primary,Yes,9.1,Yes,62.0,Yes
+STU-0849,Private,Ogbomoso North,Male,19,12.5,70%,No,Primary,Yes,8.1,No,54.0,No
+STU-0345,Public,Saki West,Female,19,,95%,Yes,Primary,Yes,0.4,Yes,60.0,Yes
+STU-1007,Public,Ibarapa Central,Male,19,2.4,63%,Yes,Secondary,No,2.0,Yes,57.0,Yes
+STU-0831,Private,Ibadan South-West,Female,17,5.1,97%,No,Secondary,Yes,4.3,Yes,78.0,Yes
+STU-1085,Public,Saki West,Female,17,4.1,98%,No,Secondary,Yes,0.2,No,64.0,Yes
+STU-1170,Private,Ibarapa Central,Male,16,5.3,85%,Yes,Tertiary,No,4.8,Yes,91.0,Yes
+STU-0653,Private,Ibadan North,Male,17,6.6,78%,Yes,Secondary,Yes,0.4,Yes,67.0,No
+STU-0616,Public,Ibarapa Central,Female,18,5.1,81%,No,Secondary,Yes,1.9,Yes,55.0,Yes
+STU-0628,Public,Ibadan North,Female,17,17.1,70%,No,Tertiary,Yes,4.7,No,60.0,Yes
+STU-0798,Private,Saki West,Male,17,,88%,No,Secondary,Yes,7.4,No,55.0,Yes
+STU-0854,Private,Ibadan North,Male,17,6.0,81%,Yes,Secondary,Yes,0.4,Yes,66.0,Yes
+STU-0288,public,Ibadan South-West,Female,16,3.9,83%,No,Primary,No,2.6,No,45.0,Yes
+STU-1061,Public,Ogbomoso North,Female,18,,88%,Yes,Secondary,No,1.4,Yes,69.0,Yes
+STU-0741,Mission,Oyo East,Male,17,6.7,100%,No,Secondary,No,5.2,Yes,,Yes
+STU-0494,Private,Ibadan North,Female,15,,100%,Yes,Secondary,Yes,0.5,No,43.0,No
+STU-0596,Public,Saki West,Female,16,10.7,76%,YES,Tertiary,Yes,8.0,No,71.0,No
+STU-0670,Public,Ibadan North,Male,15,7.9,77%,Yes,Secondary,Yes,0.9,No,,No
+STU-0482,Public,Oyo East,Male,16,6.5,89%,Yes,Secondary,Yes,9.1,No,69.0,Yes
+STU-0727,Public,Iseyin,Female,16,4.5,83%,No,Secondary,No,6.1,Yes,43.0,Yes
+STU-0941,public,Ogbomoso North,Female,18,6.6,68%,No,No formal education,No,3.2,No,37.0,Yes
+STU-0014,Private,Ibadan North,Female,17,11.0,83%,Yes,Primary,No,14.0,No,66.0,No
+STU-0768,Public,Ibadan North,Male,17,1.2,72%,Yes,Primary,Yes,0.4,Yes,38.0,No
+STU-0073,Public,Ogbomoso North,Female,17,4.3,63%,No,Primary,Yes,6.3,Yes,57.0,Yes
+STU-0320,Public,Ibadan South-West,Male,17,3.4,79%,Yes,Tertiary,Yes,3.8,Yes,54.0,Yes
+STU-0432,Public,Ibadan South-West,Male,15,9.0,80%,No,Tertiary,No,6.5,Yes,51.0,Yes
+STU-0697,Private,Iseyin,Female,17,12.5,86%,No,Primary,No,0.3,Yes,74.0,Yes
+STU-0607, Public,Ibarapa Central,Male,15,7.0,83%,No,No formal education,Yes,0.5,Yes,50.0,No
+STU-0440,Private,Ibarapa Central,Female,16,14.0,71%,No,Tertiary,Yes,1.1,No,,Yes
+STU-0911,Public,Oyo East,Male,19,3.8,85%,No,Secondary,Yes,0.4,No,66.0,No
+STU-1153,Public,Ibadan North,Male,17,11.8,84%,No,Primary,Yes,1.9,No,-5.0,Yes
+STU-1123,Private,Oyo East,Female,15,0.8,98%,Yes,No formal education,Yes,1.4,No,59.0,Yes
+STU-0072,Public,Ibarapa Central,Male,15,3.8,69%,No,Primary,Yes,0.5,No,48.0,No
+STU-0574,Public,Saki West,Male,16,8.2,89%,Yes,Primary,No,0.2,Yes,62.0,Yes
+STU-1107,Public,Oyo East,Female,17,2.7,69%,No,Primary,Yes,3.2,Yes,38.0,No
+STU-0594,Private,Oyo East,Male,17,10.0,93%,No,Tertiary,No,4.5,Yes,73.0,Yes
+STU-0797,Private,Ibadan North,Male,15,8.4,89%,Yes,Tertiary,Yes,1.2,No,80.0,No
+STU-1169,Public,Oyo East,Male,16,7.0,78%,Yes,Tertiary,Yes,7.2,No,49.0,Yes
+STU-0299,Private,Oyo East,Female,17,2.9,84%,No,Secondary,Yes,1.2,Yes,56.0,Yes
+STU-0510,Public,Ibarapa Central,Male,17,2.4,100%,No,Tertiary,Yes,2.1,No,51.0,Yes
+STU-1144,Mission,Ogbomoso North,Female,18,4.4,77%,Yes,Secondary,Yes,1.6,No,70.0,Yes
+STU-0123,Private,Ibadan North,Female,15,4.1,74%,No,Secondary,No,1.8,No,55.0,No
+STU-0917,Private,Oyo East,Male,18,2.8,82%,No,Tertiary,Yes,10.5,Yes,35.0,No
+STU-0901,Private,Iseyin,Female,18,6.2,100%,Yes,Primary,Yes,1.0,No,70.0,Yes
+STU-0093,Public,Ogbomoso North,Male,17,,73%,Yes,Secondary,Yes,3.8,No,49.0,Yes
+STU-0559,Mission,Ibadan North,Male,17,10.2,67%,No,Primary,Yes,2.2,Yes,41.0,No
+STU-0751,Mission,Iseyin,Female,17,4.7,99%,Yes,Secondary,No,2.6,Yes,67.0,Yes
+STU-0404,Private,Saki West,Female,15,2.8,96%,Yes,No formal education,Yes,3.2,Yes,73.0,Yes
+STU-0915,Public,Ibadan South-West,Male,17,4.3,99%,No,No formal education,Yes,12.4,No,76.0,Yes
+STU-0545,Public,Ibadan South-West,Male,18,,95%,Yes,Secondary,Yes,0.2,No,52.0,No
+STU-1017,Mission,Saki West,Male,17,8.8,84%,No,No formal education,No,2.8,Yes,50.0,Yes
+STU-1092,Public,Saki West,Male,16,3.2,81%,No,Tertiary,Yes,1.2,No,64.0,Yes
+STU-0339,Private,Ogbomoso North,Male,17,8.3,97%,No,Primary,Yes,3.0,Yes,53.0,No
+STU-0336,Private,Ibadan North,Female,18,8.7,88%,Yes,Secondary,No,3.7,No,66.0,No
+STU-0373,PUBLIC,Oyo East,Male,16,8.7,84%,Yes,Tertiary,Yes,0.2,Yes,46.0,Yes
+STU-0091,Private,Ibadan North,Female,17,9.7,77%,Yes,Secondary,Yes,11.1,Yes,63.0,No
+STU-0964,Private,Ibadan South-West,Male,16,20.5,80%,No,No formal education,Yes,1.9,Yes,83.0,Yes
+STU-0662,Private,Ibadan South-West,Male,19,5.3,62%,No,Secondary,Yes,0.2,Yes,58.0,Yes
+STU-0888,Mission ,Ibarapa Central,Male,16,1.2,72%,No,Secondary,No,0.2,No,66.0,Yes
+STU-0125,Mission,Ibadan North,Male,18,,84%,Yes,Secondary,Yes,1.6,No,92.0,Yes
+STU-0425,Public,Ogbomoso North,Female,16,2.8,71%,No,Secondary,Yes,0.4,Yes,58.0,No
+STU-0992,Public,Saki West,Female,16,6.6,91%,Yes,Secondary,Yes,1.0,No,90.0,Yes
+STU-0636,Mission,Oyo East,Female,17,7.5,74%,No,Primary,No,2.9,Yes,44.0,Yes
+STU-0983,Public,Ibadan South-West,Male,18,1.5,81%,Yes,Secondary,No,0.9,No,61.0,Yes
+STU-0424,Mission,Iseyin,Male,18,23.2,91%,Yes,Secondary,Yes,6.0,Yes,82.0,Yes
+STU-1096,Private,Oyo East,Male,17,6.5,80%,Yes,Secondary,No,5.5,No,61.0,Yes
+STU-1041,Public,Ibadan South-West,Female,17,4.8,92%,Yes,Primary,Yes,0.2,No,68.0,Yes
+STU-0219,Private,Iseyin,Male,16,16.7,91%,Yes,Secondary,Yes,0.6,No,68.0,Yes
+STU-0462,public,Ibadan South-West,Female,18,3.7,79%,Yes,Tertiary,Yes,3.7,Yes,95.0,Yes
+STU-0210,Private,Ibarapa Central,Male,15,3.3,89%,YES,Secondary,No,2.6,Yes,77.0,Yes
+STU-0168,public,Ibadan North,Female,17,5.8,86%,No,Primary,No,1.6,No,59.0,Yes
+STU-0867,Mission,Saki West,Female,17,3.4,93%,No,Primary,No,0.6,No,57.0,Yes
+STU-0717,Public,Ibadan South-West,Male,15,5.1,61%,Yes,Secondary,Yes,0.2,Yes,60.0,Yes
+STU-1014,Public,Oyo East,Male,16,6.6,87%,Yes,Tertiary,No,1.8,No,52.0,No
+STU-0778,Public,Oyo East,Male,18,9.1,78%,Yes,Secondary,Yes,3.9,No,44.0,No
+STU-0361,Mission,Ibadan North,Male,19,0.6,79%,NO,Secondary,Yes,0.6,No,63.0,No
+STU-0929,Public,Iseyin,Male,18,3.9,78%,No,No formal education,Yes,2.5,Yes,43.0,Yes
+STU-0025,Public,Ibadan South-West,Female,16,10.0,78%,Yes,Secondary,Yes,2.0,No,71.0,Yes
+STU-0179,Private,Iseyin,Male,16,10.8,99%,Yes,Primary,Yes,1.9,Yes,73.0,Yes
+STU-0224,Public,Ibadan South-West,Female,15,,78%,No,Primary,Yes,1.0,Yes,57.0,No
+STU-0203,PRIVATE,Iseyin,Female,16,4.6,81%,No,Primary,Yes,1.1,No,48.0,Yes
+STU-0934,Public,Ibarapa Central,Female,16,2.2,79%,Yes,Secondary,No,1.7,Yes,53.0,Yes
+STU-0924,Private,Iseyin,Male,16,6.3,85%,No,No formal education,Yes,0.5,No,68.0,Yes
+STU-0826,Private,Iseyin,Female,17,2.1,83%,No,Secondary,No,0.6,No,47.0,Yes
+STU-0243,Mission,Ibadan North,Male,17,2.3,88%,No,Tertiary,Yes,2.7,No,45.0,Yes
+STU-0591,Public,Ibarapa Central,Male,17,9.4,76%,Yes,No formal education,No,1.7,Yes,64.0,No
+STU-0080,Public,Ibadan South-West,Female,18,1.7,81%,Yes,No formal education,No,5.8,No,38.0,No
+STU-0720,Private,Ibadan North,Male,16,4.8,81%,No,Secondary,Yes,2.8,No,66.0,Yes
+STU-1068,Mission,Ogbomoso North,Female,17,3.3,90%,No,Secondary,Yes,3.6,Yes,37.0,Yes
+STU-0045,Private,Ibarapa Central,Female,18,6.3,94%,No,Secondary,Yes,0.2,Yes,51.0,No
+STU-0740,Private,Ibarapa Central,Male,17,,78%,Yes,Secondary,Yes,2.6,Yes,83.0,Yes
+STU-0250,Private,Iseyin,Female,17,1.3,89%,No,No formal education,No,2.3,No,40.0,Yes
+STU-0374,Private,Saki West,Male,16,2.7,48%,No,Primary,Yes,0.2,Yes,43.0,No
+STU-0185,Public,Ibarapa Central,Female,16,8.3,92%,No,Tertiary,Yes,1.0,Yes,77.0,Yes
+STU-0421,Public,Ibadan South-West,Male,16,8.3,74%,No,Secondary,No,1.5,Yes,43.0,Yes
+STU-1120,Private,Ogbomoso North,Male,16,9.2,91%,No,Tertiary,Yes,0.2,No,38.0,No
+STU-0096,Private,Iseyin,Male,17,7.5,85%,Yes,Secondary,No,3.8,No,62.0,Yes
+STU-0557,Public,Ibarapa Central,Male,17,10.2,78%,No,Tertiary,Yes,3.1,No,66.0,Yes
+STU-0149,Public,Ogbomoso North,Male,16,3.4,82%,No,Secondary,No,0.9,No,24.0,No
+STU-1186,Mission,Saki West,Male,17,6.4,72%,No,Tertiary,No,4.8,Yes,,No
+STU-0308,Public,Ibadan North,Male,15,10.3,67%,No,Tertiary,Yes,1.1,Yes,79.0,Yes
+STU-0560,Private,Ibarapa Central,Male,16,3.3,78%,No,Secondary,Yes,1.0,No,35.0,No
+STU-0726,Public,Ibadan South-West,Female,16,6.2,55%,Yes,Tertiary,Yes,4.1,No,83.0,Yes
+STU-1146,Private,Ibarapa Central,Female,19,3.3,88%,Yes,Primary,Yes,0.6,No,70.0,Yes
+STU-1000,Mission,Ibadan North,Male,16,9.0,94%,Yes,Primary,No,0.7,Yes,48.0,No
+STU-0160,Private,Ibadan South-West,Female,17,4.5,82%,No,Secondary,Yes,12.5,Yes,74.0,Yes
+STU-0875,Private,Ibarapa Central,Male,16,6.1,90%,Yes,No formal education,Yes,1.1,Yes,38.0,Yes
+STU-0013,Mission,Ibadan North,Female,16,8.3,84%,Yes,Secondary,Yes,0.3,Yes,75.0,Yes
+STU-0452,Mission,Iseyin,Female,18,7.3,100%,No,Tertiary,Yes,3.7,Yes,89.0,Yes
+STU-0931,Private,Ogbomoso North,Female,15,9.4,94%,No,Secondary,Yes,0.6,No,55.0,Yes
+STU-0337,Mission,Saki West,Female,15,3.4,74%,No,Secondary,Yes,1.4,Yes,59.0,No
+STU-0842,Private,Iseyin,Male,17,8.3,89%,Yes,Tertiary,Yes,1.6,Yes,54.0,No
+STU-0078,Mission,Oyo East,Female,16,5.8,82%,Yes,Tertiary,Yes,1.9,No,76.0,Yes
+STU-0032,Private,Oyo East,Female,18,4.6,79%,NO,Secondary,Yes,1.3,Yes,,Yes
+STU-0158,Public,Ibarapa Central,Female,17,12.4,80%,No,No formal education,No,3.8,No,56.0,Yes
+STU-0376,Public,Ogbomoso North,Female,19,8.9,81%,YES,Tertiary,Yes,0.9,Yes,59.0,Yes
+STU-0575,Public,Ibadan North,Male,17,2.9,60%,Yes,Secondary,No,3.3,No,61.0,Yes
+STU-0651,Public,Oyo East,Male,15,10.7,80%,Yes,Secondary,No,2.2,Yes,60.0,Yes
+STU-0677,Public,Ogbomoso North,Female,16,2.9,81%,Yes,Tertiary,No,3.9,No,49.0,No
+STU-0310,Mission,Ogbomoso North,Male,19,4.9,70%,No,No formal education,Yes,5.2,Yes,31.0,Yes
+STU-0154,Private,Oyo East,Female,18,4.0,77%,Yes,Primary,Yes,5.8,Yes,40.0,Yes
+STU-0012,Public,Iseyin,Male,17,4.6,100%,No,No formal education,No,0.9,Yes,67.0,Yes
+STU-0478,Public,Oyo East,Female,17,13.1,73%,No,Tertiary,No,1.8,No,50.0,Yes
+STU-0085,Private,Iseyin,Female,16,4.4,100%,Yes,Tertiary,No,1.0,No,60.0,No
+STU-0827,Public,Saki West,Female,16,5.7,99%,Yes,Secondary,Yes,2.2,No,50.0,No
+STU-0259,Private,Oyo East,Female,17,13.1,82%,Yes,Secondary,Yes,13.4,No,53.0,Yes
+STU-1059,Private,Ibadan South-West,Female,16,11.0,74%,Yes,Primary,Yes,0.7,No,42.0,Yes
+STU-0027,Public,Ibadan South-West,Male,16,5.7,80%,Yes,Secondary,No,1.0,No,47.0,No
+STU-0182,public,Ibadan North,Male,16,1.1,93%,Yes,Secondary,Yes,1.2,No,73.0,Yes
+STU-1103,Private,Ibadan South-West,Female,18,1.8,100%,Yes,Tertiary,No,0.3,No,73.0,Yes
+STU-0562,mission,Iseyin,Male,17,7.0,63%,No,Primary,Yes,0.2,Yes,50.0,Yes
+STU-0207,Private,Ibarapa Central,Female,17,1.1,82%,No,Secondary,Yes,4.6,No,49.0,No
+STU-1157,Public,Ibarapa Central,Female,15,6.2,87%,No,Secondary,Yes,3.2,No,50.0,Yes
+STU-1145,Public,Saki West,Female,18,5.1,80%,No,Secondary,Yes,2.9,Yes,,Yes
+STU-0458,Public,Saki West,Female,16,2.1,97%,No,No formal education,Yes,4.5,Yes,36.0,No
+STU-0413,Mission,Ibarapa Central,Female,18,2.1,98%,No,Tertiary,Yes,1.9,No,84.0,Yes
+STU-0214,public,Ibarapa Central,Male,16,4.4,87%,No,Primary,Yes,18.1,Yes,52.0,No
+STU-0260,Mission,Ogbomoso North,Male,17,12.3,78%,Yes,Secondary,No,2.9,No,58.0,No
+STU-0806,Public,Saki West,Female,18,5.5,80%,No,Secondary,No,1.9,Yes,47.0,No
+STU-0630,Public,Ibarapa Central,Female,15,3.3,80%,No,Secondary,Yes,6.3,Yes,51.0,Yes
+STU-0119,Private,Oyo East,Male,15,3.6,99%,No,Secondary,Yes,5.4,No,37.0,No
+STU-1185,Private,Saki West,Male,17,3.4,93%,Yes,Secondary,Yes,1.4,No,61.0,Yes
+STU-0991,Private,Ogbomoso North,Female,16,1.1,80%,Yes,Tertiary,Yes,0.4,No,62.0,No
+STU-0692,Public,Ibadan North,Female,18,5.4,90%,No,Secondary,Yes,7.2,No,50.0,Yes
+STU-0009,Public,Oyo East,Male,17,15.2,95%,Yes,Secondary,No,4.9,No,63.0,Yes
+STU-1195,Public,Saki West,Female,17,5.8,63%,Yes,Primary,No,0.4,Yes,53.0,No
+STU-0904,Public,Ibarapa Central,Male,17,7.4,82%,No,Tertiary,Yes,3.3,No,68.0,Yes
+STU-0855,Public,Oyo East,Female,16,5.4,91%,Yes,Tertiary,No,3.2,Yes,54.0,Yes
+STU-0028,Private,Iseyin,Male,18,20.1,92%,Yes,Tertiary,Yes,6.6,Yes,61.0,Yes
+STU-1082,Public,Saki West,Male,16,5.9,100%,Yes,Secondary,No,2.9,Yes,68.0,Yes
+STU-0031,Private,Ibadan South-West,Female,16,4.8,100%,Yes,Tertiary,Yes,1.8,No,68.0,Yes
+STU-0758,Mission,Saki West,Female,17,5.0,79%,No,Tertiary,Yes,2.9,No,,No
+STU-0500,Public,Ibarapa Central,Female,15,3.4,73%,Yes,Tertiary,Yes,0.5,No,63.0,No
+STU-0543,Public,Ibadan North,Female,18,4.2,85%,No,Primary,Yes,8.3,Yes,49.0,Yes
+STU-0430,Public,Ibadan South-West,Male,16,6.3,95%,Yes,Secondary,Yes,0.3,No,84.0,Yes
+STU-0170,Private,Ibarapa Central,Male,16,8.9,98%,No,Tertiary,No,0.5,Yes,44.0,No
+STU-0138,Private,Ibadan South-West,Male,16,11.3,98%,No,Secondary,No,1.5,No,59.0,No
+STU-0194,Public,Ibadan South-West,Female,17,17.3,79%,No,No formal education,No,2.4,Yes,64.0,Yes
+STU-0284,Public,Oyo East,Female,16,4.7,72%,No,Secondary,Yes,2.8,Yes,35.0,No
+STU-0742,Mission,Ogbomoso North,Female,16,2.0,87%,No,Tertiary,No,3.3,No,65.0,Yes
+STU-0618,Private,Ibadan North,Male,16,2.5,81%,No,Secondary,Yes,0.2,Yes,73.0,Yes
+STU-0382,Private,Ogbomoso North,Female,17,,85%,No,Secondary,No,9.1,No,55.0,No
+STU-0470,Private,Oyo East,Female,17,3.5,80%,No,Tertiary,No,1.4,No,52.0,Yes
+STU-0747, Public,Ibadan South-West,Male,16,10.4,78%,Yes,Primary,Yes,2.7,No,65.0,Yes
+STU-0406,Private,Ibarapa Central,Female,18,13.1,72%,Yes,Primary,Yes,2.8,Yes,60.0,Yes
+STU-1099,Public,Oyo East,Female,15,3.5,89%,No,Tertiary,Yes,11.0,No,48.0,No
+STU-1140,Private,Oyo East,Female,17,8.1,100%,Yes,Tertiary,No,0.7,No,65.0,Yes
+STU-0656,Public,Ibadan South-West,Female,17,5.1,77%,No,Secondary,No,0.5,Yes,63.0,Yes
+STU-0228,Public,Saki West,Female,17,10.4,90%,No,Secondary,Yes,7.7,No,62.0,No
+STU-0518,Public,Ibarapa Central,Female,16,13.1,84%,Yes,Secondary,Yes,3.6,Yes,89.0,Yes
+STU-0058,Private,Iseyin,Male,16,4.2,82%,Yes,Secondary,Yes,1.3,Yes,48.0,Yes
+STU-0044,Public,Ibadan North,Male,15,8.1,71%,No,Tertiary,No,1.6,No,43.0,Yes
+STU-0109,Public,Ibadan South-West,Male,17,5.5,79%,No,Tertiary,No,3.8,No,56.0,Yes
+STU-0325,Private,Ibadan North,Female,18,3.9,100%,No,Secondary,Yes,4.9,No,39.0,Yes
+STU-0083,Public,Iseyin,Female,17,6.7,77%,Yes,Primary,Yes,0.2,Yes,68.0,Yes
+STU-0776,Public,Oyo East,Male,16,12.5,92%,No,Tertiary,No,0.2,Yes,53.0,Yes
+STU-0754,Private,Oyo East,Female,16,3.1,100%,No,Tertiary,No,1.3,No,42.0,No
+STU-1083,Public ,Ogbomoso North,Female,16,4.1,100%,No,Tertiary,No,0.7,Yes,58.0,No
+STU-0270,Public,Oyo East,Male,19,6.7,85%,No,Tertiary,Yes,0.2,Yes,43.0,No
+STU-1023,Mission,Ibarapa Central,Male,16,2.3,77%,No,Tertiary,Yes,1.0,No,78.0,Yes
+STU-0174,Public,Ibadan South-West,Male,15,4.7,99%,No,Tertiary,No,2.8,No,51.0,Yes
+STU-1077,Mission,Iseyin,Male,17,1.3,79%,YES,No formal education,No,1.3,No,56.0,No
+STU-0819,Public,Ibarapa Central,Female,17,,95%,No,Secondary,Yes,6.6,No,65.0,Yes
+STU-0245,Public,Oyo East,Male,16,5.5,83%,Yes,Secondary,Yes,1.6,No,60.0,Yes
+STU-0565,Private,Oyo East,Female,16,4.5,62%,No,Primary,Yes,0.8,No,64.0,Yes
+STU-0971,MISSION,Iseyin,Male,19,5.1,87%,No,Tertiary,No,0.3,No,49.0,Yes
+STU-0350,Private,Ibarapa Central,Male,17,6.5,88%,Yes,Primary,Yes,1.1,No,88.0,Yes
+STU-0601,Public,Ibadan North,Female,17,8.5,97%,No,Secondary,Yes,1.8,No,50.0,Yes
+STU-0567,Mission,Ibadan North,Male,15,4.6,81%,No,Tertiary,Yes,0.5,No,70.0,No
+STU-1158,Private,Oyo East,Female,17,5.2,90%,Yes,Secondary,Yes,2.1,No,63.0,No
+STU-1102,Private,Ibadan South-West,Female,18,9.5,83%,Yes,Tertiary,No,4.2,Yes,73.0,Yes
+STU-0733,Public,Ibarapa Central,Male,16,2.9,77%,Yes,Secondary,No,2.3,No,50.0,Yes
+STU-0230,Public,Ibadan North,Female,16,12.0,87%,Yes,Tertiary,No,7.1,Yes,,Yes
+STU-0539,Private,Ibadan North,Female,17,2.1,77%,No,Tertiary,Yes,1.5,Yes,41.0,Yes
+STU-0248,Mission,Ibadan North,Male,15,8.3,91%,Yes,Secondary,Yes,1.2,No,42.0,No
+STU-0328,Public,Iseyin,Female,18,9.0,68%,No,Secondary,Yes,1.3,No,61.0,Yes
+STU-1033,Public,Ogbomoso North,Female,17,1.9,67%,No,Tertiary,Yes,0.2,Yes,32.0,No
+STU-0050,Public,Ogbomoso North,Male,17,6.9,100%,Yes,Tertiary,No,4.6,Yes,73.0,Yes
+STU-0035,Private,Oyo East,Female,17,10.6,91%,Yes,Tertiary,Yes,7.2,No,59.0,No
+STU-1190,Public,Ogbomoso North,Male,17,4.1,63%,No,Primary,No,3.4,No,40.0,No
+STU-1060,Public,Saki West,Female,15,1.0,91%,Yes,Primary,Yes,2.9,No,140.0,No
+STU-0141,Private,Saki West,Female,17,,91%,Yes,Primary,Yes,2.5,Yes,96.0,Yes
+STU-0646,PUBLIC,Iseyin,Male,17,2.6,60%,No,Secondary,Yes,5.3,Yes,64.0,Yes
+STU-0178,Public,Oyo East,Male,17,13.2,72%,No,No formal education,No,8.3,No,47.0,Yes
+STU-0448,Private,Ibadan North,Female,17,6.0,91%,No,Primary,Yes,2.1,Yes,64.0,Yes
+STU-0610,public,Saki West,Male,16,5.3,72%,Yes,Primary,Yes,1.3,Yes,53.0,Yes
+STU-1119,Private,Oyo East,Female,18,7.6,100%,Yes,Secondary,Yes,6.3,Yes,81.0,Yes
+STU-0737,Public,Ogbomoso North,Female,18,9.0,79%,No,Primary,No,2.7,Yes,53.0,Yes
+STU-0402,Private,Ibarapa Central,Female,17,4.7,89%,No,Secondary,Yes,3.8,No,61.0,No
+STU-0889,Public,Ibadan North,Female,18,9.7,74%,Yes,Primary,No,4.1,Yes,29.0,No
+STU-1129,Public,Ibarapa Central,Female,18,6.0,59%,Yes,Tertiary,Yes,1.1,No,32.0,No
+STU-0126,Mission,Ibadan South-West,Male,15,3.6,100%,No,No formal education,Yes,0.3,No,37.0,No
+STU-1100,Public,Ogbomoso North,Female,15,2.5,99%,Yes,Secondary,No,0.7,Yes,33.0,No
+STU-0255,Public,Ibadan North,Female,16,2.9,85%,Yes,Primary,Yes,0.3,No,54.0,Yes
+STU-0471,Public,Ogbomoso North,Male,16,5.8,79%,No,Primary,Yes,1.3,No,38.0,No
+STU-0650,Mission,Ibadan South-West,Female,16,,72%,Yes,Primary,Yes,12.0,No,32.0,No
+STU-0117,Public,Ibadan South-West,Male,17,4.1,73%,Yes,Secondary,Yes,5.8,No,56.0,No
+STU-0068,Private,Oyo East,Female,18,5.0,78%,Yes,Primary,Yes,1.1,No,46.0,No
+STU-0118,Private,Ogbomoso North,Male,19,3.9,91%,No,Tertiary,No,1.7,Yes,53.0,Yes
+STU-0870,Private,Ogbomoso North,Female,19,3.7,91%,No,Tertiary,No,0.3,Yes,32.0,No
+STU-0394,Private,Ibadan South-West,Male,16,9.3,78%,No,Secondary,Yes,2.9,No,69.0,Yes
+STU-0199, Private,Ibarapa Central,Female,15,4.5,84%,No,Secondary,Yes,2.5,Yes,65.0,No
+STU-0546,Mission,Ibarapa Central,Male,16,5.3,80%,Yes,Secondary,Yes,1.4,Yes,52.0,Yes
+STU-0215,Mission,Saki West,Male,17,13.5,92%,No,Primary,Yes,4.6,Yes,39.0,No
+STU-0647,Public,Ibadan South-West,Male,16,8.4,86%,Yes,Tertiary,Yes,10.4,No,50.0,No
+STU-0388,Public,Ogbomoso North,Female,17,2.1,82%,No,Secondary,No,5.6,No,38.0,No
+STU-0780,Private,Ibarapa Central,Male,17,8.0,96%,Yes,Secondary,Yes,4.8,Yes,53.0,Yes
+STU-0371,Private,Iseyin,Female,17,10.0,85%,No,Secondary,Yes,4.5,Yes,73.0,Yes
+STU-0683,Private,Saki West,Male,16,4.0,88%,Yes,Secondary,Yes,3.5,Yes,65.0,No
+STU-0426,Public,Saki West,Male,16,11.1,83%,No,Secondary,Yes,4.7,Yes,44.0,Yes
+STU-0147,Public,Saki West,Male,17,6.3,60%,No,Secondary,Yes,7.2,Yes,52.0,No
+STU-1038,Private,Ibarapa Central,Female,18,11.7,82%,No,Primary,No,1.4,Yes,59.0,No
+STU-0484,Mission,Saki West,Female,18,7.3,100%,NO,Primary,Yes,4.3,No,53.0,No
+STU-0319,Public,Saki West,Female,17,8.8,76%,No,Tertiary,Yes,1.6,No,250.0,Yes
+STU-1131,Mission,Iseyin,Female,17,3.4,91%,Yes,Secondary,No,1.7,Yes,44.0,No
+STU-0287,Public,Ibadan South-West,Female,15,,90%,Yes,Tertiary,Yes,3.2,Yes,75.0,Yes
+STU-0668,Mission,Saki West,Male,17,11.5,94%,Yes,Tertiary,Yes,2.4,No,47.0,No
+STU-0987,Private,Ibadan South-West,Male,16,3.7,82%,No,No formal education,Yes,2.1,No,65.0,No
+STU-0664,Public,Ibadan North,Female,15,4.7,97%,No,Primary,No,0.5,No,55.0,Yes
+STU-0323,Private,Ibarapa Central,Male,15,1.2,92%,No,Secondary,No,0.3,No,51.0,Yes
+STU-0704,Public,Ibadan North,Female,16,3.3,75%,No,Tertiary,No,3.2,Yes,59.0,Yes
+STU-1130,Public,Oyo East,Male,16,6.4,77%,Yes,Tertiary,Yes,2.4,Yes,44.0,Yes
+STU-0514,Mission,Ogbomoso North,Female,15,8.0,100%,No,Secondary,Yes,0.7,Yes,44.0,No
+STU-0279,Public,Ibadan South-West,Female,17,5.3,60%,Yes,Tertiary,Yes,2.5,No,54.0,No
+STU-0293,Public,Iseyin,Female,16,5.3,84%,Yes,Primary,Yes,2.0,Yes,64.0,Yes
+STU-1049,Public,Oyo East,Male,16,13.5,85%,Yes,Primary,Yes,3.1,Yes,74.0,Yes
+STU-0016,Public,Ibadan South-West,Female,16,6.7,80%,Yes,Secondary,Yes,6.4,Yes,53.0,Yes
+STU-0303,Public,Ibarapa Central,Female,16,4.9,71%,No,Secondary,No,12.1,No,66.0,No
+STU-0502,Private,Oyo East,Female,17,4.4,76%,Yes,Tertiary,Yes,2.6,Yes,65.0,Yes
+STU-0464,Public,Ibadan North,Male,17,3.0,100%,Yes,Primary,Yes,4.6,Yes,57.0,No
+STU-0427,Private,Iseyin,Male,17,3.8,79%,No,Tertiary,No,0.5,Yes,45.0,Yes
+STU-0344,Public,Saki West,Male,17,6.6,73%,No,Tertiary,No,3.6,No,65.0,No
+STU-0605,Public,Ibadan South-West,Male,17,6.7,90%,No,Secondary,Yes,0.7,Yes,72.0,No
+STU-0558,Public,Saki West,Male,18,7.0,67%,YES,Tertiary,Yes,0.8,No,64.0,Yes
+STU-0181,Public,Ibarapa Central,Male,17,5.9,84%,No,No formal education,No,5.8,Yes,63.0,Yes
+STU-0212,Public,Ibadan North,Female,17,14.0,67%,No,Tertiary,Yes,8.2,No,51.0,Yes
+STU-0305,Public,Saki West,Male,16,6.7,87%,Yes,Secondary,Yes,6.0,No,55.0,No
+STU-0254,Public,Ibarapa Central,Male,17,12.3,87%,Yes,Secondary,Yes,1.1,Yes,66.0,Yes
+STU-0615,Public,Ibadan South-West,Male,17,9.9,79%,No,Secondary,Yes,6.4,Yes,69.0,Yes
+STU-0956, Public,Iseyin,Male,17,11.9,88%,No,Secondary,Yes,1.4,No,63.0,Yes
+STU-0712,Public,Saki West,Male,18,6.2,78%,Yes,Primary,Yes,9.2,Yes,86.0,Yes
+STU-0209,Public,Saki West,Female,18,4.9,64%,Yes,Secondary,No,3.9,Yes,54.0,Yes
+STU-1025,Public,Saki West,Male,19,7.1,84%,No,Secondary,No,13.3,Yes,76.0,Yes
+STU-0701,Public,Iseyin,Male,15,4.7,82%,Yes,Tertiary,No,5.0,Yes,48.0,No
+STU-0799,Public,Saki West,Female,16,7.8,85%,Yes,Secondary,No,0.5,No,81.0,Yes
+STU-1012,Private,Ibarapa Central,Female,16,5.7,82%,No,Tertiary,Yes,2.5,Yes,33.0,No
+STU-0666,Public,Ogbomoso North,Female,16,13.8,62%,Yes,Secondary,No,6.4,No,76.0,Yes
+STU-0166,Public,Oyo East,Male,17,3.6,100%,No,Secondary,No,0.5,Yes,65.0,Yes
+STU-0950,Public,Ogbomoso North,Male,16,11.5,87%,No,Tertiary,Yes,2.8,No,63.0,Yes
+STU-0056,Public,Iseyin,Female,16,7.3,82%,Yes,Primary,Yes,2.4,Yes,70.0,Yes
+STU-0049,Public,Saki West,Female,19,8.8,77%,Yes,Secondary,No,13.3,No,44.0,No
+STU-0928,Private,Iseyin,Male,17,6.8,76%,No,No formal education,Yes,0.5,Yes,59.0,Yes
+STU-0329,Private,Ibarapa Central,Male,16,10.8,84%,Yes,Tertiary,Yes,3.3,Yes,72.0,Yes
+STU-1164,Public,Ibadan South-West,Male,16,3.2,84%,No,Secondary,No,2.7,No,68.0,Yes
+STU-0843,Private,Ibarapa Central,Male,17,6.1,100%,No,Secondary,No,1.4,No,56.0,Yes
+STU-0721,Public,Saki West,Female,15,,87%,No,No formal education,Yes,1.1,Yes,73.0,Yes
+STU-0756,Public,Ibarapa Central,Female,18,4.0,82%,NO,Tertiary,No,0.9,Yes,61.0,Yes
+STU-0949,Private,Oyo East,Female,16,13.5,90%,YES,Tertiary,Yes,1.6,No,78.0,Yes
+STU-0748,Private,Ibadan North,Male,18,2.7,88%,Yes,Secondary,No,1.0,Yes,47.0,No
+STU-0453,Public,Ibadan North,Female,16,,77%,No,Secondary,No,0.5,Yes,45.0,No
+STU-0618,Private,Ibadan North,Male,16,2.5,81%,No,Secondary,Yes,0.2,Yes,73.0,Yes
+STU-0548,Public,Ibadan North,Female,19,1.5,91%,No,Secondary,No,1.6,No,52.0,Yes
+STU-0641,Public,Saki West,Male,16,2.6,74%,No,Tertiary,Yes,4.1,No,32.0,No
+STU-0504,Public,Ibadan South-West,Male,17,4.8,78%,No,Secondary,No,1.4,No,58.0,No
+STU-0750,Public,Oyo East,Female,17,13.0,77%,No,Secondary,Yes,4.5,Yes,59.0,Yes
+STU-0626,Public,Ogbomoso North,Male,19,2.0,87%,No,Secondary,No,2.6,Yes,47.0,Yes
+STU-0579,Private,Ibadan North,Female,16,9.9,88%,No,Primary,Yes,0.9,No,99.0,Yes
+STU-0790,Public,Saki West,Female,15,7.5,88%,Yes,Secondary,Yes,6.6,No,45.0,Yes
+STU-1005,Public,Saki West,Female,17,10.3,93%,Yes,No formal education,Yes,0.2,No,62.0,Yes
+STU-1161,Private,Ibadan South-West,Male,18,9.9,79%,No,Secondary,Yes,11.7,Yes,93.0,Yes
+STU-1117,Public,Ibarapa Central,Female,16,8.1,75%,Yes,Secondary,No,7.4,No,61.0,Yes
+STU-1064,Private,Oyo East,Male,15,6.3,93%,No,Tertiary,Yes,2.9,No,56.0,Yes
+STU-0204,Public ,Iseyin,Female,16,7.6,73%,Yes,Tertiary,Yes,0.6,No,40.0,No
+STU-0972,Public,Ibadan North,Male,17,10.2,80%,No,Primary,Yes,2.5,Yes,29.0,No
+STU-0757,Private,Oyo East,Female,17,6.9,78%,No,Primary,Yes,0.6,No,52.0,Yes
+STU-1106,Public,Saki West,Male,17,13.9,78%,Yes,Secondary,No,3.9,No,51.0,Yes
+STU-0333,Mission,Ibarapa Central,Male,17,11.1,81%,No,Primary,Yes,5.6,Yes,,Yes
+STU-0456,Public,Iseyin,Female,16,3.0,82%,No,Secondary,No,2.1,No,30.0,No
+STU-1174,Public,Iseyin,Male,17,5.0,79%,YES,No formal education,No,1.4,No,42.0,No
+STU-0357,Mission,Ibadan South-West,Female,18,8.9,87%,Yes,Secondary,Yes,7.9,No,54.0,No
+STU-0175,Private,Ogbomoso North,Female,16,5.2,93%,Yes,Tertiary,No,3.4,No,51.0,No
+STU-1090,Private,Ibarapa Central,Female,16,8.8,94%,No,Primary,No,4.6,Yes,49.0,No
+STU-0789,Private,Oyo East,Male,17,5.9,63%,Yes,Primary,No,3.2,No,36.0,Yes
+STU-0676,Public,Ibadan North,Female,17,5.9,86%,Yes,Secondary,No,0.4,Yes,49.0,No
+STU-0438,Public,Iseyin,Female,16,3.3,78%,Yes,Tertiary,Yes,9.1,No,69.0,Yes
+STU-0365,Mission,Saki West,Male,16,2.2,83%,Yes,Secondary,Yes,1.6,Yes,48.0,Yes
+STU-0927,Public,Ibadan South-West,Female,17,5.8,100%,Yes,Secondary,Yes,4.5,Yes,75.0,Yes
+STU-0852,Private,Ibarapa Central,Male,17,10.5,83%,YES,Primary,Yes,7.1,No,80.0,Yes
+STU-0848,Mission,Ogbomoso North,Female,17,8.9,81%,No,Primary,Yes,0.7,No,59.0,Yes
+STU-0840,Public,Ibarapa Central,Male,16,9.7,94%,No,Primary,Yes,0.6,No,,Yes
+STU-0777,PRIVATE,Ibadan North,Male,17,4.6,83%,No,Tertiary,Yes,3.8,No,69.0,Yes
+STU-0173,Private,Ibadan North,Male,17,8.5,86%,No,Secondary,Yes,0.4,No,66.0,Yes
+STU-0472,Public,Saki West,Female,17,6.6,63%,Yes,Secondary,No,0.5,No,39.0,No
+STU-0743,Private,Ogbomoso North,Female,17,4.2,96%,No,Secondary,Yes,0.4,No,71.0,Yes
+STU-0108,Public,Iseyin,Female,17,4.3,79%,No,Tertiary,Yes,0.4,Yes,70.0,Yes
+STU-0519,Public,Oyo East,Male,16,4.4,97%,No,No formal education,No,4.8,Yes,59.0,Yes
+STU-0537, Public,Ogbomoso North,Male,16,3.3,88%,No,Secondary,No,8.7,Yes,56.0,Yes
+STU-0954,Public,Ibadan South-West,Female,18,7.1,85%,Yes,Tertiary,Yes,0.2,Yes,69.0,Yes
+STU-1053,Public,Ogbomoso North,Male,17,11.8,87%,Yes,Secondary,Yes,1.6,Yes,74.0,Yes
+STU-0629,Private,Saki West,Male,18,18.8,97%,Yes,Tertiary,Yes,2.0,No,96.0,Yes
+STU-0828,Public,Ogbomoso North,Male,17,5.8,100%,Yes,Primary,Yes,0.3,No,76.0,Yes
+STU-0262,Public,Ogbomoso North,Female,16,4.9,74%,No,Tertiary,No,4.7,No,73.0,Yes
+STU-0360,Public,Ogbomoso North,Male,17,3.4,68%,Yes,Primary,Yes,1.1,Yes,47.0,No
+STU-0638,Public,Iseyin,Female,15,2.8,86%,No,Secondary,No,9.4,Yes,41.0,Yes
+STU-0459,Public,Iseyin,Male,16,10.0,84%,No,Tertiary,No,2.5,Yes,44.0,No
+STU-0434,Private ,Oyo East,Male,17,4.1,80%,Yes,Tertiary,Yes,2.8,Yes,58.0,Yes
+STU-0048,Public,Iseyin,Female,16,2.9,87%,Yes,Tertiary,Yes,3.8,Yes,67.0,Yes
+STU-1028,Public,Iseyin,Female,16,5.7,74%,Yes,Secondary,Yes,6.8,Yes,56.0,Yes
+STU-0569,Public,Ibadan South-West,Male,16,7.5,73%,No,Secondary,Yes,1.5,Yes,,No
+STU-1143,Private,Ogbomoso North,Male,15,2.3,86%,No,Secondary,Yes,3.4,No,47.0,Yes
+STU-0532,Public,Oyo East,Female,17,13.2,76%,No,Tertiary,Yes,1.7,Yes,82.0,Yes
+STU-0847,Private,Saki West,Male,17,6.0,84%,No,No formal education,Yes,0.8,Yes,54.0,Yes
+STU-1018,Public,Ibadan South-West,Female,16,5.0,89%,No,No formal education,Yes,0.9,No,78.0,Yes
+STU-0358,Public,Saki West,Male,15,11.8,62%,Yes,Secondary,No,10.4,Yes,60.0,Yes
+STU-0273,Public,Iseyin,Male,17,6.6,82%,Yes,Secondary,No,3.6,No,53.0,Yes
+STU-0722,Private,Saki West,Female,16,7.6,86%,No,Primary,Yes,4.2,Yes,72.0,Yes
+STU-0602,Mission,Iseyin,Male,18,4.5,75%,No,Tertiary,No,0.2,Yes,62.0,Yes
+STU-0815,Public,Saki West,Female,16,14.0,74%,No,Secondary,No,0.3,No,42.0,Yes
+STU-1094,Public,Saki West,Female,16,3.5,78%,No,Secondary,No,1.1,Yes,20.0,No
+STU-0420,Public,Ogbomoso North,Male,17,5.7,83%,Yes,Secondary,No,0.2,No,51.0,Yes
+STU-0347,Public,Ibadan North,Male,17,13.0,79%,Yes,Primary,No,2.7,No,76.0,Yes
+STU-0658,Public,Ibadan South-West,Female,16,6.6,100%,No,Secondary,No,2.1,Yes,52.0,No
+STU-1039,Public,Iseyin,Female,16,7.9,74%,No,Primary,Yes,0.5,Yes,50.0,No
+STU-0617,Private,Iseyin,Female,18,11.7,73%,Yes,Primary,No,1.5,Yes,60.0,Yes
+STU-1184,Public,Ibarapa Central,Female,17,1.8,69%,Yes,Tertiary,No,2.0,Yes,58.0,Yes
+STU-0774,Private,Iseyin,Female,17,,87%,Yes,Tertiary,Yes,3.0,Yes,45.0,Yes
+STU-0684,Public,Ibadan North,Female,16,5.1,77%,No,Tertiary,Yes,0.2,No,38.0,No
+STU-0764,Public,Ibarapa Central,Female,16,4.4,75%,Yes,No formal education,No,0.4,No,77.0,Yes
+STU-0580,Private,Ibadan South-West,Female,17,11.5,82%,Yes,No formal education,No,1.3,No,43.0,No
+STU-0957,Public,Saki West,Male,17,4.2,90%,Yes,Primary,No,4.4,Yes,43.0,Yes
+STU-0665,Private,Oyo East,Female,16,6.0,82%,No,Tertiary,No,4.8,Yes,53.0,No
+STU-0552,Private,Ibadan North,Male,15,2.3,87%,No,Secondary,Yes,7.5,No,64.0,Yes
+STU-0165,Public,Ibarapa Central,Female,19,2.9,100%,No,Secondary,No,9.9,No,44.0,Yes
+STU-0100,Public,Iseyin,Female,16,3.3,83%,No,Tertiary,Yes,4.8,No,66.0,Yes
+STU-0476,Public,Oyo East,Female,17,7.7,98%,No,Tertiary,Yes,6.3,No,68.0,Yes
+STU-0491,Public,Saki West,Female,17,7.6,90%,Yes,Secondary,Yes,7.5,No,54.0,Yes
+STU-0900,Private,Ogbomoso North,Male,17,5.9,80%,No,Secondary,Yes,4.5,Yes,34.0,No
+STU-0663,Public,Oyo East,Female,16,10.1,69%,No,Tertiary,No,2.6,No,64.0,Yes
+STU-1166,Public,Ibadan North,Male,17,2.7,74%,Yes,Secondary,Yes,3.4,Yes,46.0,Yes
+STU-0002,Public,Iseyin,Female,15,2.3,74%,Yes,Primary,Yes,0.4,No,28.0,Yes
+STU-0886,Public,Oyo East,Male,17,17.2,100%,Yes,Tertiary,No,2.9,Yes,67.0,No
+STU-0760,Private,Ibarapa Central,Female,15,4.1,93%,Yes,Primary,No,3.3,Yes,64.0,Yes
+STU-0714,Public,Iseyin,Male,19,2.8,86%,No,Tertiary,No,0.7,No,87.0,Yes
+STU-0817,Public,Ibadan South-West,Female,16,3.1,73%,Yes,Secondary,Yes,1.3,Yes,55.0,No
+STU-0528,Public,Oyo East,Male,17,,70%,Yes,Secondary,No,4.0,No,64.0,Yes
+STU-0193,Public,Ibadan North,Female,17,5.3,77%,No,Secondary,No,3.5,Yes,42.0,No
+STU-0527,Private,Saki West,Male,16,3.2,95%,No,Secondary,Yes,3.0,Yes,50.0,Yes
+STU-0480,Mission,Ogbomoso North,Female,18,4.1,76%,Yes,Primary,No,1.1,No,62.0,Yes
+STU-0547,Public,Ibadan North,Male,17,5.0,78%,NO,Tertiary,Yes,1.7,Yes,73.0,Yes
+STU-0907,Mission,Oyo East,Male,16,2.0,88%,No,Primary,Yes,0.2,Yes,62.0,Yes
+STU-0530,Public,Saki West,Male,18,8.6,63%,No,Tertiary,No,11.5,Yes,52.0,No
+STU-0363,Public,Ibarapa Central,Male,17,7.8,84%,No,Tertiary,No,3.0,No,39.0,Yes
+STU-0789,Private,Oyo East,Male,17,5.9,63%,Yes,Primary,No,3.2,No,36.0,Yes
+STU-1141,Private,Ibarapa Central,Male,16,6.0,90%,No,Secondary,Yes,0.2,Yes,67.0,Yes
+STU-0139,Public,Saki West,Male,17,8.0,74%,No,Secondary,No,0.4,No,73.0,Yes
+STU-1200,Public,Saki West,Male,16,5.5,85%,Yes,Tertiary,Yes,5.4,No,51.0,Yes
+STU-0489,Public,Ogbomoso North,Female,18,5.1,92%,No,Secondary,No,0.2,Yes,70.0,Yes
+STU-0678,Public,Saki West,Male,15,6.2,90%,Yes,Primary,No,0.6,No,33.0,No
+STU-0705,Mission,Oyo East,Male,16,1.9,95%,Yes,Secondary,No,0.3,Yes,43.0,No
+STU-0190,Public,Ibarapa Central,Male,17,10.9,67%,No,Secondary,No,0.7,Yes,55.0,Yes
+STU-0770,Public,Oyo East,Male,16,,97%,No,No formal education,No,0.8,No,38.0,Yes
+STU-0461,Private,Ibarapa Central,Female,17,0.9,89%,No,Tertiary,No,4.0,No,47.0,No
+STU-0920,Private,Saki West,Female,17,12.5,91%,No,Secondary,Yes,9.6,No,81.0,Yes
+STU-0411,Public,Ogbomoso North,Female,17,3.6,94%,Yes,Secondary,No,3.7,Yes,49.0,Yes
+STU-1122,Public,Ibadan South-West,Male,18,21.6,93%,No,Primary,Yes,19.2,Yes,63.0,No
+STU-0105,Public,Ogbomoso North,Male,17,4.2,98%,No,Secondary,Yes,1.6,Yes,47.0,No
+STU-0882,Public,Ibadan North,Female,17,12.2,76%,No,Tertiary,No,4.2,No,45.0,No
+STU-0334,Public,Ibadan South-West,Male,17,5.6,60%,No,Secondary,No,0.3,Yes,49.0,No
+STU-1137,Public,Ibadan South-West,Male,19,4.9,100%,Yes,Tertiary,Yes,2.7,No,91.0,Yes
+STU-0298,Private,Ibadan South-West,Female,17,,85%,Yes,Secondary,No,1.5,Yes,72.0,Yes
+STU-0364,Private,Ibadan South-West,Male,16,4.9,95%,No,Secondary,No,2.2,No,63.0,Yes
+STU-0769,Private,Ogbomoso North,Male,17,6.7,95%,YES,Tertiary,No,0.2,No,50.0,Yes
+STU-0718,PRIVATE,Oyo East,Male,16,9.9,94%,No,Tertiary,Yes,11.7,Yes,60.0,Yes
+STU-0825,Private,Ibarapa Central,Male,16,8.7,100%,Yes,Tertiary,Yes,1.2,No,76.0,Yes
+STU-1024,Public,Ogbomoso North,Female,15,2.4,69%,No,Primary,No,0.5,Yes,58.0,Yes
+STU-0039,Mission,Ogbomoso North,Male,16,2.3,59%,No,Secondary,Yes,1.8,Yes,65.0,Yes
+STU-0876,Public,Ibadan South-West,Female,18,2.2,82%,Yes,Secondary,No,0.6,Yes,48.0,Yes
+STU-0312,Public,Ibadan South-West,Female,15,17.4,78%,No,Secondary,No,0.3,Yes,36.0,No
+STU-0731,Public,Oyo East,Female,18,9.5,84%,Yes,Secondary,Yes,7.1,No,43.0,Yes
+STU-0280,Mission,Ogbomoso North,Female,15,3.0,78%,No,Secondary,Yes,1.8,Yes,68.0,Yes
+STU-0655,Private,Iseyin,Female,17,2.9,74%,Yes,Tertiary,No,0.8,Yes,48.0,Yes
+STU-0729, Public,Oyo East,Female,18,10.6,76%,No,Secondary,Yes,4.7,Yes,,Yes
+STU-0667,Mission,Ibadan South-West,Female,15,11.5,82%,Yes,Tertiary,Yes,1.6,Yes,79.0,Yes
+STU-0802,Private,Ogbomoso North,Male,19,8.7,99%,Yes,No formal education,Yes,1.3,Yes,,Yes
+STU-0436,Private,Oyo East,Male,17,12.5,72%,No,No formal education,No,2.7,No,79.0,Yes
+STU-0544,Mission,Ibadan North,Female,15,5.9,80%,No,Tertiary,Yes,2.6,Yes,57.0,Yes
+STU-0690,Private,Saki West,Male,16,2.6,72%,No,Primary,No,2.8,No,9.0,No
+STU-0113,Public,Saki West,Female,16,7.3,83%,Yes,Secondary,No,0.5,Yes,68.0,Yes
+STU-0252,Public,Ibadan South-West,Female,16,9.9,86%,Yes,Tertiary,Yes,3.9,Yes,94.0,Yes
+STU-0451,Private,Ibadan South-West,Male,15,0.4,75%,No,Tertiary,Yes,0.3,No,33.0,No
+STU-0107,Mission,Saki West,Female,17,6.8,77%,No,Tertiary,No,1.7,No,46.0,Yes
+STU-0069,Private,Iseyin,Male,18,3.6,87%,No,Secondary,Yes,1.6,Yes,59.0,Yes
+STU-1176,Private,Ibarapa Central,Female,17,2.3,75%,Yes,No formal education,No,9.2,Yes,58.0,Yes
+STU-0570,Private,Iseyin,Male,18,7.4,100%,No,Secondary,No,5.2,No,54.0,Yes
+STU-0818,Public,Iseyin,Male,17,3.9,74%,Yes,Tertiary,No,0.7,No,73.0,Yes
+STU-0010,Public,Ibadan North,Female,16,8.8,68%,No,Secondary,Yes,1.1,No,52.0,No
+STU-0246,Public,Saki West,Male,18,4.9,71%,No,Tertiary,No,1.2,Yes,68.0,Yes
+STU-0606,Public,Ogbomoso North,Male,17,7.2,55%,No,Secondary,No,0.6,Yes,56.0,Yes
+STU-1073,Private,Ibadan South-West,Female,17,3.2,83%,No,Secondary,Yes,0.3,Yes,39.0,Yes
+STU-0407,Private,Ibarapa Central,Male,16,5.2,81%,Yes,Secondary,Yes,1.4,No,67.0,Yes
+STU-0709,Public,Saki West,Female,17,3.7,83%,No,Primary,Yes,2.0,No,55.0,Yes
+STU-0330,Private,Oyo East,Female,17,10.8,90%,Yes,Primary,Yes,0.6,Yes,54.0,Yes
+STU-0744,Public,Ogbomoso North,Female,16,,90%,No,Tertiary,Yes,7.2,Yes,61.0,Yes
+STU-0516,PUBLIC,Ibadan North,Female,17,7.9,74%,Yes,Tertiary,No,0.5,Yes,72.0,Yes
+STU-0534,Public,Ibarapa Central,Female,16,2.3,85%,Yes,Tertiary,Yes,3.2,No,69.0,Yes
+STU-0661,PRIVATE,Oyo East,Female,16,10.0,82%,No,Secondary,Yes,2.9,Yes,61.0,Yes
+STU-0942,Mission,Ibarapa Central,Male,18,3.4,92%,Yes,No formal education,Yes,7.6,Yes,,Yes
+STU-1188,Private,Saki West,Female,18,8.6,70%,Yes,Tertiary,Yes,2.2,Yes,61.0,Yes
+STU-0099,Public,Saki West,Male,16,5.6,89%,No,Secondary,Yes,0.4,Yes,53.0,Yes
+STU-0143,Public,Ogbomoso North,Female,17,9.5,77%,YES,Primary,Yes,0.2,No,69.0,Yes
+STU-0145,Mission,Oyo East,Male,18,11.0,84%,No,Secondary,Yes,0.9,No,45.0,Yes
+STU-0909,Private,Ibadan South-West,Male,18,15.2,97%,Yes,Secondary,Yes,6.5,No,45.0,No
+STU-0473,Public,Ibadan North,Female,16,3.9,85%,Yes,Secondary,Yes,0.2,Yes,55.0,Yes
+STU-0481,Public,Ogbomoso North,Female,18,7.2,69%,No,Tertiary,No,3.1,No,44.0,No
+STU-0021,Public,Ogbomoso North,Female,18,7.3,88%,Yes,Tertiary,Yes,1.0,No,65.0,Yes
+STU-0322,Mission,Saki West,Male,16,6.4,85%,Yes,Secondary,No,1.5,Yes,60.0,No
+STU-0131,Public,Oyo East,Female,16,7.4,68%,Yes,Secondary,Yes,0.4,No,64.0,No
+STU-0271,Private,Ogbomoso North,Female,18,1.8,100%,Yes,Secondary,No,2.3,No,69.0,Yes
+STU-0040,Private ,Ibadan South-West,Female,16,2.4,97%,No,Secondary,Yes,0.5,No,57.0,Yes
+STU-0134,Public,Saki West,Female,17,3.7,70%,No,Tertiary,No,2.5,No,33.0,No
+STU-0455,PUBLIC,Oyo East,Female,17,10.7,80%,Yes,Primary,Yes,0.3,Yes,,Yes
+STU-0674,Private,Ibadan North,Male,18,7.4,63%,No,Secondary,Yes,1.9,No,77.0,Yes
+STU-0331,Private,Ibadan North,Female,17,5.0,90%,Yes,Primary,No,13.3,No,,Yes
+STU-0003,Private,Saki West,Male,18,15.9,90%,No,Tertiary,Yes,2.4,Yes,63.0,Yes
+STU-0052,Public,Ogbomoso North,Male,15,,82%,No,Secondary,No,7.5,No,32.0,No
+STU-0007,Public,Saki West,Male,15,3.4,93%,Yes,Secondary,No,1.2,No,47.0,No
+STU-0993,Public,Ibadan North,Female,16,2.3,98%,No,Secondary,No,2.8,No,43.0,No
+STU-0148,Public,Ibarapa Central,Female,17,3.4,82%,No,Tertiary,Yes,0.3,No,63.0,Yes
+STU-1198,Public,Saki West,Female,17,9.3,75%,Yes,Secondary,Yes,0.4,Yes,56.0,Yes
+STU-0070,Public,Ibarapa Central,Male,16,10.8,70%,No,Tertiary,Yes,2.2,No,63.0,Yes
+STU-0613,Public,Ibarapa Central,Female,18,5.8,100%,No,Primary,Yes,17.5,No,51.0,No
+STU-0355,Public,Saki West,Female,18,6.0,80%,Yes,Primary,Yes,0.8,No,36.0,No
+STU-0946,Private,Oyo East,Female,19,11.3,91%,Yes,Primary,Yes,5.4,No,68.0,Yes
+STU-0340,Public,Ogbomoso North,Male,17,9.3,100%,Yes,Secondary,No,0.2,No,59.0,Yes
+STU-1086,Public,Ibadan North,Female,17,4.1,100%,NO,Secondary,Yes,0.8,No,40.0,No
+STU-1071,Public,Saki West,Male,19,9.8,67%,No,Secondary,No,3.8,Yes,71.0,No
+STU-0633,Private,Ibarapa Central,Female,16,4.4,92%,No,Tertiary,Yes,3.7,No,65.0,Yes
+STU-1046,Private,Ibadan South-West,Female,17,12.6,86%,Yes,Primary,No,2.7,No,66.0,Yes
+STU-0719,Public,Ibadan South-West,Female,16,7.1,94%,No,Tertiary,No,2.7,No,28.0,Yes
+STU-0488,Private,Ogbomoso North,Female,16,14.4,93%,No,Primary,Yes,1.6,Yes,54.0,Yes
+STU-1104,Private,Ogbomoso North,Female,19,5.2,84%,No,Tertiary,No,0.6,Yes,30.0,No
+STU-0409,Public,Ibadan South-West,Female,17,2.7,92%,Yes,Tertiary,Yes,0.6,No,75.0,Yes
+STU-1075,Private,Ibadan South-West,Female,16,7.9,77%,No,Secondary,Yes,4.4,No,88.0,Yes
+STU-0278,Public,Ogbomoso North,Female,19,3.6,66%,Yes,Secondary,Yes,0.4,No,63.0,Yes
+STU-0699,Private,Ibadan South-West,Female,16,6.8,78%,Yes,Secondary,Yes,2.7,No,46.0,No
+STU-0029,Public,Ibarapa Central,Male,19,5.4,81%,No,Tertiary,Yes,2.9,No,67.0,Yes
+STU-0878,Public,Iseyin,Male,17,7.8,80%,No,Tertiary,Yes,10.0,Yes,67.0,Yes
+STU-0550,Public,Ibarapa Central,Male,17,4.8,85%,Yes,Tertiary,Yes,2.5,No,71.0,Yes
+STU-1121,Public,Oyo East,Female,16,15.3,100%,No,Tertiary,No,0.6,Yes,49.0,No
+STU-0893,Private,Ibadan South-West,Male,16,5.1,86%,No,Tertiary,No,14.9,Yes,51.0,No
+STU-0261,Public,Iseyin,Female,19,5.3,80%,No,Tertiary,Yes,1.7,No,36.0,No
+STU-1165,Mission,Oyo East,Female,17,,82%,No,Secondary,No,2.0,Yes,,Yes
+STU-0391,Public,Ogbomoso North,Male,16,10.2,88%,No,Secondary,No,3.7,Yes,58.0,No
+STU-0905,Public,Iseyin,Female,16,10.6,84%,No,Tertiary,Yes,1.7,No,58.0,No
+STU-0988,Public,Iseyin,Male,17,11.9,70%,No,No formal education,No,0.2,No,53.0,No
+STU-0994,Public,Ibadan North,Male,17,7.7,60%,Yes,Secondary,No,2.6,No,62.0,Yes
+STU-1113,Mission,Ibadan South-West,Female,15,3.0,82%,No,Secondary,Yes,6.5,Yes,44.0,No
+STU-0324, Public,Ibarapa Central,Male,16,7.8,68%,Yes,Tertiary,Yes,4.7,No,61.0,Yes
+STU-1133,Mission,Ogbomoso North,Male,18,,77%,Yes,Secondary,No,0.4,No,35.0,No
+STU-1020,Mission,Ogbomoso North,Male,16,1.6,93%,No,Tertiary,Yes,2.5,No,72.0,No
+STU-1062,Public,Oyo East,Female,17,12.9,100%,Yes,Tertiary,Yes,1.5,No,81.0,Yes
+STU-0890,Public,Saki West,Female,19,5.1,51%,No,Secondary,No,5.8,Yes,23.0,No
+STU-0700,Private,Iseyin,Female,18,,62%,No,Secondary,No,0.9,Yes,65.0,Yes
+STU-0671,Public,Ibarapa Central,Male,16,4.1,76%,Yes,Tertiary,Yes,2.4,No,59.0,No
+STU-0467,Public,Ibarapa Central,Male,18,8.5,77%,No,No formal education,Yes,1.3,No,45.0,No
+STU-1048,Private,Ibadan North,Male,16,5.7,81%,No,No formal education,No,0.7,No,33.0,No
+STU-0649,Public,Iseyin,Male,19,7.7,91%,Yes,No formal education,Yes,2.8,Yes,47.0,Yes
+STU-0903,Mission,Saki West,Female,16,6.6,87%,No,Tertiary,Yes,2.6,No,87.0,Yes
+STU-0383,Public,Saki West,Male,16,3.0,76%,No,Secondary,Yes,2.4,No,44.0,Yes
+STU-0437,Private,Iseyin,Male,17,12.9,77%,No,Primary,No,1.4,No,,Yes
+STU-0377,Public,Ibadan South-West,Male,18,5.7,100%,No,Tertiary,Yes,0.6,Yes,85.0,Yes
+STU-0784,Public,Oyo East,Female,15,2.7,79%,No,No formal education,Yes,2.3,Yes,37.0,Yes
+STU-0351,Private,Saki West,Female,18,5.4,91%,YES,Secondary,No,5.8,No,58.0,Yes
+STU-1135,Public,Ogbomoso North,Male,17,11.8,79%,NO,Secondary,Yes,3.0,Yes,76.0,Yes
+STU-1074,Mission,Iseyin,Female,15,2.3,82%,Yes,Primary,Yes,1.7,No,43.0,No
+STU-0812, Private,Oyo East,Female,17,2.6,73%,Yes,Secondary,Yes,0.2,No,70.0,Yes
+STU-1163,Public,Iseyin,Male,16,3.3,76%,Yes,Primary,Yes,5.9,No,51.0,No
+STU-0529,Public,Oyo East,Female,17,6.8,92%,Yes,Secondary,No,1.2,Yes,60.0,Yes
+STU-0745,Public,Ogbomoso North,Male,16,10.1,95%,No,Primary,No,1.0,Yes,45.0,No
+STU-0092,Public,Saki West,Female,17,3.4,99%,No,Tertiary,Yes,2.4,No,57.0,Yes
+STU-0233,Public,Ogbomoso North,Female,17,5.5,84%,Yes,Tertiary,Yes,8.1,No,63.0,Yes
+STU-1173,Public,Ibadan North,Male,15,13.8,87%,No,Tertiary,Yes,1.6,No,70.0,Yes
+STU-0157,Public,Ogbomoso North,Male,16,6.4,90%,No,Secondary,Yes,0.2,No,35.0,No
+STU-0240,Public,Ibadan North,Female,16,3.1,86%,No,Tertiary,Yes,1.6,No,60.0,Yes
+STU-0657,Mission ,Ibadan North,Female,16,2.1,72%,Yes,Secondary,Yes,0.9,Yes,58.0,Yes
+STU-0801,Private,Oyo East,Female,16,18.4,99%,No,No formal education,No,2.2,No,57.0,Yes
+STU-0332,Mission,Ibadan South-West,Female,16,9.5,84%,No,Secondary,No,1.1,No,61.0,Yes
+STU-0234,Public,Iseyin,Male,17,4.5,75%,No,Tertiary,No,0.5,No,45.0,Yes
+STU-1192,Public,Ogbomoso North,Male,18,17.5,63%,Yes,Tertiary,Yes,2.5,No,57.0,No
+STU-0966,Public,Oyo East,Female,19,8.0,95%,No,Primary,Yes,0.6,No,49.0,Yes
+STU-1172,Public,Ogbomoso North,Female,16,6.4,86%,No,Tertiary,Yes,0.2,Yes,80.0,Yes
+STU-0735,Public,Ogbomoso North,Female,17,5.7,93%,Yes,Tertiary,No,1.6,No,60.0,No
+STU-0442,Private,Oyo East,Female,17,8.3,98%,No,Secondary,Yes,4.0,Yes,76.0,Yes
+STU-0006,Public,Ibarapa Central,Female,17,2.4,89%,Yes,Primary,No,0.5,No,18.0,No
+STU-0290,Public,Ogbomoso North,Male,18,7.5,77%,No,Secondary,Yes,6.3,Yes,38.0,Yes
+STU-0321,Public,Ogbomoso North,Male,18,4.6,88%,No,Secondary,Yes,1.7,No,42.0,Yes
+STU-0211,Mission,Ibadan South-West,Female,16,5.0,84%,No,Secondary,No,2.9,No,67.0,Yes
+STU-0921,Private,Ibadan North,Male,18,4.0,74%,Yes,Tertiary,Yes,2.8,Yes,56.0,Yes
+STU-1183,Public,Ibadan North,Male,16,13.9,74%,No,Primary,No,1.0,No,72.0,Yes
+STU-1171,Public,Ibarapa Central,Male,17,4.7,75%,No,Primary,Yes,4.0,Yes,47.0,Yes
+STU-0309,Public,Ogbomoso North,Female,15,,81%,Yes,No formal education,Yes,0.4,Yes,76.0,Yes
+STU-1175,Private,Ibadan North,Female,17,5.8,91%,No,No formal education,No,4.7,No,69.0,Yes
+STU-0513,Public,Saki West,Male,16,7.0,83%,Yes,Primary,Yes,2.2,Yes,80.0,Yes
+STU-0761,Public,Saki West,Female,16,12.9,87%,Yes,No formal education,No,5.7,Yes,42.0,No
+STU-0474,Public,Ibarapa Central,Female,17,5.0,84%,No,Primary,Yes,5.4,No,66.0,Yes
+STU-1009,Public,Ibarapa Central,Male,17,6.1,99%,No,Tertiary,Yes,0.8,Yes,81.0,Yes
+STU-1187,Mission,Ibadan South-West,Male,17,9.5,92%,No,Tertiary,Yes,4.8,No,81.0,Yes
+STU-0104,Public,Ogbomoso North,Female,19,,69%,No,Secondary,No,5.6,Yes,46.0,No
+STU-0335,Public,Ibadan North,Male,15,1.2,77%,No,Primary,No,0.2,No,,No
+STU-0315,Public,Iseyin,Female,15,3.7,98%,No,Primary,Yes,3.3,Yes,56.0,Yes
+STU-0135,Public,Ogbomoso North,Female,17,5.4,84%,Yes,Tertiary,Yes,6.9,Yes,60.0,Yes
+STU-0767,Public,Ibadan South-West,Male,15,5.2,73%,Yes,Tertiary,No,1.2,Yes,76.0,Yes
+STU-0435,Public,Ibadan South-West,Male,16,8.9,93%,No,Tertiary,No,3.7,Yes,,No
+STU-0242,Mission,Ogbomoso North,Female,17,2.5,76%,No,Primary,Yes,1.0,No,42.0,No
+STU-1098,Public,Ibadan South-West,Female,17,4.8,97%,Yes,Primary,No,1.3,No,37.0,No
+STU-1109,Private,Ogbomoso North,Male,16,2.8,100%,No,Primary,Yes,0.4,No,49.0,No
+STU-0151,Private,Oyo East,Female,19,7.7,82%,Yes,Primary,No,3.3,No,59.0,Yes
+STU-0919,Private,Ibadan South-West,Female,16,1.5,68%,No,No formal education,No,5.0,No,52.0,No
+STU-0342,Public,Ibadan South-West,Male,17,6.9,71%,No,Secondary,No,6.1,No,41.0,Yes
+STU-0608,Public,Ibadan North,Female,15,3.8,77%,Yes,Tertiary,Yes,1.0,No,75.0,Yes
+STU-0922,Public,Iseyin,Female,19,4.9,80%,No,Secondary,Yes,2.0,Yes,64.0,Yes
+STU-0403,Public,Ibarapa Central,Female,15,7.2,77%,Yes,Secondary,No,9.5,Yes,57.0,Yes
+STU-0839,Private,Saki West,Female,16,7.8,96%,No,Secondary,Yes,3.2,No,59.0,Yes
+STU-1136,Public,Saki West,Female,16,5.9,82%,No,Tertiary,No,0.7,Yes,61.0,Yes
+STU-0958,Private,Ibadan South-West,Male,15,6.0,86%,No,Secondary,No,0.8,No,69.0,Yes
+STU-0356,Mission,Oyo East,Male,16,7.7,97%,No,Secondary,Yes,2.2,No,59.0,No
+STU-0681,Public,Ibadan North,Female,18,7.3,87%,No,No formal education,Yes,0.9,No,48.0,Yes
+STU-0937,Private,Ibadan North,Male,17,,90%,No,Primary,Yes,1.1,Yes,41.0,Yes
+STU-0985,Private,Iseyin,Male,16,12.9,89%,No,Primary,No,1.2,Yes,60.0,Yes
+STU-0936,Public,Ibadan South-West,Female,17,7.7,84%,No,Secondary,No,0.2,Yes,71.0,Yes
+STU-0205,Private,Ogbomoso North,Male,18,0.9,69%,No,Secondary,Yes,3.0,No,33.0,Yes
+STU-0845,Public,Ibarapa Central,Female,17,3.3,88%,Yes,Tertiary,Yes,0.2,Yes,47.0,Yes
+STU-0098,Public,Ibarapa Central,Female,17,4.7,67%,No,Secondary,Yes,1.1,Yes,73.0,Yes
+STU-0495,Private,Ibadan North,Male,16,2.8,100%,No,Secondary,No,0.2,Yes,65.0,Yes
+STU-1152,Private,Saki West,Male,16,10.6,92%,Yes,Tertiary,Yes,0.2,No,53.0,Yes
+STU-1026,Private,Oyo East,Female,17,15.6,91%,No,Secondary,Yes,1.3,Yes,50.0,Yes
+STU-1043,Public,Oyo East,Male,17,8.7,84%,Yes,Primary,Yes,5.8,No,78.0,Yes
+STU-0433,Public,Oyo East,Male,17,4.7,89%,No,Secondary,Yes,0.6,Yes,41.0,Yes
+STU-0654,Private,Ibadan North,Male,16,14.3,77%,No,Secondary,Yes,2.9,No,65.0,Yes
+STU-0511,Public,Iseyin,Male,16,,86%,No,Secondary,Yes,3.2,Yes,66.0,Yes
+STU-1148,Public,Oyo East,Male,16,10.5,91%,Yes,Secondary,Yes,3.7,No,68.0,Yes
+STU-0686, Public,Iseyin,Female,17,10.4,93%,Yes,Primary,No,3.8,Yes,63.0,Yes
+STU-0926,Public,Ibadan South-West,Male,17,3.5,100%,No,Tertiary,No,2.8,No,51.0,No
+STU-0800,Mission,Oyo East,Male,16,6.1,100%,Yes,Secondary,No,4.3,No,51.0,Yes
+STU-0856,Public,Ogbomoso North,Male,16,8.0,84%,No,Secondary,No,9.1,Yes,46.0,No
+STU-0624,MISSION,Iseyin,Male,16,5.9,87%,Yes,Secondary,Yes,0.9,No,65.0,Yes
+STU-0184,Public,Saki West,Male,18,3.9,84%,Yes,No formal education,No,7.1,No,30.0,No
+STU-0297,Private,Saki West,Female,17,8.1,100%,Yes,Primary,Yes,5.1,No,,Yes
+STU-0673,Mission,Ibarapa Central,Male,17,7.8,80%,NO,Primary,Yes,3.1,No,35.0,No
+STU-0990,Private,Ibadan North,Male,16,12.0,73%,No,Secondary,Yes,0.5,Yes,59.0,No
+STU-0416,Public,Saki West,Female,16,16.8,86%,Yes,Secondary,Yes,1.3,No,72.0,Yes
+STU-0625,Public,Oyo East,Male,17,5.4,74%,NO,No formal education,Yes,6.2,No,50.0,Yes
+STU-0536,Public,Ibadan South-West,Female,16,6.0,84%,No,Secondary,Yes,0.5,No,87.0,Yes
+STU-0814,Public,Saki West,Male,16,3.4,87%,No,Tertiary,No,3.0,No,36.0,Yes
+STU-0249,PUBLIC,Iseyin,Female,16,4.9,80%,No,Secondary,No,0.7,No,47.0,Yes
+STU-0223,Private,Ibadan North,Female,17,17.9,95%,No,Secondary,No,1.3,Yes,85.0,Yes
+STU-0418, Mission,Ibarapa Central,Female,17,5.5,77%,Yes,Secondary,No,2.5,Yes,50.0,Yes
+STU-1069,Public,Ogbomoso North,Male,17,17.5,89%,Yes,Primary,No,1.3,No,55.0,Yes
+STU-0838,Public,Saki West,Female,16,8.4,82%,Yes,Primary,Yes,5.7,No,64.0,Yes
+STU-0975,Public,Oyo East,Male,17,1.4,87%,No,Secondary,Yes,4.3,Yes,42.0,Yes
+STU-0177,Private,Iseyin,Female,17,5.5,96%,No,Secondary,Yes,1.4,Yes,65.0,Yes
+STU-0775,Private,Iseyin,Female,16,6.3,79%,Yes,Secondary,No,2.9,No,72.0,Yes
+STU-0225,Public,Ibadan North,Female,16,7.7,62%,Yes,Tertiary,No,2.6,No,42.0,No
+STU-0541,Private,Saki West,Male,18,3.8,92%,Yes,Primary,No,1.8,Yes,52.0,No
+STU-0728,Public,Ibadan North,Male,16,8.0,86%,NO,Primary,No,5.4,Yes,53.0,No
+STU-0879,Public,Ibadan North,Female,18,6.6,91%,Yes,Primary,Yes,0.7,No,64.0,Yes
+STU-0400,Private,Ibadan North,Female,18,6.1,87%,No,Secondary,No,2.4,Yes,47.0,Yes
+STU-0807,Private,Saki West,Female,15,3.4,61%,No,Primary,No,4.7,No,38.0,No
+STU-0189,Public,Ibadan South-West,Female,17,3.2,99%,No,Tertiary,Yes,0.5,No,43.0,Yes
+STU-0370,Public,Ibadan South-West,Female,18,3.0,62%,Yes,Tertiary,Yes,0.6,No,42.0,No
+STU-1072,Public,Ogbomoso North,Female,18,6.4,83%,No,Secondary,Yes,0.5,No,65.0,Yes
+STU-0989,Mission,Iseyin,Female,16,4.9,98%,Yes,Primary,No,1.8,Yes,49.0,No
+STU-0732,Public,Ibarapa Central,Female,19,6.3,87%,Yes,Tertiary,Yes,6.5,Yes,66.0,Yes
+STU-0238,Private,Ibadan South-West,Male,18,1.9,82%,No,Tertiary,Yes,1.3,Yes,72.0,Yes
+STU-1142, Private,Iseyin,Female,17,7.0,93%,No,Primary,Yes,2.1,Yes,33.0,No
+STU-0660,Public,Iseyin,Male,17,2.1,86%,No,Primary,Yes,3.6,No,75.0,Yes
+STU-0759,Mission,Ibarapa Central,Male,18,9.6,73%,Yes,Secondary,Yes,0.7,Yes,63.0,Yes
+STU-0908,Public,Ibadan South-West,Female,17,6.6,70%,No,Tertiary,Yes,1.5,Yes,61.0,No
+STU-0164,Private,Ogbomoso North,Female,16,3.2,81%,No,Secondary,Yes,1.2,Yes,44.0,No
+STU-0730,Public,Ogbomoso North,Female,16,4.5,93%,No,Primary,Yes,0.3,Yes,54.0,No
+STU-0583,Private,Ibadan South-West,Male,16,5.5,92%,NO,Tertiary,Yes,0.9,No,69.0,Yes
+STU-0738,Private,Oyo East,Female,17,3.9,64%,No,Secondary,Yes,2.9,No,57.0,No
+STU-0512,Public,Iseyin,Male,17,1.4,69%,No,Secondary,No,1.8,No,36.0,No
+STU-0844,Public,Ibarapa Central,Male,18,,90%,No,Secondary,Yes,1.3,No,62.0,Yes
+STU-0241,Public,Oyo East,Male,17,17.5,79%,YES,Secondary,Yes,0.5,Yes,81.0,Yes
+STU-0766,Public,Ibadan South-West,Female,17,6.7,91%,No,Tertiary,Yes,7.2,Yes,69.0,Yes
+STU-0566,Public,Ogbomoso North,Female,18,3.2,77%,No,Tertiary,Yes,2.7,No,55.0,No
+STU-1036,Private,Saki West,Male,17,3.4,89%,Yes,Secondary,Yes,6.5,No,68.0,Yes
+STU-0643,Private,Ogbomoso North,Female,17,4.8,100%,No,Secondary,Yes,0.6,Yes,75.0,Yes
+STU-0084,Public ,Saki West,Male,17,4.6,100%,Yes,Primary,Yes,3.1,No,38.0,Yes
+STU-0860,Public,Iseyin,Female,16,2.0,72%,No,Tertiary,No,2.5,No,59.0,No
+STU-0542,Public,Ibadan North,Female,16,1.9,70%,Yes,Tertiary,Yes,0.9,Yes,63.0,No
+STU-0251,Public,Ogbomoso North,Male,15,2.8,72%,Yes,Secondary,No,1.0,No,52.0,Yes
+STU-1114,Public,Ibadan North,Female,15,5.0,80%,Yes,Tertiary,No,0.7,No,74.0,Yes
+STU-0501,Mission,Ibarapa Central,Female,17,6.5,93%,Yes,Primary,Yes,1.6,No,76.0,Yes
+STU-0640,Private,Saki West,Female,17,5.2,98%,No,No formal education,No,1.0,No,68.0,Yes
+STU-0795,Public,Saki West,Male,18,13.3,82%,Yes,Primary,No,1.1,Yes,71.0,Yes
+STU-0846,Mission,Saki West,Male,16,3.7,100%,No,Primary,Yes,6.0,Yes,48.0,Yes
+STU-0206,Mission,Ogbomoso North,Female,18,6.5,90%,No,Secondary,Yes,2.4,No,76.0,Yes
+STU-0589,Mission,Ibarapa Central,Female,16,30.0,84%,No,Secondary,Yes,0.4,Yes,85.0,Yes
+STU-0276,Public,Saki West,Female,16,3.5,90%,No,Primary,No,2.8,No,47.0,No
+STU-0857,Private,Ibadan South-West,Male,16,5.2,95%,No,Tertiary,Yes,5.1,Yes,79.0,Yes
+STU-0810,Public ,Ogbomoso North,Female,16,6.1,77%,Yes,Primary,No,1.5,No,66.0,Yes
+STU-1084,Private,Ibadan North,Female,17,5.5,82%,Yes,Tertiary,No,5.4,Yes,63.0,Yes
+STU-0220,Public,Ibarapa Central,Female,16,14.1,80%,No,Secondary,No,0.7,No,77.0,Yes
+STU-1126,Private,Iseyin,Female,17,7.7,84%,Yes,Tertiary,Yes,5.8,Yes,66.0,Yes
+STU-0586,Public,Ogbomoso North,Female,17,4.6,76%,Yes,No formal education,Yes,1.1,Yes,60.0,No
+STU-1051,Private,Ibadan South-West,Male,19,7.2,84%,No,Tertiary,Yes,1.0,No,78.0,Yes
+STU-1067,Public,Ibadan South-West,Male,16,1.8,97%,Yes,Tertiary,Yes,14.8,Yes,72.0,No
+STU-1168,Public,Iseyin,Female,16,1.7,73%,No,No formal education,No,4.2,Yes,42.0,No
+STU-0444,Public,Oyo East,Female,17,18.4,97%,Yes,Secondary,Yes,3.6,No,62.0,No
+STU-0346,Public,Saki West,Female,17,3.0,68%,Yes,Tertiary,No,0.2,No,48.0,No
+STU-0454,Private,Ibarapa Central,Female,17,3.8,81%,No,Primary,Yes,1.3,No,49.0,No
+STU-1010,Mission,Iseyin,Female,17,12.6,100%,No,Secondary,Yes,2.0,No,70.0,Yes
+STU-1115,Public,Oyo East,Female,15,4.0,92%,No,Secondary,No,2.7,No,46.0,No
+STU-0796,Private,Iseyin,Female,16,3.3,81%,Yes,Primary,Yes,3.5,No,86.0,Yes
+STU-0479,Mission,Ibadan North,Male,19,3.8,83%,No,Secondary,Yes,0.2,No,89.0,Yes
+STU-0813,Private,Iseyin,Male,16,11.2,77%,Yes,Primary,Yes,0.2,No,91.0,Yes
+STU-0372,Public,Ogbomoso North,Male,17,7.1,98%,No,Secondary,Yes,4.5,Yes,58.0,No
+STU-0821,Private,Saki West,Male,16,8.1,83%,Yes,Secondary,Yes,2.7,No,65.0,Yes
+STU-0711,Public,Oyo East,Female,16,11.5,84%,Yes,Tertiary,Yes,7.4,No,55.0,No
+STU-0877,Public,Saki West,Female,17,3.3,82%,Yes,No formal education,No,4.6,No,63.0,Yes
+STU-0669,Mission,Ogbomoso North,Male,16,2.6,100%,Yes,Secondary,No,1.0,Yes,50.0,Yes
+STU-0585,Private,Ogbomoso North,Female,18,5.0,98%,Yes,Primary,No,4.7,Yes,65.0,Yes
+STU-0576,Public,Iseyin,Male,15,3.5,91%,No,Tertiary,Yes,1.1,No,75.0,Yes
+STU-0902,Public,Ibadan South-West,Female,16,3.1,82%,Yes,Secondary,No,1.3,Yes,72.0,Yes
+STU-1065,Public,Ogbomoso North,Male,18,1.4,88%,Yes,Secondary,Yes,1.9,No,38.0,No
+STU-1108,Mission,Oyo East,Male,15,6.8,82%,Yes,Tertiary,No,1.2,No,74.0,Yes
+STU-0137, Private,Oyo East,Female,15,,99%,Yes,Secondary,No,0.6,No,73.0,No
+STU-0153,Private ,Iseyin,Female,17,2.8,88%,No,Primary,No,5.2,No,41.0,No
+STU-0191,Public,Ibarapa Central,Male,17,12.9,95%,Yes,Primary,No,0.2,Yes,44.0,Yes
+STU-0883,Private,Ibadan North,Male,16,4.3,66%,Yes,Tertiary,Yes,6.9,Yes,60.0,Yes
+STU-0389,Mission,Iseyin,Female,17,7.5,86%,Yes,Secondary,Yes,0.9,No,73.0,Yes
+STU-0285,Private,Iseyin,Male,16,4.5,82%,No,Tertiary,Yes,5.0,Yes,29.0,No
+STU-0307,Public,Oyo East,Female,17,5.3,89%,No,Tertiary,No,6.4,No,69.0,Yes
+STU-0680,Private,Iseyin,Male,17,3.7,62%,Yes,Secondary,Yes,6.0,No,66.0,No
+STU-1070,Private,Ibadan North,Female,17,2.7,67%,No,Tertiary,Yes,0.5,No,,Yes
+STU-0822,Public,Ibadan North,Male,16,12.6,77%,No,Secondary,Yes,1.3,No,72.0,Yes
+STU-1139,Public,Ogbomoso North,Female,16,,85%,Yes,Tertiary,No,3.7,No,68.0,Yes
+STU-0794,Mission,Oyo East,Male,17,7.8,89%,Yes,Secondary,Yes,1.3,No,84.0,Yes
+STU-1050,Public,Ibadan South-West,Female,16,11.0,82%,Yes,Primary,No,6.9,Yes,49.0,Yes
+STU-0062,Public,Oyo East,Female,16,5.9,79%,No,Secondary,Yes,1.7,Yes,27.0,No
+STU-0773,Private,Iseyin,Male,16,6.6,77%,No,Primary,Yes,2.5,No,56.0,Yes
+STU-0275,Private,Oyo East,Male,17,3.4,89%,No,Secondary,No,1.3,Yes,43.0,Yes
+STU-0885,Private,Ogbomoso North,Male,16,8.5,72%,No,Primary,Yes,4.2,No,40.0,No
+STU-0998,Public,Ogbomoso North,Male,16,8.7,72%,Yes,Tertiary,Yes,1.0,No,68.0,Yes
+STU-0645,Public,Ibadan North,Male,16,3.3,73%,Yes,Primary,Yes,1.6,No,49.0,No
+STU-0020,Public,Ibadan South-West,Female,17,5.1,88%,Yes,Tertiary,No,1.9,Yes,42.0,Yes
+STU-0296,Public,Ibarapa Central,Female,16,3.6,78%,Yes,Tertiary,Yes,3.9,No,66.0,Yes
+STU-0623,Private,Ibadan North,Male,17,5.3,70%,Yes,Secondary,Yes,0.2,Yes,54.0,Yes
+STU-0880,Public,Saki West,Male,17,4.6,89%,Yes,Secondary,No,1.0,No,76.0,Yes
+STU-1170,Private,Ibarapa Central,Male,16,5.3,85%,Yes,Tertiary,No,4.8,Yes,91.0,Yes
+STU-0079,Public,Iseyin,Female,19,3.2,86%,Yes,Secondary,No,4.1,Yes,28.0,Yes
+STU-0551,Public,Saki West,Female,17,7.6,85%,No,Secondary,Yes,3.5,Yes,84.0,Yes
+STU-0265,Private,Ibadan North,Male,17,5.2,91%,Yes,Secondary,Yes,6.5,No,78.0,Yes
+STU-0897,Private,Ogbomoso North,Male,17,2.5,78%,No,Tertiary,No,6.3,No,62.0,Yes
+STU-1191,Public,Ibarapa Central,Female,17,9.7,100%,Yes,Secondary,No,1.5,Yes,93.0,Yes
+STU-0568,Private,Oyo East,Female,17,3.3,67%,Yes,Primary,No,0.3,No,67.0,Yes
+STU-0017,Public,Saki West,Male,17,3.7,76%,YES,Secondary,Yes,0.6,Yes,63.0,Yes
+STU-0414,Public,Ibadan North,Male,15,12.6,81%,No,Secondary,Yes,1.6,Yes,71.0,Yes
+STU-0439,Public,Ibadan South-West,Female,16,2.1,52%,Yes,Tertiary,Yes,6.5,Yes,59.0,Yes
+STU-0791,Public,Iseyin,Female,17,5.8,84%,No,Tertiary,Yes,1.9,No,63.0,Yes
+STU-0781,Public,Ogbomoso North,Male,18,5.9,87%,No,Primary,Yes,1.4,Yes,50.0,Yes
+STU-0969,Private,Oyo East,Female,19,6.0,75%,No,Tertiary,No,0.5,Yes,58.0,Yes
+STU-0396,Private,Saki West,Male,16,9.9,100%,Yes,Primary,Yes,0.6,No,68.0,Yes
+STU-0688,Private,Oyo East,Female,18,3.5,84%,No,Primary,Yes,8.4,Yes,57.0,Yes
+STU-1002,Public,Ibadan South-West,Male,18,1.7,68%,No,Primary,Yes,1.5,Yes,33.0,No
+STU-0865,Private,Ibadan South-West,Male,16,2.5,100%,No,Secondary,Yes,10.4,No,37.0,No
+STU-0449,Private,Oyo East,Female,17,9.2,91%,No,Secondary,Yes,1.2,Yes,38.0,No
+STU-0197,Private,Ogbomoso North,Male,16,8.4,71%,Yes,Secondary,No,4.0,No,67.0,Yes
+STU-0397,Private,Ibarapa Central,Female,16,2.2,72%,No,Primary,Yes,4.3,No,35.0,No
+STU-1011,Public,Ibadan South-West,Male,17,10.4,64%,No,Secondary,Yes,1.1,No,51.0,Yes
+STU-0984,Public,Ibadan South-West,Male,18,7.7,64%,Yes,Secondary,Yes,3.5,No,79.0,Yes
+STU-0005,Private,Iseyin,Female,17,8.2,83%,Yes,Secondary,No,0.9,No,68.0,No
+STU-0393,Mission,Ibadan North,Female,16,4.9,100%,Yes,Secondary,No,2.8,Yes,,No
+STU-0294,Public,Saki West,Male,15,6.0,87%,Yes,Tertiary,No,3.5,Yes,52.0,Yes
+STU-0043,Private,Oyo East,Male,17,4.9,88%,No,Secondary,Yes,0.2,Yes,77.0,Yes
+STU-0967,Private,Saki West,Male,16,9.5,79%,No,Primary,Yes,4.1,Yes,41.0,No
+STU-0378,Public,Iseyin,Female,17,4.7,100%,No,No formal education,Yes,0.5,No,76.0,Yes
+STU-0490,Private,Ibadan North,Female,19,14.0,78%,No,Secondary,No,1.6,Yes,62.0,Yes
+STU-0832,Private,Ibarapa Central,Male,18,6.6,85%,No,Primary,No,3.5,No,59.0,Yes
+STU-0858,Public,Oyo East,Male,17,5.9,81%,No,Tertiary,Yes,1.5,Yes,53.0,No
+STU-0981,Public,Ibadan South-West,Female,17,,81%,Yes,Primary,No,1.6,Yes,56.0,Yes
+STU-0522,Public,Ibadan South-West,Male,16,6.0,81%,Yes,Tertiary,Yes,5.8,Yes,50.0,No
+STU-0906,Public ,Ibarapa Central,Male,17,4.9,67%,No,Secondary,No,4.0,No,57.0,Yes
+STU-0004,Public,Oyo East,Male,17,4.4,62%,No,Tertiary,Yes,3.5,Yes,61.0,Yes
+STU-0380,Public,Saki West,Female,19,11.7,76%,Yes,Tertiary,No,0.7,No,73.0,Yes
+STU-0644,Private,Saki West,Female,15,7.0,90%,No,Secondary,Yes,3.2,Yes,69.0,Yes
+STU-1177,Public,Ibadan North,Male,16,2.3,80%,No,Secondary,No,1.4,No,25.0,No
+STU-0343,Private,Ogbomoso North,Male,16,2.5,67%,No,Primary,Yes,3.4,No,64.0,Yes
+STU-0395,Private,Saki West,Male,18,17.7,91%,No,Secondary,No,7.1,Yes,73.0,Yes
+STU-1155,Mission,Ibadan North,Male,17,3.1,80%,No,Secondary,No,2.3,Yes,53.0,No
+STU-0522,Public,Ibadan South-West,Male,16,6.0,81%,Yes,Tertiary,Yes,5.8,Yes,50.0,No
+STU-0195,Private,Ibadan South-West,Male,17,2.1,90%,No,Secondary,No,1.3,Yes,63.0,Yes
+STU-0256,Public,Ogbomoso North,Male,17,0.9,72%,No,Tertiary,Yes,0.2,Yes,42.0,No
+STU-0013,Mission,Ibadan North,Female,16,8.3,84%,Yes,Secondary,Yes,0.3,Yes,75.0,Yes
+STU-0082,Public,Saki West,Female,16,1.2,86%,No,Secondary,No,0.4,No,40.0,Yes
+STU-1004,Public,Ibadan South-West,Male,18,4.5,79%,No,Secondary,No,6.0,Yes,44.0,No
+STU-0381,Public,Saki West,Male,15,3.3,89%,Yes,Tertiary,No,1.7,No,59.0,Yes
+STU-0708,Private,Ogbomoso North,Male,18,6.8,80%,Yes,Tertiary,Yes,1.3,Yes,68.0,Yes
+STU-0612,Private,Ibarapa Central,Male,18,1.9,100%,No,Tertiary,Yes,1.7,Yes,71.0,Yes
+STU-0835,Public,Oyo East,Female,16,6.5,89%,Yes,Secondary,No,10.3,No,65.0,No
+STU-0853,Private,Oyo East,Female,18,3.7,90%,No,Secondary,Yes,3.4,No,53.0,Yes
+STU-0114,Public ,Oyo East,Male,17,2.5,81%,Yes,No formal education,No,0.2,No,58.0,No
+STU-0943,Private,Iseyin,Female,17,9.3,99%,No,No formal education,Yes,2.3,No,44.0,No
+STU-0866,Private,Ibadan South-West,Female,16,3.5,86%,Yes,Primary,Yes,1.4,Yes,25.0,Yes
+STU-0499,Private,Ibarapa Central,Female,17,1.9,82%,No,Tertiary,No,5.9,No,48.0,No
+STU-0496,Public,Ibadan North,Male,17,3.5,79%,Yes,Secondary,No,2.3,No,,Yes
+STU-0061,Public,Ibadan South-West,Female,16,3.2,79%,No,Tertiary,No,16.0,Yes,58.0,Yes
+STU-1001,Public,Saki West,Male,18,5.4,94%,Yes,Secondary,No,0.2,No,66.0,Yes
+STU-0235,Mission,Ibadan North,Male,15,10.3,96%,Yes,Tertiary,Yes,3.8,No,70.0,Yes
+STU-0706,Private,Saki West,Female,17,1.9,87%,Yes,Tertiary,Yes,1.1,No,63.0,Yes
+STU-0622,Private,Saki West,Male,18,6.9,82%,No,Secondary,No,1.2,No,52.0,Yes
+STU-1006,Public,Iseyin,Male,16,4.1,80%,No,Secondary,No,0.3,No,52.0,Yes
+STU-1089,Public,Ibarapa Central,Male,18,5.9,76%,Yes,Secondary,Yes,4.5,No,77.0,Yes
+STU-0201,Public,Oyo East,Male,16,4.3,81%,Yes,Secondary,Yes,1.3,No,58.0,Yes
+STU-0850,Private,Ibadan South-West,Female,19,12.9,77%,Yes,Tertiary,No,5.7,No,62.0,Yes
+STU-0036,Private,Ibadan North,Female,17,9.0,75%,Yes,Tertiary,No,9.2,No,40.0,No
+STU-0405,Public,Ibadan North,Male,15,10.6,78%,No,Secondary,Yes,2.8,No,88.0,Yes
+STU-0163,Private,Ogbomoso North,Male,15,10.9,86%,No,Primary,Yes,3.8,No,56.0,Yes
+STU-0597,Mission,Iseyin,Male,19,3.0,83%,Yes,Tertiary,Yes,0.6,No,75.0,Yes
+STU-0401,Mission,Ogbomoso North,Female,16,2.1,94%,Yes,Primary,Yes,0.2,Yes,50.0,Yes
+STU-0578,Private ,Ibadan South-West,Male,16,7.6,73%,No,Tertiary,No,0.9,No,68.0,Yes
+STU-0571,Public,Iseyin,Male,18,2.3,82%,No,Tertiary,Yes,9.9,Yes,23.0,No
+STU-0419,Public,Ibarapa Central,Female,15,3.3,77%,Yes,Secondary,Yes,8.1,Yes,63.0,No
+STU-0872,Public,Ibadan South-West,Female,18,5.2,83%,No,Secondary,Yes,0.7,No,29.0,No
+STU-0675,Public,Ibadan North,Male,15,11.1,78%,NO,Primary,No,5.9,No,73.0,Yes
+STU-1081,Public ,Ibadan North,Male,18,2.6,46%,No,No formal education,No,3.4,No,15.0,No
+STU-0679,Private,Ibadan North,Male,16,11.4,93%,No,Tertiary,No,0.2,Yes,64.0,Yes
+STU-0281,Public,Ibarapa Central,Female,17,1.7,94%,Yes,Tertiary,Yes,0.2,No,52.0,Yes
+STU-0127,Private ,Ibadan North,Male,19,3.3,70%,Yes,Tertiary,No,3.5,No,,Yes
+STU-0763,Private,Ibarapa Central,Male,17,2.2,91%,No,Secondary,Yes,5.5,No,57.0,Yes
+STU-1160,Public,Ibarapa Central,Female,15,5.7,87%,No,Secondary,No,2.3,Yes,39.0,Yes
+STU-0112,Public,Oyo East,Female,16,12.3,100%,No,Secondary,Yes,3.2,No,56.0,No
+STU-0713,Private,Oyo East,Male,15,8.0,85%,No,Primary,Yes,2.6,Yes,54.0,Yes
+STU-0912,Public,Iseyin,Female,16,4.4,85%,Yes,Secondary,Yes,0.8,No,71.0,Yes
+STU-0197,Private,Ogbomoso North,Male,16,8.4,71%,Yes,Secondary,No,4.0,No,67.0,Yes
+STU-0169,Public,Iseyin,Female,18,3.0,86%,Yes,Secondary,Yes,4.0,No,42.0,No
+STU-0423,Public,Ibadan South-West,Male,16,4.2,94%,Yes,Tertiary,No,1.9,No,75.0,Yes
+STU-0071,Public,Saki West,Male,16,3.9,87%,No,Secondary,Yes,6.7,No,56.0,Yes
+STU-0564,Private,Iseyin,Female,19,5.1,78%,Yes,Tertiary,No,1.0,No,53.0,Yes
+STU-0965,Public,Ibadan South-West,Male,18,4.4,81%,No,Secondary,No,1.3,Yes,12.0,No
+STU-0474,Public,Ibarapa Central,Female,17,5.0,84%,No,Primary,Yes,5.4,No,66.0,Yes
+STU-0508,Public,Ibarapa Central,Male,16,3.9,67%,Yes,Tertiary,No,5.2,Yes,37.0,No
+STU-0829,Public,Ogbomoso North,Female,16,6.5,62%,No,Primary,Yes,12.6,No,50.0,Yes
+STU-0693,Public,Oyo East,Male,18,8.9,63%,Yes,Tertiary,Yes,2.9,No,66.0,Yes
+STU-0358,Public,Saki West,Male,15,11.8,62%,Yes,Secondary,No,10.4,Yes,60.0,Yes
+STU-0348,Public,Ibadan South-West,Male,18,5.7,54%,No,Secondary,Yes,2.1,No,61.0,Yes
+STU-0431,Public,Oyo East,Female,16,1.0,84%,No,Secondary,Yes,3.8,No,79.0,Yes
+STU-1097,Mission,Ibadan North,Female,16,3.4,100%,Yes,Secondary,Yes,1.0,No,79.0,Yes
+STU-0561,Private,Saki West,Female,17,5.5,81%,No,No formal education,No,0.2,No,27.0,No
+STU-0549,Public,Ibadan North,Male,16,,97%,No,Secondary,No,2.3,Yes,48.0,Yes
+STU-1110,Public,Ibarapa Central,Female,16,5.3,89%,Yes,No formal education,Yes,0.2,Yes,57.0,Yes
+STU-1063,Public,Ibadan South-West,Female,17,4.5,97%,No,Secondary,Yes,1.4,Yes,69.0,Yes
+STU-0483,Private,Ogbomoso North,Male,15,8.2,69%,No,Tertiary,No,0.9,Yes,52.0,Yes
+STU-1199,Private,Ibadan North,Female,16,11.3,90%,Yes,Primary,Yes,7.1,Yes,85.0,Yes
+STU-0054,Public,Oyo East,Female,16,5.6,74%,YES,Secondary,Yes,1.8,Yes,75.0,Yes
+STU-0982,Private,Iseyin,Female,17,7.7,68%,No,Primary,No,1.0,Yes,50.0,Yes
+STU-0604,Private,Ogbomoso North,Male,15,10.4,71%,No,Primary,No,1.9,No,48.0,Yes
+STU-0739,Public,Ibarapa Central,Female,16,5.3,72%,YES,Tertiary,Yes,4.6,Yes,48.0,Yes
+STU-0672,Public,Ibarapa Central,Female,17,,94%,No,No formal education,Yes,0.9,Yes,63.0,Yes
+STU-0891,Public,Saki West,Male,17,3.4,77%,No,Secondary,No,2.3,No,,Yes
+STU-0614,Public,Ibadan North,Female,17,6.1,86%,No,Tertiary,No,0.3,Yes,63.0,Yes
+STU-0046,public,Ibadan South-West,Male,16,4.6,80%,No,No formal education,No,6.0,No,62.0,No
+STU-1005,Public,Saki West,Female,17,10.3,93%,Yes,No formal education,Yes,0.2,No,62.0,Yes
+STU-0588,Public,Oyo East,Male,18,6.1,98%,Yes,Tertiary,Yes,1.6,Yes,69.0,Yes
+STU-1095,Mission,Ogbomoso North,Female,17,4.4,80%,No,Tertiary,No,0.5,Yes,66.0,Yes
+STU-0272,Private,Ibadan South-West,Female,16,9.8,73%,Yes,Tertiary,Yes,11.0,Yes,68.0,Yes
+STU-0412,Public,Ibarapa Central,Female,19,6.5,64%,No,Tertiary,Yes,4.6,No,33.0,No
+STU-0913,Public,Ogbomoso North,Male,16,,89%,No,Secondary,No,0.3,No,64.0,No
+STU-0136,Public,Ibadan South-West,Female,19,5.2,81%,Yes,Secondary,No,0.9,No,63.0,No
+STU-0103,Public,Ibadan South-West,Female,16,4.5,93%,Yes,Secondary,Yes,2.4,No,57.0,Yes
+STU-0266,Public,Ibadan South-West,Male,16,6.1,72%,No,Tertiary,Yes,2.9,No,37.0,No
+STU-0635,Public,Ibarapa Central,Male,17,2.4,80%,Yes,Tertiary,Yes,1.7,No,64.0,Yes
+STU-1101,Private,Ogbomoso North,Female,19,6.1,64%,No,Secondary,No,6.2,No,39.0,No
+STU-0258,Private,Iseyin,Male,16,3.2,70%,No,Secondary,No,2.8,Yes,51.0,Yes
+STU-1150,Private,Ogbomoso North,Male,16,8.1,81%,No,No formal education,No,4.6,Yes,52.0,Yes
+STU-0540,Public,Oyo East,Male,15,8.7,61%,Yes,No formal education,Yes,4.5,Yes,61.0,Yes
+STU-0128,Public,Oyo East,Female,16,4.4,89%,Yes,Secondary,Yes,1.1,Yes,57.0,Yes
+STU-0487,Private,Saki West,Male,17,7.1,84%,No,Secondary,No,1.1,No,47.0,Yes
+STU-0447,PRIVATE,Ogbomoso North,Male,16,1.5,79%,Yes,Tertiary,Yes,1.4,No,44.0,No
+STU-0997,Public,Saki West,Male,16,4.1,81%,Yes,Tertiary,No,3.7,No,54.0,No
+STU-0349,MISSION,Ibarapa Central,Female,16,4.2,97%,No,Secondary,Yes,4.6,No,52.0,No
+STU-0156,Public,Ogbomoso North,Male,18,9.4,99%,NO,Tertiary,No,5.2,No,68.0,Yes
+STU-0887,Public,Ibadan South-West,Male,16,2.4,83%,No,Secondary,Yes,20.0,No,47.0,No
+STU-0587,Mission,Ibadan North,Male,15,14.2,85%,No,Tertiary,No,1.3,No,76.0,Yes
+STU-0970,Public,Ibadan South-West,Female,18,4.0,89%,No,Tertiary,Yes,3.0,Yes,77.0,Yes
+STU-0341,Private,Ibadan North,Female,17,10.0,77%,YES,Primary,Yes,0.6,Yes,50.0,Yes
+STU-0871,Public,Iseyin,Male,16,4.9,79%,No,Tertiary,No,0.5,Yes,60.0,Yes
+STU-0041,Private,Ibadan South-West,Male,16,7.3,72%,Yes,Tertiary,Yes,2.1,Yes,59.0,Yes
+STU-1147,Public,Saki West,Female,17,1.9,74%,Yes,Tertiary,No,0.5,No,33.0,No
+STU-0469, Private,Ibadan North,Male,15,4.1,79%,Yes,Primary,Yes,8.4,Yes,42.0,No
+STU-0060,Private,Ibadan North,Female,17,7.0,86%,No,Primary,Yes,2.2,No,66.0,Yes
+STU-0862,Private,Iseyin,Male,16,7.1,100%,Yes,Primary,Yes,1.3,Yes,60.0,Yes
+STU-0932,Mission,Ibadan North,Female,16,6.6,97%,Yes,Tertiary,No,1.3,Yes,58.0,No
+STU-0422,Public,Ibadan North,Female,17,2.5,74%,No,Tertiary,Yes,2.7,Yes,74.0,Yes
+STU-0121,Public,Ibadan South-West,Male,17,8.7,97%,Yes,Secondary,No,1.7,Yes,60.0,Yes
+STU-0505,Public,Oyo East,Male,17,3.0,77%,Yes,Secondary,Yes,1.0,No,56.0,Yes
+STU-1105,Private,Ibadan South-West,Male,15,,91%,No,Tertiary,Yes,0.8,Yes,62.0,Yes
+STU-0603,Public,Saki West,Female,17,2.8,75%,No,Tertiary,Yes,0.2,No,51.0,Yes
+STU-0116,Mission,Ogbomoso North,Male,17,6.9,100%,Yes,Secondary,No,9.1,Yes,59.0,Yes
+STU-0037,Mission,Ibadan South-West,Male,19,1.5,89%,Yes,Secondary,Yes,2.6,No,87.0,Yes
+STU-0820,Private,Ibadan South-West,Male,16,4.3,100%,Yes,No formal education,No,0.2,Yes,51.0,No
+STU-1179,Private,Ibadan North,Female,17,3.6,87%,No,Secondary,Yes,2.5,No,57.0,Yes
+STU-0859,PRIVATE,Ibarapa Central,Female,16,6.6,82%,Yes,Tertiary,Yes,0.3,Yes,67.0,Yes
+STU-0144,public,Ibarapa Central,Female,17,6.0,86%,Yes,Primary,Yes,2.6,No,33.0,No
+STU-0783,Public,Ibarapa Central,Female,15,8.5,91%,Yes,Secondary,Yes,0.8,Yes,68.0,Yes
+STU-0526,Private,Iseyin,Male,16,8.3,85%,No,Tertiary,Yes,0.2,Yes,50.0,Yes
+STU-0910,Private,Ibadan North,Male,18,17.2,100%,No,Primary,No,2.1,No,55.0,Yes
+STU-1112,Public,Oyo East,Male,18,2.7,64%,No,Tertiary,Yes,1.0,No,49.0,No
+STU-0925,Private,Ibadan North,Female,16,5.1,70%,No,Tertiary,Yes,1.7,No,54.0,Yes
+STU-0155,Mission,Ogbomoso North,Male,15,3.7,79%,No,No formal education,No,0.2,No,,No
+STU-0106,Private,Oyo East,Male,19,,100%,Yes,Tertiary,No,0.5,No,69.0,Yes
+STU-0244,Private,Ibadan South-West,Male,17,3.4,87%,No,Secondary,Yes,6.1,No,52.0,Yes
+STU-0026,Public,Ibadan South-West,Male,16,8.0,86%,No,No formal education,Yes,0.8,Yes,45.0,Yes
+STU-0916,Private,Ibarapa Central,Male,17,5.7,78%,Yes,Tertiary,No,4.9,Yes,75.0,Yes
+STU-0939,Private,Ibarapa Central,Female,15,4.3,81%,Yes,Secondary,No,6.8,Yes,43.0,No
+STU-0627,Private,Oyo East,Male,17,12.8,73%,Yes,Tertiary,Yes,0.9,No,68.0,Yes
+STU-0399,Public,Ogbomoso North,Male,18,12.4,83%,No,Secondary,Yes,0.2,Yes,49.0,Yes
+STU-0703,Public,Ibarapa Central,Female,15,3.0,77%,No,Tertiary,No,1.7,Yes,45.0,Yes
+STU-0124,Private,Oyo East,Male,17,3.0,90%,Yes,Primary,Yes,3.9,No,88.0,Yes
+STU-0923,Public,Ogbomoso North,Female,18,2.8,95%,Yes,Primary,Yes,4.8,No,48.0,Yes
+STU-1154,Public,Oyo East,Female,18,8.1,95%,Yes,Secondary,Yes,4.9,No,57.0,No
+STU-1193,Private,Ibarapa Central,Male,16,6.7,94%,No,Tertiary,Yes,2.6,Yes,41.0,No
+STU-0384,Private,Iseyin,Female,19,4.5,92%,Yes,Secondary,No,4.0,Yes,64.0,Yes
+STU-0115,public,Iseyin,Female,16,9.3,85%,No,Tertiary,Yes,0.3,Yes,50.0,Yes
+STU-0457,Mission,Saki West,Male,18,9.8,88%,YES,Secondary,Yes,11.8,No,51.0,No
+STU-1159,Public,Ibarapa Central,Female,16,8.0,89%,No,Secondary,No,3.6,No,61.0,Yes
+STU-1027,Public,Ogbomoso North,Male,16,1.2,90%,Yes,Secondary,Yes,1.4,Yes,76.0,Yes
+STU-0475,Private,Oyo East,Male,19,7.1,85%,No,Secondary,Yes,5.8,No,34.0,No
+STU-1127,Public,Iseyin,Female,17,8.0,100%,Yes,Tertiary,Yes,12.6,No,46.0,No
+STU-1162,Mission,Saki West,Male,17,4.4,86%,No,Secondary,No,3.5,Yes,73.0,Yes
+STU-0140,Public,Iseyin,Male,16,9.4,63%,Yes,No formal education,Yes,0.2,No,66.0,Yes
+STU-0805,Public,Ogbomoso North,Female,16,5.3,61%,Yes,Primary,Yes,0.9,Yes,47.0,No
+STU-0011,Public,Ibadan South-West,Male,17,10.1,76%,No,Tertiary,No,5.2,Yes,46.0,No
+STU-0354,Private,Iseyin,Male,18,0.9,69%,No,Tertiary,Yes,0.4,No,37.0,No
+STU-0295,Public,Ibadan North,Male,19,9.1,75%,Yes,Tertiary,No,1.2,Yes,51.0,Yes
+STU-0553,Public,Oyo East,Female,16,6.0,80%,No,Tertiary,Yes,5.8,No,59.0,No
+STU-0477,Public,Ibadan South-West,Female,15,4.9,93%,No,Secondary,Yes,2.1,No,68.0,Yes
+STU-0385,Private,Iseyin,Male,17,1.3,100%,No,Tertiary,No,0.9,No,41.0,No
+STU-1197,Public,Iseyin,Female,17,10.3,79%,Yes,Primary,Yes,7.2,Yes,64.0,Yes
+STU-0492,Public,Ogbomoso North,Female,18,7.1,91%,Yes,Tertiary,Yes,2.9,Yes,93.0,Yes
+STU-0723,Private,Ibadan North,Male,16,12.0,85%,No,Secondary,No,2.2,Yes,60.0,Yes
+STU-0264,Public,Ibarapa Central,Male,17,8.6,95%,No,Secondary,Yes,0.5,Yes,40.0,Yes
+STU-0060,Private,Ibadan North,Female,17,7.0,86%,No,Primary,Yes,2.2,No,66.0,Yes
+STU-0869,Public,Ibarapa Central,Female,17,1.5,84%,No,Secondary,No,0.2,No,50.0,Yes
+STU-0289,private,Ogbomoso North,Female,16,1.7,83%,Yes,Secondary,No,0.2,Yes,43.0,No
+STU-0811,Private,Ogbomoso North,Female,16,12.2,80%,No,Primary,Yes,8.0,Yes,75.0,Yes
+STU-0948,Mission,Ogbomoso North,Female,17,3.5,100%,No,Tertiary,No,5.6,Yes,55.0,Yes
+STU-0592,Public,Oyo East,Male,16,,72%,No,Primary,Yes,2.5,Yes,56.0,No
+STU-0577,Public,Oyo East,Male,16,6.8,94%,Yes,Secondary,Yes,0.3,No,93.0,Yes
+STU-0736,Public,Ibadan North,Female,16,13.5,70%,No,Secondary,Yes,1.3,Yes,79.0,Yes
+STU-0804,Private,Oyo East,Female,18,14.4,80%,No,Tertiary,Yes,1.5,No,57.0,Yes
+STU-0520,Private,Saki West,Male,17,9.9,69%,No,Tertiary,No,3.2,Yes,64.0,Yes
+STU-0216,Private,Saki West,Male,17,4.3,100%,No,Primary,Yes,4.3,No,63.0,Yes
+STU-0830,Private,Ibadan South-West,Female,15,,87%,No,Secondary,No,0.3,No,50.0,Yes
+STU-0792,Mission,Ogbomoso North,Female,17,8.0,71%,Yes,Secondary,No,0.6,Yes,86.0,Yes
+STU-1044,Public,Saki West,Female,18,6.7,82%,Yes,Tertiary,No,0.5,No,62.0,No
+STU-0874,Public,Saki West,Male,18,7.9,95%,No,Primary,No,0.7,Yes,56.0,Yes
+STU-0556,Public,Oyo East,Female,16,3.6,79%,Yes,Tertiary,No,3.3,Yes,40.0,Yes
+STU-0556,Public,Oyo East,Female,16,3.6,79%,Yes,Tertiary,No,3.3,Yes,40.0,Yes
+STU-0231,Public,Iseyin,Male,17,8.9,70%,Yes,Primary,Yes,9.4,Yes,35.0,No
+STU-1040,Public,Ogbomoso North,Female,17,5.4,99%,Yes,Tertiary,Yes,4.1,Yes,82.0,Yes
+STU-0841,Public,Oyo East,Female,17,5.2,67%,Yes,Primary,Yes,5.5,Yes,44.0,No
+STU-0171,Public,Ogbomoso North,Female,15,6.8,88%,No,Secondary,Yes,0.3,Yes,89.0,Yes
+STU-0525,Private,Ogbomoso North,Female,15,13.7,99%,Yes,Secondary,No,4.5,No,74.0,Yes
+STU-0554,Public,Saki West,Male,16,11.3,84%,Yes,Secondary,Yes,0.6,Yes,95.0,Yes
+STU-0765,Public,Oyo East,Male,16,5.1,60%,No,Primary,No,1.5,No,60.0,No
+STU-0038,Private,Ibadan North,Male,16,4.2,85%,No,Tertiary,Yes,3.1,Yes,82.0,Yes
+STU-1054,Public,Ibadan North,Male,16,9.0,76%,No,Primary,Yes,1.6,No,56.0,Yes
+STU-0090,Private,Ibadan North,Male,18,10.3,81%,Yes,Tertiary,Yes,0.2,Yes,59.0,Yes
+STU-0582,Mission,Saki West,Female,17,8.9,73%,No,Primary,No,4.2,No,55.0,Yes
+STU-0772,Public,Ibarapa Central,Male,15,9.2,98%,No,Secondary,No,3.2,No,76.0,Yes
+STU-0463,Public,Oyo East,Male,16,5.0,62%,No,No formal education,Yes,4.0,No,33.0,No
+STU-0974,PUBLIC,Ogbomoso North,Female,18,6.8,77%,No,Secondary,Yes,3.5,No,36.0,No
+STU-0283,Public,Saki West,Female,16,8.8,100%,No,Tertiary,No,2.5,No,48.0,No
+STU-0523,Mission,Saki West,Male,18,10.2,73%,Yes,Secondary,Yes,7.8,No,91.0,Yes
+STU-0787,Mission,Ibadan South-West,Female,16,11.8,73%,No,Tertiary,Yes,0.6,No,71.0,Yes
+STU-0167,Public,Ibadan South-West,Male,16,9.3,93%,No,Tertiary,No,12.8,No,50.0,No
+STU-0976,Private,Saki West,Female,17,,92%,No,Primary,No,11.4,Yes,72.0,Yes
+STU-0986,Public,Iseyin,Male,16,1.7,68%,No,Primary,No,3.2,Yes,40.0,Yes
+STU-1111,Mission,Ibadan South-West,Male,18,4.0,89%,Yes,Secondary,No,2.9,Yes,53.0,No
+STU-0503,Public,Ibadan North,Male,16,9.1,90%,Yes,Tertiary,No,4.6,Yes,41.0,No
+STU-0081,Public,Ibadan South-West,Male,18,6.1,94%,No,Secondary,Yes,0.3,No,82.0,Yes
+STU-0415,Mission,Ogbomoso North,Female,16,5.7,91%,Yes,Primary,Yes,10.6,Yes,73.0,Yes
+STU-0979,Private,Ibarapa Central,Male,17,5.8,88%,No,Tertiary,No,4.1,Yes,66.0,Yes
+STU-0446,Private,Ibadan North,Female,18,8.6,83%,NO,Tertiary,Yes,5.9,Yes,82.0,Yes
+STU-0785,Public,Saki West,Male,15,8.7,76%,Yes,Tertiary,No,3.6,No,56.0,Yes
+STU-0595,Public,Saki West,Male,19,7.6,67%,Yes,Tertiary,No,7.8,Yes,53.0,No
+STU-0022,Private,Oyo East,Male,17,5.6,92%,Yes,No formal education,No,1.0,No,78.0,Yes
+STU-0689,Mission,Oyo East,Female,16,10.8,86%,Yes,Secondary,Yes,13.0,Yes,79.0,Yes
+STU-0752,Public,Iseyin,Female,18,7.2,83%,Yes,Secondary,Yes,1.3,No,64.0,Yes
+STU-1078,Public,Ibadan North,Female,16,1.8,82%,No,Secondary,No,4.2,No,39.0,No
+STU-0959,Public,Ibadan South-West,Female,16,6.1,93%,Yes,No formal education,No,5.4,Yes,33.0,No
+STU-0110,Mission,Ibadan North,Male,17,6.4,81%,No,Secondary,No,1.0,No,52.0,No
+STU-0631,Public,Ibadan North,Male,17,2.6,79%,No,Secondary,No,6.0,Yes,58.0,Yes
+STU-1022,Public,Ibadan South-West,Male,17,9.8,72%,No,Tertiary,No,7.3,Yes,60.0,Yes
+STU-1125,Public,Ibadan South-West,Female,18,2.6,100%,No,Primary,Yes,0.2,No,77.0,Yes
+STU-0161,Private,Ibadan North,Female,17,22.8,100%,YES,Secondary,Yes,5.3,No,79.0,Yes
+STU-0152,PRIVATE,Saki West,Female,16,,97%,No,Secondary,No,1.5,No,36.0,No
+STU-0172,mission,Ibarapa Central,Female,17,5.2,100%,No,Tertiary,Yes,5.6,Yes,95.0,Yes
+STU-0952,Private,Ibadan North,Male,17,,86%,No,Secondary,No,4.6,No,29.0,No
+STU-0899,Private,Ibarapa Central,Female,16,10.7,92%,Yes,Secondary,No,0.2,Yes,33.0,No
+STU-1016,Public,Ibadan South-West,Female,18,6.2,81%,No,Secondary,Yes,7.5,No,50.0,No
+STU-0410,Public,Ibadan South-West,Female,16,9.4,94%,No,Secondary,No,0.2,Yes,68.0,No
+STU-0951,Private,Iseyin,Male,17,9.3,76%,No,Primary,Yes,0.2,No,83.0,No
+STU-0782,Public,Saki West,Female,17,2.6,92%,No,Secondary,Yes,1.0,Yes,52.0,No
+STU-0786,Public,Ibarapa Central,Female,17,10.0,65%,Yes,Tertiary,Yes,0.3,Yes,72.0,Yes
+STU-0302,Public,Saki West,Female,17,,87%,Yes,No formal education,No,3.8,Yes,69.0,Yes
+STU-1013,Mission,Oyo East,Male,15,1.5,82%,No,No formal education,Yes,2.4,No,42.0,Yes
+STU-0816,Public,Ibadan South-West,Male,17,5.5,90%,No,Secondary,Yes,2.5,No,68.0,Yes
+STU-0087,Private,Ogbomoso North,Male,18,7.8,80%,YES,No formal education,Yes,4.9,No,48.0,No
+STU-0515,Public,Ogbomoso North,Male,16,,91%,NO,Tertiary,No,1.9,No,55.0,No
+STU-0837,Private,Ibarapa Central,Female,18,8.4,95%,No,Tertiary,Yes,0.7,Yes,57.0,Yes
+STU-0267,Public,Ibadan North,Male,16,27.1,80%,Yes,Secondary,No,9.0,No,99.0,Yes
+STU-0008,Private,Oyo East,Female,16,11.4,81%,Yes,Primary,No,0.8,Yes,,Yes
+STU-0367,Public,Ibarapa Central,Female,18,11.5,94%,NO,Secondary,Yes,3.6,Yes,42.0,No
+STU-0133,Mission,Ogbomoso North,Male,17,10.4,93%,Yes,Tertiary,Yes,2.2,Yes,67.0,Yes
+STU-1107,Public,Oyo East,Female,17,2.7,69%,No,Primary,Yes,3.2,Yes,38.0,No
+STU-0227,Mission,Saki West,Male,15,12.0,86%,No,Primary,No,0.3,No,64.0,Yes
+STU-0506,Private,Saki West,Male,17,,74%,No,Primary,No,1.0,No,20.0,No
+STU-0366,Public,Iseyin,Female,18,2.8,79%,No,Tertiary,No,2.7,No,42.0,No
+STU-1194,Public,Oyo East,Female,16,11.3,75%,No,Primary,Yes,0.2,No,62.0,Yes
+STU-0695,Public,Ibarapa Central,Female,16,4.5,88%,Yes,Secondary,Yes,0.2,No,34.0,No
+STU-0282,Public ,Ibarapa Central,Female,17,1.4,89%,Yes,No formal education,Yes,2.1,No,78.0,Yes
+STU-1042,Public,Ibadan South-West,Male,16,7.4,89%,No,Secondary,Yes,9.0,Yes,78.0,Yes
+STU-0111,Private,Ogbomoso North,Female,16,9.7,96%,No,Tertiary,No,1.5,Yes,77.0,Yes
+STU-0398, Public,Ibarapa Central,Female,17,5.2,86%,No,No formal education,No,1.1,No,46.0,Yes
+STU-0833,Public,Ibadan South-West,Female,17,7.9,100%,No,Tertiary,Yes,1.1,No,57.0,Yes
+STU-0088,Private,Saki West,Female,16,2.6,89%,Yes,Secondary,No,2.8,No,42.0,No
+STU-1093,Private,Ibarapa Central,Male,16,2.5,80%,Yes,Primary,Yes,6.1,No,15.0,No
+STU-0823,Public,Saki West,Female,18,11.8,68%,Yes,Tertiary,Yes,0.7,No,64.0,Yes
+STU-0509,Public,Iseyin,Male,19,1.4,94%,No,Tertiary,Yes,18.9,No,67.0,No
+STU-0359,Private,Saki West,Male,17,2.6,75%,No,No formal education,No,1.6,Yes,56.0,Yes
+STU-0953,Private,Iseyin,Male,17,10.6,87%,Yes,Secondary,Yes,0.2,No,46.0,Yes
+STU-0196,Public,Iseyin,Female,16,3.7,95%,No,No formal education,No,0.5,Yes,65.0,Yes
+STU-1066,Public,Ibadan South-West,Female,17,2.7,77%,Yes,Secondary,Yes,2.5,No,52.0,No
+STU-0598,Public,Ibadan North,Male,17,4.3,63%,No,Secondary,Yes,0.2,No,29.0,No
+STU-0999,Private,Iseyin,Female,16,9.8,94%,No,Secondary,No,5.4,Yes,59.0,No
+STU-0176,Private,Ogbomoso North,Male,15,2.3,96%,Yes,Tertiary,No,1.4,No,50.0,Yes
+STU-0892,Public,Ogbomoso North,Male,18,8.7,77%,Yes,Primary,Yes,4.1,No,55.0,No
+STU-0884,Public,Ibadan South-West,Female,17,10.3,62%,Yes,No formal education,No,5.8,No,54.0,Yes
+STU-0053,Public,Oyo East,Female,17,6.4,100%,No,No formal education,Yes,3.1,No,49.0,Yes
+STU-0057,Private,Saki West,Female,18,11.3,87%,YES,Primary,No,0.7,No,82.0,Yes
+STU-0304,Public,Ibarapa Central,Female,16,7.5,75%,No,Tertiary,No,1.8,Yes,47.0,No
+STU-0221,Public,Saki West,Male,16,8.7,66%,No,Primary,Yes,1.6,Yes,36.0,No
+STU-0018,Public,Ibadan North,Male,18,0.3,77%,Yes,Secondary,No,1.9,Yes,61.0,Yes

@@ -1,0 +1,1101 @@
+farm_id,lga,farm_size_ha,seed_type,fertiliser_kg_per_ha,rainfall,planting_month,soil_quality,irrigation,pesticide_used,extension_visits,farmer_experience_yrs,cooperative_member,yield_t_per_ha,high_input_flag
+FARM-0089,Oyo West,8.4,Hybrid,62.0,897,March,Good,No,Yes,2,13.0,No,2.65,0
+FARM-0829,Ogbomoso North,0.6,Local,127.0,863,April,Fair,No,No,1,13.0,Yes,1.61,0
+FARM-0122,Akinyele,2.2,Local,236.0,1066,May,Fair,No,No,2,11.0,No,1.78,0
+FARM-0602,Ibarapa East,5.1,Improved,210.0,1462,May,Good,Yes,No,3,18.0,Yes,3.92,0
+FARM-0733,Saki West,1.3,Local,281.0,875,May,Fair,No,Yes,2,25.0,No,2.17,0
+FARM-0613,Ibarapa East,3.2,Hybrid,133.0,1018,April,Fair,No,Yes,0,32.0,No,3.19,0
+FARM-0868,Saki West,3.9,Improved,298.0,790,April,Fair,No,No,1,1.0,Yes,1.71,0
+FARM-0885,Iseyin,2.2,Improved,179.0,1111,April,Poor,No,No,3,13.0,Yes,3.41,0
+FARM-0493,Iseyin,3.7,Local,278.0,1073,April,Fair,Yes,Yes,3,12.0,No,2.28,1
+FARM-0685,Saki West,1.0,Improved,186.0,1200,March,Fair,No,No,1,15.0,Yes,2.78,0
+FARM-0067,Ogbomoso North,1.2,Hybrid,161.0,1481,May,Good,No,Yes,0,10.0,No,4.55,0
+FARM-1014,Saki West,4.3,Hybrid,164.0,1264,May,Fair,No,No,0,7.0,No,3.02,0
+FARM-0289,Ogbomoso North,2.3,Improved,240.0,1276,May,Fair,No,No,3,6.0,No,3.27,0
+FARM-0759,Ibarapa East,15.2,Local,71.0,1229,March,Fair,No,No,1,10.0,Yes,1.54,0
+FARM-0471,Iseyin,1.2,Hybrid,84.0,943,April,Good,Yes,No,2,11.0,Yes,3.84,0
+FARM-0601,Ogbomoso North,3.0,Improved,53.0,1255,May,Poor,No,Yes,1,22.0,Yes,2.74,0
+FARM-0036,Saki West,2.1,Improved,58.0,1196,April,Poor,No,No,0,15.0,Yes,2.0,0
+FARM-0913,Ibarapa East,1.5,Improved,179.0,1058,April,Fair,No,No,3,4.0,Yes,2.02,0
+FARM-0038,Ogbomoso North,5.8,Local,57.0,1357,May,Fair,No,Yes,1,6.0,Yes,1.91,0
+FARM-0108,Ibarapa East,1.0,Local,244.0,670,April,Good,No,No,0,2.0,No,0.82,0
+FARM-0865,Kishi (Irepo),1.9,Local,237.0,1009,March,Fair,Yes,Yes,1,27.0,No,2.87,1
+FARM-0315,Saki West,2.8,Local,356.0,1195,April,Poor,Yes,No,5,31.0,No,2.93,0
+FARM-0041,Saki West,3.9,Hybrid,37.0,927,April,Fair,No,Yes,0,13.0,Yes,2.05,0
+FARM-0015,Akinyele,3.5,Local,129.0,1144,June,Fair,No,No,4,12.0,No,1.49,0
+FARM-0218,Ogbomoso North,5.6,Local,130.0,1260,May,Fair,No,No,2,25.0,No,2.59,0
+FARM-0379,Saki West,0.8,Local,124.0,1240,March,Good,No,Yes,0,26.0,No,2.79,0
+FARM-0058,Ogbomoso North,1.4,Improved,287.0,911,April,Fair,No,No,3,18.0,Yes,2.7,0
+FARM-0208,Oyo West,2.2,Improved,140.0,774,April,Good,No,No,1,5.0,Yes,1.99,0
+FARM-0541,Saki West,3.1,Hybrid,179.0,1367,March,Fair,No,No,0,23.0,Yes,3.84,0
+FARM-0241,Ogbomoso North,1.4,Local,285.0,1286,May,Fair,No,No,1,15.0,No,2.59,0
+FARM-0755,Ibarapa East,11.9,Hybrid,80.0,1439,April,Fair,No,Yes,0,4.0,No,3.05,0
+FARM-0694,Ogbomoso North,1.5,Improved,146.0,1200,April,Fair,No,Yes,2,1.0,No,2.91,0
+FARM-0968,Saki West,1.6,Improved,179.0,1251,March,Good,No,No,2,22.0,No,3.25,0
+FARM-0101,Iseyin,0.8,Local,206.0,1110,June,Fair,No,Yes,2,14.0,No,1.75,0
+FARM-0328,Oyo West,3.3,Improved,301.0,1037,May,Poor,No,No,1,1.0,Yes,1.87,0
+FARM-0031,Ogbomoso North,1.9,Local,80.0,1248,April,Fair,No,Yes,4,18.0,Yes,2.29,0
+FARM-0425,Oyo West,1.8,Improved,75.0,1368,May,Fair,No,No,0,33.0,No,2.74,0
+FARM-0607,Ibarapa East,1.5,Improved,152.0,1310,April,Fair,No,Yes,0,18.0,Yes,3.22,0
+FARM-0075,Saki West,5.8,Hybrid,222.0,961,May,Fair,No,No,7,1.0,Yes,4.2,0
+FARM-0843,Saki West,4.6,Improved,273.0,811,June,Good,No,No,0,12.0,No,1.46,0
+FARM-0608,Iseyin,8.1,Improved,224.0,1304,April,Poor,Yes,No,1,17.0,Yes,3.25,0
+FARM-0757,Ibarapa East,0.5,Hybrid,193.0,1700,April,Fair,No,Yes,4,18.0,Yes,3.53,0
+FARM-0802,Iseyin,1.4,Improved,182.0,872,April,Fair,No,No,0,9.0,No,2.3,0
+FARM-0935,Oyo West,4.4,Local,97.0,989,May,Fair,No,Yes,1,9.0,No,0.94,0
+FARM-0229,Kishi (Irepo),7.0,Improved,138.0,1338,April,Fair,No,No,2,21.0,Yes,2.64,0
+FARM-0811,Akinyele,6.2,Local,209.0,1384,April,Fair,No,Yes,1,13.0,No,2.95,0
+FARM-0129,Akinyele,9.8,Hybrid,277.0,1076,April,Good,No,No,1,18.0,No,3.64,0
+FARM-0281,Kishi (Irepo),1.9,Local,261.0,966,April,Good,Yes,Yes,0,14.0,No,2.71,1
+FARM-0377,Ogbomoso North,5.1,Local,253.0,1312,April,Poor,No,No,1,4.0,Yes,2.62,0
+FARM-0752,Kishi (Irepo),3.0,Local,265.0,819,May,Good,No,No,2,11.0,Yes,1.53,0
+FARM-0526,Saki West,4.1,Hybrid,178.0,973,May,Fair,No,No,2,9.0,No,3.22,0
+FARM-0653,Saki West,6.5,Local,261.0,1425,March,Fair,Yes,No,2,19.0,No,2.63,0
+FARM-0576,Akinyele,2.9,Local,276.0,1362,April,Poor,No,No,3,3.0,No,2.3,0
+FARM-1041,Akinyele,3.6,Local,68.0,1142,March,Good,No,Yes,2,23.0,Yes,2.45,0
+FARM-0458,Kishi (Irepo),3.9,Improved,125.0,1250,May,Good,No,Yes,3,13.0,Yes,2.97,0
+FARM-0165,Iseyin,3.5,Hybrid,161.0,1079,April,Fair,No,No,1,7.0,Yes,3.5,0
+FARM-0744,Ibarapa East,0.9,Improved,110.0,1189,April,Fair,No,Yes,1,25.0,Yes,3.4,0
+FARM-0111,Ibarapa East,3.0,Improved,139.0,1167,June,Good,No,Yes,0,10.0,No,2.63,0
+FARM-0417,Oyo West,2.4,Improved,297.0,1039,April,Poor,No,No,2,2.0,Yes,2.32,0
+FARM-0663,Ibarapa East,10.2,Improved,116.0,1237,April,Poor,No,Yes,0,14.0,Yes,2.65,0
+FARM-0367,Ogbomoso North,3.4,Local,183.0,1456,May,Fair,No,No,0,13.0,No,2.61,0
+FARM-0612,Kishi (Irepo),2.0,Improved,174.0,1498,May,Fair,No,Yes,2,1.0,No,3.33,0
+FARM-0763,Ogbomoso North,1.9,Hybrid,249.0,1127,April,Poor,No,No,4,9.0,No,3.81,0
+FARM-0956,Ibarapa East,1.4,Improved,169.0,1150,March,Fair,No,No,1,12.0,No,3.51,0
+FARM-0892,Kishi (Irepo),7.0,Improved,208.0,805,April,Fair,No,No,2,17.0,No,2.33,0
+FARM-0835,Ogbomoso North,8.9,Improved,379.0,1436,June,Good,Yes,No,2,1.0,No,3.99,0
+FARM-0008,Oyo West,2.7,Hybrid,179.0,808,April,Good,No,Yes,1,18.0,Yes,3.05,0
+FARM-0846,Ibarapa East,4.2,Hybrid,135.0,1197,April,Fair,No,No,2,9.0,Yes,3.88,0
+FARM-0522,Oyo West,2.2,Improved,214.0,1491,April,Good,Yes,No,3,10.0,Yes,3.57,0
+FARM-0910,Akinyele,1.1,Improved,331.0,1303,May,Good,No,No,3,3.0,Yes,3.63,0
+FARM-0351,Saki West,1.4,Local,309.0,994,April,Poor,No,Yes,1,8.0,No,2.11,0
+FARM-0553,Kishi (Irepo),3.6,Improved,199.0,1005,April,Good,No,Yes,1,24.0,No,3.08,0
+FARM-1098,Akinyele,3.7,Hybrid,51.0,1174,March,Fair,Yes,No,2,8.0,Yes,3.87,0
+FARM-1022,Kishi (Irepo),1.2,Local,126.0,981,April,Poor,No,No,0,12.0,Yes,1.73,0
+FARM-1100,Oyo West,8.8,Improved,124.0,773,March,Poor,Yes,No,1,19.0,No,1.73,0
+FARM-0925,Kishi (Irepo),1.4,Local,127.0,1356,March,Good,No,Yes,2,1.0,No,2.39,0
+FARM-0245,Iseyin,2.0,Hybrid,74.0,1000,May,Poor,No,No,1,12.0,Yes,2.2,0
+FARM-0861,Kishi (Irepo),1.5,Improved,211.0,775,June,Fair,No,Yes,2,1.0,No,1.78,0
+FARM-0561,Ibarapa East,1.7,Local,270.0,769,April,Good,No,Yes,2,11.0,No,1.7,0
+FARM-0464,Ibarapa East,2.5,Improved,197.0,1246,April,Fair,No,Yes,2,22.0,No,3.36,0
+FARM-0392,Ogbomoso North,2.2,Hybrid,160.0,1447,May,Good,No,Yes,2,27.0,Yes,4.3,0
+FARM-0780,Saki West,3.1,Hybrid,108.0,1082,May,Poor,No,Yes,2,14.0,Yes,3.04,0
+FARM-0719,Ogbomoso North,1.5,Local,336.0,1187,May,Fair,No,No,3,12.0,No,2.45,0
+FARM-0299,Akinyele,2.6,Local,208.0,1651,June,Fair,No,Yes,0,7.0,Yes,2.21,0
+FARM-0091,Oyo West,0.9,Hybrid,131.0,1197,April,Fair,No,Yes,2,17.0,No,3.64,0
+FARM-0466,Ogbomoso North,2.7,Improved,189.0,1154,May,Fair,No,Yes,3,7.0,Yes,2.92,0
+FARM-0442,Ibarapa East,0.6,Hybrid,78.0,1285,April,Good,Yes,Yes,3,14.0,No,4.6,1
+FARM-0664,Oyo West,1.9,Improved,50.0,953,April,Fair,No,No,0,4.0,Yes,2.03,0
+FARM-1059,Oyo West,2.3,Improved,21.0,1484,May,Good,No,No,1,12.0,No,2.7,0
+FARM-0434,Ogbomoso North,2.5,Hybrid,127.0,1129,April,Fair,No,Yes,0,1.0,No,3.17,0
+FARM-0540,Akinyele,1.6,Improved,166.0,998,March,Poor,No,Yes,1,1.0,Yes,2.65,0
+FARM-1000,Ogbomoso North,1.6,Hybrid,228.0,1021,April,Fair,No,Yes,1,21.0,Yes,3.61,0
+FARM-0938,Kishi (Irepo),1.6,Hybrid,248.0,1433,April,Good,No,No,1,13.0,No,4.11,0
+FARM-0904,Oyo West,3.4,Improved,127.0,1193,May,Fair,No,No,0,23.0,Yes,3.55,0
+FARM-0193,Iseyin,6.1,Hybrid,94.0,1192,April,Poor,No,Yes,1,9.0,No,3.12,0
+FARM-0862,Ibarapa East,1.5,Local,210.0,1278,June,Good,Yes,No,2,24.0,No,3.6,0
+FARM-0959,Ogbomoso North,3.0,Hybrid,224.0,1214,May,Good,No,Yes,0,28.0,Yes,4.54,0
+FARM-0280,Ogbomoso North,0.7,Local,222.0,925,June,Fair,No,Yes,4,22.0,Yes,2.59,0
+FARM-0078,Oyo West,3.9,Improved,237.0,1091,May,Good,No,Yes,4,19.0,No,3.45,0
+FARM-1094,Kishi (Irepo),5.8,Local,223.0,1297,April,Poor,No,Yes,1,22.0,No,2.78,0
+FARM-1043,Kishi (Irepo),1.3,Hybrid,202.0,1406,May,Fair,No,Yes,4,14.0,Yes,4.48,0
+FARM-0723,Kishi (Irepo),0.9,Hybrid,203.0,1088,April,Poor,Yes,Yes,2,18.0,No,3.67,1
+FARM-1023,Ibarapa East,1.5,Improved,252.0,1057,April,Fair,Yes,Yes,2,12.0,No,3.08,1
+FARM-0692,Oyo West,1.0,Local,179.0,1192,March,Good,No,Yes,1,14.0,Yes,3.44,0
+FARM-0172,Iseyin,3.3,Improved,277.0,1134,April,Poor,No,Yes,2,5.0,No,3.06,0
+FARM-0634,Oyo West,1.6,Improved,236.0,1072,May,Poor,Yes,Yes,1,1.0,Yes,3.02,1
+FARM-0233,Oyo West,2.3,Improved,75.0,1085,May,Poor,No,No,1,8.0,No,2.11,0
+FARM-0077,Akinyele,4.6,Local,313.0,1584,April,Good,No,No,1,17.0,Yes,2.52,0
+FARM-0689,Kishi (Irepo),4.1,Hybrid,243.0,1310,April,Good,No,Yes,1,30.0,No,4.68,0
+FARM-0851,Akinyele,1.4,Hybrid,204.0,1098,May,Fair,No,No,4,10.0,No,3.88,0
+FARM-1021,Kishi (Irepo),2.0,Hybrid,231.0,1267,April,Poor,No,Yes,0,23.0,No,3.87,0
+FARM-0531,Saki West,1.2,Improved,307.0,986,April,Poor,No,No,1,1.0,No,2.1,0
+FARM-0574,Kishi (Irepo),3.9,Hybrid,181.0,908,June,Poor,No,Yes,1,12.0,No,3.1,0
+FARM-0687,Akinyele,1.3,Hybrid,176.0,1432,April,Fair,No,Yes,2,15.0,Yes,3.79,0
+FARM-0563,Akinyele,1.9,Improved,150.0,934,May,Good,No,No,2,9.0,No,3.08,0
+FARM-0080,Ibarapa East,1.7,Hybrid,156.0,1541,May,Fair,No,No,2,15.0,Yes,4.35,0
+FARM-0506,Saki West,5.2,Improved,434.0,900,May,Poor,No,No,1,24.0,No,2.16,0
+FARM-0677,Oyo West,1.3,Hybrid,128.0,1345,April,Poor,No,No,2,23.0,No,3.44,0
+FARM-0658,Oyo West,1.9,Hybrid,253.0,1458,April,Poor,No,Yes,0,6.0,Yes,3.85,0
+FARM-0094,Ibarapa East,5.1,Improved,257.0,1498,May,Good,No,Yes,0,13.0,Yes,3.34,0
+FARM-0858,Ibarapa East,1.8,Local,179.0,866,May,Poor,No,No,1,6.0,No,0.93,0
+FARM-0226,Ibarapa East,4.7,Hybrid,215.0,1285,April,Fair,No,Yes,3,15.0,No,4.13,0
+FARM-0369,Ibarapa East,7.9,Local,253.0,1545,May,Fair,No,No,1,11.0,No,2.09,0
+FARM-1056,Akinyele,1.4,Improved,0.0,1508,April,Fair,No,No,1,9.0,Yes,1.95,0
+FARM-0979,Ibarapa East,2.8,Hybrid,129.0,1279,June,Fair,No,Yes,1,15.0,No,3.77,0
+FARM-0371,Ogbomoso North,5.2,Local,227.0,1147,April,Fair,No,No,0,10.0,No,2.46,0
+FARM-1029,Saki West,1.1,Improved,173.0,1080,May,Fair,No,No,3,15.0,No,3.37,0
+FARM-0960,Kishi (Irepo),6.5,Improved,169.0,1063,April,Poor,No,Yes,0,12.0,Yes,2.92,0
+FARM-0088,Ogbomoso North,2.4,Improved,349.0,875,June,Poor,No,No,2,21.0,Yes,1.7,0
+FARM-0296,Kishi (Irepo),1.3,Hybrid,94.0,1443,May,Poor,Yes,No,1,7.0,Yes,3.69,0
+FARM-0406,Ogbomoso North,1.2,Improved,190.0,1112,May,Fair,No,Yes,2,18.0,No,3.41,0
+FARM-0727,Ibarapa East,2.0,Local,205.0,760,May,Fair,No,No,2,1.0,Yes,1.53,0
+FARM-0905,Oyo West,10.6,Improved,197.0,1510,April,Poor,No,No,1,13.0,No,3.26,0
+FARM-0921,Oyo West,1.2,Hybrid,195.0,1322,March,Poor,No,No,2,7.0,No,3.75,0
+FARM-0822,Akinyele,2.0,Local,191.0,1219,April,Good,No,Yes,3,19.0,No,2.76,0
+FARM-0009,Iseyin,12.9,Local,241.0,1376,May,Poor,No,Yes,0,10.0,Yes,3.32,0
+FARM-0872,Oyo West,4.2,Local,150.0,977,March,Poor,No,No,1,30.0,No,1.96,0
+FARM-0397,Akinyele,2.7,Hybrid,123.0,1513,March,Good,No,Yes,3,14.0,No,4.37,0
+FARM-0708,Akinyele,1.6,Local,83.0,680,April,Fair,No,Yes,0,10.0,No,0.3,0
+FARM-0085,Ogbomoso North,3.5,Local,161.0,1082,May,Good,No,Yes,5,18.0,No,2.71,0
+FARM-0267,Ogbomoso North,2.4,Local,133.0,1215,March,Fair,No,Yes,0,9.0,Yes,2.11,0
+FARM-0513,Ogbomoso North,1.2,Hybrid,154.0,842,May,Fair,No,Yes,2,8.0,No,3.07,0
+FARM-0043,Ogbomoso North,4.1,Local,336.0,911,April,Poor,No,Yes,4,10.0,Yes,2.32,0
+FARM-0202,Saki West,0.6,Improved,194.0,1364,April,Fair,No,No,0,18.0,No,3.34,0
+FARM-0272,Ogbomoso North,1.3,Local,292.0,1012,April,Fair,No,No,2,20.0,Yes,2.38,0
+FARM-1031,Saki West,4.3,Improved,40.0,1183,April,Poor,No,Yes,1,17.0,No,2.63,0
+FARM-0039,Ogbomoso North,6.4,Local,27.0,698,April,Fair,No,Yes,2,11.0,No,0.55,0
+FARM-0562,Oyo West,0.8,Improved,292.0,1336,April,Fair,No,Yes,3,12.0,No,3.88,0
+FARM-0955,Ogbomoso North,5.2,Improved,199.0,972,April,Good,No,Yes,2,14.0,No,3.09,0
+FARM-0186,Oyo West,1.3,Improved,179.0,1319,March,Good,No,Yes,2,10.0,No,3.53,0
+FARM-0690,Kishi (Irepo),3.1,Hybrid,212.0,753,April,Poor,No,No,1,4.0,Yes,2.18,0
+FARM-0007,Kishi (Irepo),7.4,Local,92.0,1127,June,Fair,No,No,3,18.0,No,1.4,0
+FARM-0139,Akinyele,3.2,Local,129.0,1367,March,Good,Yes,Yes,0,18.0,No,2.94,1
+FARM-0472,Ogbomoso North,0.0,Local,179.0,1632,May,Fair,No,No,0,7.0,No,1.79,0
+FARM-1039,Ibarapa East,3.7,Local,179.0,1045,March,Poor,No,Yes,0,25.0,No,1.44,0
+FARM-0314,Ogbomoso North,3.1,Improved,255.0,723,March,Good,No,Yes,1,17.0,No,2.56,0
+FARM-0509,Oyo West,2.1,Local,185.0,989,April,Fair,No,No,2,6.0,No,2.22,0
+FARM-0715,Akinyele,1.8,Improved,211.0,1196,June,Fair,No,No,1,15.0,No,3.17,0
+FARM-0316,Saki West,2.7,Improved,270.0,1578,June,Poor,Yes,No,0,32.0,No,3.07,0
+FARM-1082,Ogbomoso North,1.1,Improved,356.0,1102,May,Fair,No,No,0,4.0,No,3.2,0
+FARM-0305,Iseyin,1.0,Improved,211.0,1100,April,Fair,No,Yes,0,16.0,No,3.33,0
+FARM-0035,Ogbomoso North,1.4,Improved,226.0,1020,April,Good,No,Yes,2,3.0,No,3.06,0
+FARM-0640,Ibarapa East,3.5,Hybrid,44.0,1123,May,Fair,No,Yes,2,20.0,No,3.5,0
+FARM-0056,Iseyin,7.5,Local,110.0,1006,March,Fair,No,No,1,4.0,Yes,1.84,0
+FARM-0696,Iseyin,0.8,Improved,17.0,1609,April,Fair,No,Yes,1,4.0,No,2.88,0
+FARM-0065,Iseyin,3.4,Improved,188.0,1012,April,Good,Yes,Yes,2,20.0,No,3.4,1
+FARM-0700,Ibarapa East,1.6,Hybrid,7.0,1544,June,Fair,No,Yes,2,1.0,No,2.88,0
+FARM-0095,Ogbomoso North,1.7,Improved,18.0,1627,April,Fair,No,No,0,21.0,No,1.97,0
+FARM-1089,Iseyin,1.3,Hybrid,149.0,1227,April,Poor,No,Yes,1,1.0,Yes,3.65,0
+FARM-0931,Ibarapa East,4.6,Local,189.0,1525,March,Fair,No,No,2,15.0,Yes,2.24,0
+FARM-0348,Akinyele,7.8,Hybrid,248.0,1384,May,Fair,No,Yes,2,9.0,No,3.98,0
+FARM-1096,Iseyin,3.7,Improved,131.0,1395,April,Fair,Yes,Yes,1,21.0,Yes,3.73,1
+FARM-0354,Akinyele,0.5,Improved,67.0,1066,May,Fair,No,Yes,0,26.0,No,3.05,0
+FARM-0401,Akinyele,7.6,Hybrid,274.0,1196,March,Fair,No,Yes,4,1.0,Yes,4.49,0
+FARM-0423,Saki West,3.8,Improved,235.0,858,May,Fair,No,Yes,0,6.0,Yes,3.29,0
+FARM-0647,Ogbomoso North,2.2,Local,13.0,1598,May,Good,No,No,0,12.0,No,1.39,0
+FARM-0179,Akinyele,4.0,Improved,151.0,1268,June,Poor,Yes,No,2,19.0,No,3.06,0
+FARM-0381,Ogbomoso North,1.6,Improved,158.0,1230,April,Fair,No,No,0,7.0,No,2.72,0
+FARM-0670,Ibarapa East,4.5,Improved,254.0,1016,April,Fair,No,Yes,1,5.0,No,3.18,0
+FARM-0819,Ogbomoso North,2.6,Hybrid,193.0,1154,March,Fair,No,No,0,9.0,No,3.6,0
+FARM-0902,Akinyele,4.8,Improved,174.0,1164,June,Poor,No,Yes,4,15.0,Yes,2.86,0
+FARM-0901,Saki West,8.2,Local,219.0,1093,May,Fair,No,Yes,1,15.0,No,2.66,0
+FARM-0599,Akinyele,0.9,Local,353.0,1379,April,Good,Yes,No,1,14.0,No,3.1,0
+FARM-0652,Ogbomoso North,3.8,Local,148.0,1069,May,Good,No,Yes,1,1.0,No,2.45,0
+FARM-0420,Akinyele,1.8,Improved,274.0,600,April,Fair,No,Yes,2,6.0,Yes,1.67,0
+FARM-0709,Akinyele,2.8,Improved,180.0,1338,May,Poor,No,Yes,1,15.0,No,3.2,0
+FARM-0992,Ibarapa East,4.7,Improved,69.0,1156,April,Good,No,No,2,1.0,Yes,2.71,0
+FARM-0049,Kishi (Irepo),1.1,Improved,189.0,1230,June,Fair,No,No,2,14.0,No,3.5,0
+FARM-0827,Saki West,3.1,Improved,44.0,1400,April,Poor,No,No,3,1.0,No,2.57,0
+FARM-0335,Iseyin,0.8,Hybrid,165.0,1040,May,Poor,No,Yes,1,11.0,Yes,3.31,0
+FARM-0503,Ogbomoso North,2.8,Local,162.0,1658,May,Good,No,No,2,1.0,Yes,2.56,0
+FARM-0437,Ogbomoso North,4.0,Improved,236.0,1034,March,Poor,No,Yes,1,19.0,No,2.66,0
+FARM-0123,Ibarapa East,1.0,Hybrid,204.0,1040,March,Fair,No,Yes,0,21.0,Yes,3.62,0
+FARM-0580,Kishi (Irepo),3.0,Local,36.0,1074,April,Fair,No,Yes,2,12.0,Yes,1.16,0
+FARM-0856,Ogbomoso North,1.2,Local,191.0,1198,March,Fair,No,Yes,3,19.0,No,2.67,0
+FARM-0212,Ogbomoso North,5.7,Improved,270.0,1097,May,Good,No,No,2,15.0,No,3.42,0
+FARM-0181,Akinyele,4.2,Hybrid,156.0,1129,April,Good,No,No,2,2.0,No,3.45,0
+FARM-0349,Akinyele,7.4,Hybrid,226.0,1051,May,Fair,No,No,3,19.0,No,4.08,0
+FARM-0748,Kishi (Irepo),8.5,Hybrid,212.0,1427,April,Fair,No,No,2,11.0,Yes,3.48,0
+FARM-0985,Saki West,2.2,Improved,58.0,1036,June,Poor,No,No,3,14.0,No,2.06,0
+FARM-0403,Saki West,1.9,Improved,225.0,976,March,Poor,No,No,1,13.0,No,1.71,0
+FARM-0796,Ibarapa East,1.7,Local,0.0,1315,May,Fair,No,Yes,1,5.0,Yes,2.55,0
+FARM-0173,Kishi (Irepo),3.4,Local,225.0,933,May,Good,No,Yes,2,12.0,No,3.0,0
+FARM-0204,Ibarapa East,1.9,Local,197.0,771,April,Poor,No,No,1,19.0,Yes,1.09,0
+FARM-1002,Iseyin,0.6,Local,204.0,953,May,Fair,No,No,2,20.0,No,2.29,0
+FARM-0558,Oyo West,3.6,Hybrid,132.0,1573,April,Good,Yes,No,1,9.0,Yes,4.27,0
+FARM-0587,Saki West,5.1,Local,123.0,1483,March,Good,No,Yes,0,9.0,No,2.36,0
+FARM-0863,Oyo West,1.8,Improved,117.0,1344,May,Good,No,Yes,1,10.0,No,3.02,0
+FARM-0201,Akinyele,3.4,Improved,124.0,1422,April,Fair,Yes,No,3,15.0,No,2.96,0
+FARM-0268,Akinyele,5.8,Improved,288.0,1412,April,Good,No,Yes,1,10.0,No,3.92,0
+FARM-0797,Ibarapa East,1.0,Local,116.0,911,April,Fair,No,Yes,2,10.0,Yes,1.85,0
+FARM-0978,Akinyele,6.2,Improved,128.0,1170,March,Poor,No,No,5,28.0,Yes,2.82,0
+FARM-0521,Oyo West,1.8,Local,101.0,1220,April,Good,No,No,5,18.0,No,2.61,0
+FARM-0847,Oyo West,3.4,Improved,173.0,1208,April,Fair,No,No,0,1.0,No,2.78,0
+FARM-0161,Oyo West,4.2,Improved,141.0,1166,April,Poor,No,Yes,0,7.0,No,2.88,0
+FARM-0940,Iseyin,1.9,Improved,198.0,1380,April,Good,Yes,No,1,10.0,No,3.5,0
+FARM-0259,Saki West,0.5,Improved,179.0,1217,June,Fair,No,Yes,1,23.0,No,3.13,0
+FARM-0366,Ogbomoso North,1.0,Hybrid,215.0,1466,April,Good,No,Yes,3,25.0,No,4.94,0
+FARM-0996,Saki West,1.5,Hybrid,233.0,1017,April,Good,No,No,1,20.0,No,3.54,0
+FARM-0185,Oyo West,3.2,Hybrid,315.0,766,April,Fair,No,No,1,13.0,Yes,2.85,0
+FARM-1093,Oyo West,1.1,Local,188.0,1304,June,Fair,No,Yes,2,22.0,No,2.07,0
+FARM-1062,Kishi (Irepo),2.6,Local,53.0,1314,April,Fair,No,No,1,14.0,No,1.68,0
+FARM-1040,Akinyele,2.4,Improved,80.0,1089,March,Poor,No,No,1,22.0,Yes,2.52,0
+FARM-0903,Ibarapa East,10.1,Improved,117.0,1647,April,Fair,No,No,3,13.0,No,2.44,0
+FARM-0295,Akinyele,2.6,Improved,196.0,960,April,Fair,No,No,4,17.0,No,2.75,0
+FARM-0109,Saki West,1.9,Improved,153.0,1335,May,Good,No,Yes,0,9.0,No,2.89,0
+FARM-0169,Oyo West,2.2,Local,195.0,1174,April,Fair,Yes,Yes,1,16.0,Yes,3.1,1
+FARM-0197,Saki West,0.9,Hybrid,0.0,1224,April,Good,No,Yes,3,13.0,No,3.46,0
+FARM-0649,Oyo West,0.7,Improved,55.0,1136,June,Fair,No,No,0,18.0,No,2.93,0
+FARM-0600,Ibarapa East,3.8,Improved,120.0,1167,May,Good,Yes,Yes,0,9.0,No,3.22,1
+FARM-0777,Iseyin,7.8,Improved,192.0,997,March,Fair,No,No,3,25.0,Yes,3.3,0
+FARM-0841,Ogbomoso North,5.1,Hybrid,208.0,1236,April,Fair,No,Yes,5,5.0,No,4.39,0
+FARM-0166,Iseyin,1.4,Hybrid,200.0,1088,April,Fair,No,Yes,1,17.0,No,3.52,0
+FARM-0934,Iseyin,0.5,Local,208.0,942,March,Poor,No,Yes,1,18.0,Yes,1.63,0
+FARM-0730,Oyo West,1.3,Improved,162.0,1258,May,Fair,No,No,1,14.0,Yes,2.62,0
+FARM-0603,Oyo West,1.2,Improved,253.0,646,May,Fair,No,Yes,1,11.0,No,1.43,0
+FARM-0452,Iseyin,9.4,Local,269.0,1062,April,Good,No,Yes,2,13.0,No,3.33,0
+FARM-0528,Akinyele,3.1,Improved,143.0,1096,March,Good,No,Yes,1,23.0,Yes,3.34,0
+FARM-1019,Saki West,4.5,Local,105.0,1045,May,Poor,No,No,1,18.0,No,1.85,0
+FARM-0864,Saki West,3.2,Local,121.0,775,April,Poor,Yes,Yes,0,18.0,No,1.24,1
+FARM-0943,Oyo West,0.6,Improved,235.0,1301,June,Fair,No,Yes,2,1.0,No,3.34,0
+FARM-0478,Kishi (Irepo),3.4,Improved,171.0,1137,May,Poor,No,No,3,26.0,Yes,3.11,0
+FARM-0771,Kishi (Irepo),2.8,Improved,0.0,1184,April,Fair,No,Yes,2,11.0,No,2.54,0
+FARM-0311,Saki West,2.7,Improved,147.0,1188,April,Fair,No,Yes,0,13.0,No,3.39,0
+FARM-0479,Iseyin,3.0,Local,168.0,1252,March,Poor,No,No,3,29.0,No,1.64,0
+FARM-0074,Ogbomoso North,3.6,Hybrid,192.0,1394,April,Poor,No,Yes,1,24.0,Yes,4.16,0
+FARM-1086,Ogbomoso North,1.3,Improved,238.0,851,May,Poor,No,Yes,0,19.0,No,1.98,0
+FARM-1095,Iseyin,4.6,Improved,177.0,1182,May,Poor,No,Yes,1,22.0,Yes,3.25,0
+FARM-1044,Oyo West,1.5,Hybrid,303.0,1295,March,Fair,No,Yes,0,1.0,No,4.0,0
+FARM-0441,Ibarapa East,21.6,Improved,59.0,1479,May,Good,No,Yes,1,1.0,No,2.87,0
+FARM-0385,Ogbomoso North,0.6,Improved,75.0,1215,April,Fair,No,No,3,19.0,No,3.04,0
+FARM-0459,Saki West,4.2,Local,175.0,1165,May,Fair,No,No,1,20.0,No,2.4,0
+FARM-0761,Oyo West,3.6,Local,221.0,702,May,Good,No,Yes,3,20.0,Yes,1.83,0
+FARM-0158,Kishi (Irepo),0.8,Improved,137.0,1389,March,Poor,No,Yes,1,16.0,No,3.15,0
+FARM-0713,Kishi (Irepo),1.5,Hybrid,179.0,1457,May,Fair,No,Yes,1,16.0,Yes,3.86,0
+FARM-0592,Oyo West,1.4,Hybrid,239.0,907,May,Poor,Yes,Yes,0,9.0,No,2.66,1
+FARM-0454,Akinyele,7.9,Improved,194.0,1262,June,Good,No,Yes,1,12.0,No,3.53,0
+FARM-0447,Akinyele,4.4,Hybrid,179.0,1202,May,Fair,No,Yes,2,24.0,No,4.18,0
+FARM-0500,Ibarapa East,3.6,Local,193.0,1476,June,Fair,No,Yes,1,3.0,No,2.09,0
+FARM-0629,Ogbomoso North,4.1,Hybrid,284.0,1003,April,Fair,Yes,Yes,1,5.0,No,3.67,1
+FARM-0717,Saki West,1.6,Improved,224.0,1270,May,Fair,No,No,2,14.0,No,2.59,0
+FARM-0339,Ogbomoso North,4.3,Hybrid,191.0,1178,May,Poor,No,Yes,3,17.0,No,3.92,0
+FARM-0547,Ogbomoso North,2.2,Improved,237.0,987,March,Fair,No,No,0,3.0,No,2.34,0
+FARM-0341,Akinyele,3.3,Improved,63.0,1425,March,Fair,No,No,1,12.0,Yes,2.53,0
+FARM-0282,Kishi (Irepo),2.8,Improved,197.0,1160,April,Fair,No,Yes,4,22.0,No,3.38,0
+FARM-0781,Kishi (Irepo),3.5,Local,125.0,1055,May,Good,Yes,Yes,1,19.0,No,2.92,1
+FARM-0519,Akinyele,4.4,Improved,179.0,1397,June,Good,No,Yes,1,14.0,No,3.0,0
+FARM-1070,Ibarapa East,3.8,Improved,248.0,916,April,Poor,No,Yes,1,5.0,No,1.89,0
+FARM-0732,Akinyele,10.3,Hybrid,44.0,971,May,Fair,No,Yes,4,13.0,Yes,3.27,0
+FARM-0103,Akinyele,0.8,Local,244.0,1076,April,Good,No,No,1,1.0,Yes,2.66,0
+FARM-0906,Iseyin,8.6,Local,81.0,1165,April,Fair,No,No,2,8.0,Yes,2.22,0
+FARM-0571,Ogbomoso North,1.0,Improved,97.0,1199,May,Poor,No,Yes,1,12.0,Yes,2.76,0
+FARM-0967,Kishi (Irepo),3.0,Improved,125.0,1443,March,Good,No,Yes,1,1.0,No,3.21,0
+FARM-0516,Akinyele,3.2,Improved,232.0,711,March,Fair,Yes,No,1,2.0,No,1.71,0
+FARM-0419,Ibarapa East,1.4,Hybrid,197.0,1431,April,Good,No,Yes,1,2.0,Yes,4.44,0
+FARM-0923,Saki West,2.5,Local,206.0,1162,March,Good,No,No,1,24.0,Yes,2.76,0
+FARM-0964,Kishi (Irepo),1.4,Local,289.0,1068,March,Fair,No,Yes,2,14.0,No,2.98,0
+FARM-0765,Kishi (Irepo),4.0,Improved,311.0,1534,May,Poor,No,Yes,1,10.0,Yes,3.37,0
+FARM-0933,Akinyele,2.4,Local,197.0,1274,April,Good,No,No,2,6.0,Yes,2.91,0
+FARM-0644,Saki West,3.5,Local,264.0,1143,April,Fair,No,Yes,2,10.0,No,2.2,0
+FARM-0292,Akinyele,7.3,Improved,223.0,1340,March,Fair,No,No,2,10.0,No,3.33,0
+FARM-0625,Saki West,1.6,Improved,109.0,1260,April,Poor,No,Yes,1,20.0,Yes,2.75,0
+FARM-0087,Ogbomoso North,3.9,Improved,136.0,1286,March,Good,No,Yes,2,16.0,No,3.72,0
+FARM-0251,Akinyele,3.4,Hybrid,176.0,1326,April,Good,No,Yes,0,3.0,Yes,4.16,0
+FARM-0661,Kishi (Irepo),0.4,Local,248.0,1139,May,Good,Yes,Yes,1,3.0,No,2.89,1
+FARM-0870,Ibarapa East,2.6,Hybrid,331.0,1258,May,Poor,No,No,1,21.0,No,3.81,0
+FARM-0877,Akinyele,0.9,Improved,214.0,1399,April,Fair,No,Yes,1,11.0,Yes,4.09,0
+FARM-0061,Ogbomoso North,2.0,Improved,161.0,1011,April,Fair,No,Yes,0,6.0,Yes,2.62,0
+FARM-1074,Iseyin,10.1,Local,230.0,1397,April,Fair,No,Yes,1,12.0,No,2.72,0
+FARM-0346,Oyo West,2.6,Hybrid,266.0,1017,May,Fair,No,Yes,1,5.0,No,3.72,0
+FARM-0184,Akinyele,2.3,Improved,138.0,1271,March,Good,No,Yes,2,16.0,Yes,3.84,0
+FARM-0850,Akinyele,6.9,Local,119.0,1585,May,Fair,No,Yes,1,20.0,Yes,1.9,0
+FARM-0255,Ogbomoso North,2.3,Improved,32.0,1167,April,Fair,No,No,0,14.0,Yes,2.31,0
+FARM-0110,Saki West,6.0,Local,195.0,1261,April,Fair,No,Yes,3,4.0,Yes,2.56,0
+FARM-0264,Iseyin,2.0,Improved,235.0,800,April,Good,No,Yes,2,22.0,No,2.68,0
+FARM-0804,Kishi (Irepo),0.9,Local,176.0,903,April,Fair,No,No,0,15.0,Yes,1.59,0
+FARM-0828,Ibarapa East,3.1,Hybrid,147.0,1133,May,Good,No,No,1,23.0,Yes,3.53,0
+FARM-0976,Kishi (Irepo),2.0,Improved,204.0,1323,April,Good,No,No,0,22.0,No,3.11,0
+FARM-0788,Akinyele,1.4,Hybrid,167.0,1113,April,Fair,No,No,3,11.0,No,3.51,0
+FARM-0787,Ogbomoso North,4.2,Improved,124.0,1087,May,Good,No,No,3,19.0,No,2.88,0
+FARM-0370,Ibarapa East,1.8,Improved,117.0,1239,April,Good,Yes,Yes,1,11.0,No,3.28,1
+FARM-1009,Ogbomoso North,5.2,Local,272.0,943,April,Good,No,No,1,19.0,No,2.38,0
+FARM-0893,Ibarapa East,9.5,Improved,179.0,1327,March,Fair,No,Yes,5,7.0,Yes,3.31,0
+FARM-0115,Kishi (Irepo),1.8,Improved,76.0,1154,March,Poor,No,Yes,2,15.0,No,1.79,0
+FARM-0939,Ibarapa East,1.3,Local,250.0,1559,April,Good,No,Yes,2,23.0,No,3.25,0
+FARM-0615,Kishi (Irepo),1.9,Hybrid,322.0,1365,May,Fair,No,Yes,2,30.0,Yes,4.65,0
+FARM-0714,Iseyin,1.1,Local,204.0,1649,May,Good,No,Yes,1,16.0,Yes,2.95,0
+FARM-0650,Ogbomoso North,3.8,Improved,179.0,1275,March,Fair,No,Yes,2,13.0,No,3.02,0
+FARM-0153,Ibarapa East,1.3,Hybrid,134.0,1201,May,Fair,Yes,No,1,9.0,No,3.75,0
+FARM-0498,Oyo West,2.7,Hybrid,71.0,1088,May,Poor,No,No,1,22.0,No,2.33,0
+FARM-0997,Kishi (Irepo),3.2,Improved,215.0,949,June,Poor,No,Yes,2,24.0,No,2.34,0
+FARM-0098,Kishi (Irepo),1.6,Improved,178.0,855,April,Fair,No,Yes,2,13.0,No,2.65,0
+FARM-0716,Ogbomoso North,1.0,Improved,272.0,1081,May,Poor,Yes,No,0,28.0,No,2.96,0
+FARM-0573,Ibarapa East,6.4,Improved,235.0,1249,March,Fair,No,Yes,2,16.0,No,4.04,0
+FARM-0501,Iseyin,3.4,Local,227.0,1076,April,Fair,No,Yes,3,10.0,Yes,2.85,0
+FARM-0619,Ibarapa East,1.4,Improved,350.0,1325,May,Poor,No,No,2,13.0,No,2.93,0
+FARM-0681,Saki West,2.0,Hybrid,251.0,1315,May,Fair,No,No,3,13.0,Yes,3.38,0
+FARM-0257,Kishi (Irepo),7.2,Hybrid,60.0,1450,May,Fair,No,No,1,11.0,No,3.11,0
+FARM-0806,Ibarapa East,4.8,Local,251.0,833,June,Fair,No,No,1,19.0,Yes,1.22,0
+FARM-0772,Kishi (Irepo),1.2,Improved,268.0,1484,April,Fair,No,Yes,3,13.0,No,4.25,0
+FARM-0199,Saki West,2.7,Improved,118.0,1350,April,Poor,No,No,0,9.0,Yes,2.86,0
+FARM-0160,Saki West,4.5,Improved,243.0,870,March,Fair,No,No,3,1.0,No,2.13,0
+FARM-0164,Ogbomoso North,3.8,Local,203.0,1094,April,Good,No,Yes,2,4.0,Yes,2.47,0
+FARM-0883,Oyo West,0.8,Hybrid,187.0,1533,May,Poor,No,Yes,2,26.0,Yes,3.83,0
+FARM-0807,Iseyin,3.9,Hybrid,77.0,1477,May,Poor,No,Yes,1,18.0,Yes,3.49,0
+FARM-0003,Ibarapa East,5.0,Improved,171.0,1060,April,Poor,No,Yes,1,10.0,Yes,2.76,0
+FARM-0107,Akinyele,3.4,Hybrid,123.0,816,March,Poor,No,No,1,11.0,Yes,2.0,0
+FARM-0585,Akinyele,4.9,Improved,60.0,1363,May,Good,No,Yes,1,13.0,Yes,3.33,0
+FARM-0047,Iseyin,8.3,Local,106.0,1187,April,Poor,No,Yes,2,14.0,Yes,1.65,0
+FARM-0999,Akinyele,0.6,Local,350.0,624,March,Poor,No,Yes,2,16.0,Yes,0.55,0
+FARM-0236,Akinyele,0.6,Improved,350.0,1064,May,Good,No,Yes,1,9.0,Yes,3.28,0
+FARM-0483,Iseyin,7.3,Hybrid,175.0,763,May,Poor,No,No,3,12.0,No,2.29,0
+FARM-0487,Kishi (Irepo),6.3,Local,199.0,926,April,Fair,No,Yes,1,26.0,No,2.25,0
+FARM-0754,Saki West,2.2,Local,179.0,926,May,Fair,No,No,2,5.0,Yes,2.16,0
+FARM-0617,Ibarapa East,5.8,Improved,191.0,1158,May,Fair,No,No,1,13.0,Yes,2.85,0
+FARM-0079,Oyo West,0.9,Improved,183.0,1414,May,Good,No,Yes,1,6.0,No,4.01,0
+FARM-0618,Saki West,3.4,Improved,79.0,1083,June,Fair,No,No,4,18.0,No,2.86,0
+FARM-0270,Ogbomoso North,1.9,Local,295.0,773,April,Good,No,No,2,15.0,No,1.72,0
+FARM-0473,Ibarapa East,5.1,Local,179.0,1093,April,Good,No,No,1,21.0,No,3.16,0
+FARM-0082,Saki West,0.8,Hybrid,220.0,1306,March,Fair,No,No,2,27.0,No,4.55,0
+FARM-0438,Kishi (Irepo),2.3,Local,185.0,944,April,Fair,No,No,2,13.0,No,1.37,0
+FARM-0189,Saki West,4.1,Improved,142.0,1398,May,Good,No,Yes,2,12.0,Yes,3.88,0
+FARM-0414,Iseyin,2.7,Hybrid,106.0,1361,April,Poor,No,No,0,13.0,No,3.34,0
+FARM-0749,Kishi (Irepo),2.0,Improved,0.0,1188,March,Good,Yes,No,5,15.0,No,3.34,0
+FARM-0791,Ibarapa East,1.0,Local,134.0,1029,June,Good,No,Yes,0,14.0,No,2.33,0
+FARM-0511,Saki West,1.4,Improved,311.0,1023,June,Good,No,Yes,0,5.0,No,2.9,0
+FARM-0331,Kishi (Irepo),2.3,Improved,231.0,987,March,Poor,No,Yes,0,16.0,Yes,2.62,0
+FARM-0801,Ogbomoso North,3.8,Improved,229.0,1300,April,Poor,No,Yes,1,21.0,No,3.01,0
+FARM-0445,Ogbomoso North,2.3,Improved,291.0,1144,March,Poor,No,Yes,3,17.0,Yes,3.57,0
+FARM-0461,Oyo West,3.2,Local,86.0,1125,May,Fair,No,Yes,3,28.0,No,2.2,0
+FARM-1024,Ogbomoso North,5.8,Hybrid,217.0,1095,April,Fair,No,Yes,1,18.0,Yes,3.73,0
+FARM-1060,Saki West,2.3,Hybrid,169.0,735,March,Good,No,No,5,10.0,Yes,2.7,0
+FARM-0635,Oyo West,4.0,Local,249.0,1340,April,Fair,Yes,No,1,17.0,No,3.04,0
+FARM-0734,Ogbomoso North,1.7,Local,203.0,1700,April,Poor,No,No,1,13.0,No,1.52,0
+FARM-0205,Ogbomoso North,5.7,Local,161.0,1255,May,Fair,No,No,3,16.0,Yes,2.36,0
+FARM-0133,Ibarapa East,1.0,Local,224.0,1005,March,Fair,No,Yes,2,22.0,No,2.39,0
+FARM-0057,Ibarapa East,0.8,Hybrid,233.0,1000,June,Good,No,Yes,0,12.0,Yes,2.96,0
+FARM-0678,Ibarapa East,0.8,Improved,208.0,1150,April,Good,Yes,Yes,2,4.0,No,3.86,1
+FARM-0876,Kishi (Irepo),2.5,Local,375.0,1046,March,Good,No,No,4,11.0,No,2.93,0
+FARM-0444,Ogbomoso North,2.5,Improved,156.0,1087,April,Good,No,No,3,13.0,Yes,3.55,0
+FARM-0966,Akinyele,5.7,Hybrid,268.0,1308,March,Good,No,Yes,3,12.0,No,4.77,0
+FARM-0507,Ibarapa East,5.3,Local,84.0,947,May,Fair,No,No,1,6.0,No,1.05,0
+FARM-0178,Saki West,5.6,Improved,255.0,1181,May,Fair,No,No,1,14.0,No,3.1,0
+FARM-0578,Akinyele,1.7,Improved,93.0,1287,May,Good,Yes,No,1,19.0,Yes,3.6,0
+FARM-0350,Oyo West,2.4,Local,225.0,1322,April,Poor,Yes,No,3,4.0,No,2.55,0
+FARM-0277,Akinyele,2.0,Improved,278.0,862,March,Poor,No,Yes,2,3.0,Yes,2.17,0
+FARM-0329,Saki West,4.2,Local,87.0,1459,June,Fair,No,Yes,1,13.0,No,1.85,0
+FARM-0655,Ibarapa East,2.9,Local,64.0,1019,April,Fair,No,No,1,13.0,No,1.92,0
+FARM-0154,Akinyele,1.8,Improved,60.0,977,May,Fair,No,Yes,2,27.0,No,2.91,0
+FARM-0845,Ogbomoso North,4.5,Improved,159.0,1275,March,Poor,No,Yes,1,17.0,Yes,2.92,0
+FARM-0705,Iseyin,2.5,Hybrid,133.0,797,April,Fair,No,Yes,0,3.0,No,2.2,0
+FARM-0234,Oyo West,0.5,Improved,273.0,1057,April,Fair,No,Yes,2,9.0,No,3.06,0
+FARM-0998,Iseyin,2.3,Improved,159.0,1567,April,Fair,No,No,1,7.0,No,2.83,0
+FARM-0104,Saki West,0.8,Local,107.0,1402,April,Fair,No,Yes,3,12.0,No,2.82,0
+FARM-0022,Saki West,1.7,Hybrid,105.0,1141,June,Poor,No,No,0,9.0,Yes,2.08,0
+FARM-0794,Kishi (Irepo),3.7,Local,178.0,1253,June,Fair,No,Yes,3,25.0,Yes,2.49,0
+FARM-0170,Ogbomoso North,3.6,Local,150.0,1030,April,Poor,No,No,2,28.0,No,1.51,0
+FARM-0570,Kishi (Irepo),3.8,Improved,14.0,984,May,Fair,No,No,0,1.0,Yes,1.44,0
+FARM-0790,Iseyin,0.9,Hybrid,250.0,1185,April,Fair,No,No,1,8.0,No,3.56,0
+FARM-0917,Ibarapa East,4.8,Hybrid,173.0,946,April,Poor,No,No,0,11.0,No,1.94,0
+FARM-0552,Ogbomoso North,2.7,Local,258.0,1003,April,Good,No,Yes,2,22.0,No,2.72,0
+FARM-0707,Kishi (Irepo),2.5,Hybrid,167.0,1552,April,Fair,No,Yes,3,12.0,Yes,3.91,0
+FARM-0358,Kishi (Irepo),0.7,Local,114.0,920,April,Fair,No,Yes,0,23.0,Yes,1.83,0
+FARM-0896,Saki West,1.0,Local,332.0,1279,March,Good,Yes,No,0,15.0,No,3.05,0
+FARM-0476,Oyo West,1.7,Hybrid,204.0,1175,May,Good,No,No,2,18.0,Yes,4.35,0
+FARM-0162,Ibarapa East,1.5,Hybrid,152.0,1554,May,Fair,No,Yes,2,23.0,Yes,3.65,0
+FARM-0751,Iseyin,5.2,Local,228.0,1348,May,Fair,Yes,Yes,1,9.0,No,3.23,1
+FARM-0982,Ibarapa East,1.0,Hybrid,47.0,1147,April,Fair,No,No,0,20.0,Yes,3.19,0
+FARM-0737,Ibarapa East,1.9,Improved,161.0,1115,April,Good,No,Yes,1,12.0,No,3.33,0
+FARM-0951,Oyo West,3.2,Improved,180.0,963,April,Good,No,No,2,13.0,Yes,3.02,0
+FARM-0336,Akinyele,6.6,Hybrid,128.0,1065,May,Fair,No,Yes,2,13.0,No,3.58,0
+FARM-0227,Akinyele,7.4,Local,160.0,1597,April,Poor,Yes,Yes,2,30.0,Yes,2.88,1
+FARM-0323,Iseyin,2.7,Local,145.0,997,April,Good,No,No,3,19.0,No,2.11,0
+FARM-0149,Akinyele,5.5,Improved,208.0,1227,April,Good,No,No,0,18.0,No,4.04,0
+FARM-0975,Iseyin,1.4,Local,133.0,988,May,Poor,No,Yes,0,1.0,Yes,1.26,0
+FARM-0382,Iseyin,0.7,Hybrid,142.0,1368,April,Fair,No,No,0,27.0,Yes,3.0,0
+FARM-1097,Ibarapa East,1.5,Hybrid,200.0,843,April,Poor,No,No,1,11.0,Yes,2.78,0
+FARM-0025,Ogbomoso North,3.6,Local,139.0,859,April,Good,No,Yes,3,28.0,Yes,2.42,0
+FARM-0378,Iseyin,2.6,Improved,118.0,908,May,Fair,No,Yes,1,26.0,No,2.59,0
+FARM-0457,Ibarapa East,5.7,Local,221.0,1040,May,Fair,No,No,3,20.0,Yes,2.33,0
+FARM-0616,Kishi (Irepo),3.0,Improved,215.0,1106,April,Fair,No,No,1,16.0,No,2.75,0
+FARM-0936,Saki West,2.1,Local,147.0,952,March,Good,No,Yes,0,4.0,No,2.22,0
+FARM-0728,Ibarapa East,1.7,Local,57.0,990,April,Good,Yes,Yes,2,16.0,No,2.67,1
+FARM-0550,Oyo West,2.6,Improved,125.0,1138,May,Fair,Yes,No,0,8.0,Yes,3.13,0
+FARM-0622,Saki West,1.4,Hybrid,308.0,1074,April,Poor,No,Yes,3,13.0,No,4.29,0
+FARM-0456,Ogbomoso North,1.2,Local,72.0,1068,April,Fair,No,No,0,1.0,No,1.29,0
+FARM-0611,Oyo West,1.7,Local,80.0,1363,March,Fair,No,No,1,18.0,No,1.74,0
+FARM-0746,Ogbomoso North,3.5,Local,159.0,991,May,Good,No,No,1,12.0,Yes,2.19,0
+FARM-0496,Ogbomoso North,1.2,Hybrid,19.0,1064,March,Good,No,No,1,3.0,No,2.88,0
+FARM-0200,Oyo West,0.9,Improved,227.0,1189,April,Poor,No,Yes,3,15.0,No,3.33,0
+FARM-0269,Ogbomoso North,0.6,Improved,202.0,1069,April,Fair,No,No,1,13.0,No,2.55,0
+FARM-1099,Akinyele,4.7,Improved,207.0,1020,April,Fair,No,No,0,14.0,Yes,2.96,0
+FARM-0973,Kishi (Irepo),5.5,Improved,165.0,996,March,Fair,No,No,2,10.0,Yes,2.71,0
+FARM-0128,Kishi (Irepo),5.5,Improved,150.0,645,May,Good,No,No,3,10.0,No,1.4,0
+FARM-1003,Ogbomoso North,5.8,Hybrid,106.0,1123,March,Poor,No,No,0,25.0,No,2.95,0
+FARM-1025,Ibarapa East,3.6,Local,211.0,1025,May,Good,No,No,1,8.0,No,2.08,0
+FARM-0881,Ogbomoso North,2.8,Hybrid,236.0,1169,May,Poor,No,No,2,12.0,No,2.93,0
+FARM-0131,Akinyele,1.2,Improved,257.0,1666,April,Poor,No,Yes,0,5.0,Yes,2.87,0
+FARM-1078,Kishi (Irepo),2.5,Hybrid,123.0,1121,June,Good,No,No,0,19.0,Yes,3.12,0
+FARM-0518,Ibarapa East,1.6,Hybrid,91.0,1301,April,Good,No,Yes,1,18.0,No,4.24,0
+FARM-0785,Saki West,4.4,Improved,224.0,894,April,Fair,No,Yes,1,1.0,No,2.79,0
+FARM-0037,Akinyele,3.5,Improved,115.0,1223,May,Poor,No,Yes,0,17.0,Yes,2.86,0
+FARM-1034,Kishi (Irepo),1.0,Local,288.0,1324,June,Poor,No,No,2,18.0,No,1.64,0
+FARM-0974,Ibarapa East,2.5,Hybrid,115.0,910,April,Fair,No,No,2,23.0,Yes,3.02,0
+FARM-0127,Kishi (Irepo),6.2,Local,210.0,1250,March,Poor,No,Yes,1,9.0,No,1.97,0
+FARM-1090,Ibarapa East,4.4,Improved,174.0,1213,April,Fair,Yes,No,2,17.0,No,3.5,0
+FARM-0451,Kishi (Irepo),3.9,Local,406.0,996,April,Fair,No,Yes,2,6.0,No,2.2,0
+FARM-0274,Oyo West,1.0,Hybrid,114.0,1197,May,Poor,Yes,No,2,17.0,Yes,3.66,0
+FARM-0084,Ibarapa East,4.4,Improved,87.0,1032,May,Good,No,Yes,2,11.0,Yes,3.25,0
+FARM-0894,Kishi (Irepo),2.8,Local,156.0,1195,June,Fair,Yes,Yes,1,21.0,Yes,2.17,1
+FARM-0321,Ibarapa East,1.6,Local,260.0,936,June,Poor,No,No,1,13.0,Yes,1.24,0
+FARM-0559,Iseyin,4.7,Improved,150.0,1546,May,Fair,No,Yes,2,4.0,No,2.94,0
+FARM-0052,Akinyele,1.0,Improved,229.0,1007,June,Fair,No,Yes,2,30.0,No,3.03,0
+FARM-0586,Iseyin,3.8,Local,179.0,956,May,Good,No,Yes,1,10.0,No,2.76,0
+FARM-0750,Akinyele,1.0,Improved,246.0,1273,April,Good,No,No,0,29.0,Yes,3.41,0
+FARM-0106,Ibarapa East,2.2,Local,213.0,1311,April,Poor,No,Yes,2,30.0,No,2.13,0
+FARM-0569,Ibarapa East,4.4,Local,200.0,1700,April,Fair,No,Yes,3,18.0,No,3.3,0
+FARM-0523,Saki West,14.5,Improved,24.0,1106,April,Good,No,No,0,7.0,Yes,2.77,0
+FARM-0380,Ibarapa East,1.5,Improved,227.0,927,May,Fair,Yes,Yes,0,13.0,Yes,2.97,1
+FARM-0278,Kishi (Irepo),2.1,Improved,211.0,1157,May,Fair,No,Yes,2,16.0,No,3.07,0
+FARM-0568,Ogbomoso North,4.9,Improved,189.0,1385,May,Fair,No,Yes,2,6.0,No,3.48,0
+FARM-0549,Ogbomoso North,4.4,Hybrid,239.0,1023,April,Good,Yes,No,4,9.0,No,4.62,0
+FARM-0848,Saki West,3.5,Improved,77.0,1555,April,Fair,No,No,4,1.0,Yes,2.73,0
+FARM-0116,Iseyin,5.1,Local,231.0,1332,June,Fair,No,Yes,3,9.0,No,2.46,0
+FARM-0591,Ibarapa East,3.1,Hybrid,256.0,1230,April,Fair,No,Yes,2,25.0,No,4.18,0
+FARM-0240,Ibarapa East,1.6,Local,238.0,1096,June,Good,No,No,4,21.0,No,1.96,0
+FARM-0121,Saki West,3.6,Local,179.0,1349,May,Poor,No,Yes,1,11.0,No,2.64,0
+FARM-0711,Oyo West,2.5,Hybrid,75.0,1239,April,Poor,No,Yes,1,4.0,No,2.92,0
+FARM-0957,Oyo West,1.5,Hybrid,114.0,902,May,Fair,No,Yes,1,17.0,Yes,3.36,0
+FARM-1026,Ogbomoso North,1.0,Hybrid,141.0,1098,April,Fair,No,Yes,1,35.0,No,3.65,0
+FARM-0130,Akinyele,5.0,Hybrid,199.0,1040,May,Fair,No,Yes,1,17.0,Yes,3.4,0
+FARM-0494,Akinyele,1.3,Local,268.0,1544,May,Fair,No,Yes,1,19.0,Yes,2.95,0
+FARM-0512,Saki West,3.7,Hybrid,286.0,1117,March,Fair,No,Yes,0,10.0,Yes,3.96,0
+FARM-0221,Kishi (Irepo),0.8,Improved,247.0,930,May,Fair,No,Yes,3,18.0,No,2.99,0
+FARM-0010,Ogbomoso North,5.1,Improved,257.0,1562,April,Fair,No,Yes,3,15.0,No,3.47,0
+FARM-0409,Ogbomoso North,9.1,Hybrid,12.0,659,April,Fair,No,Yes,0,12.0,Yes,1.04,0
+FARM-0837,Ogbomoso North,2.6,Improved,36.0,1348,May,Good,No,No,3,18.0,Yes,2.78,0
+FARM-0948,Saki West,1.7,Local,296.0,1485,April,Good,No,Yes,1,13.0,No,2.87,0
+FARM-0187,Ibarapa East,3.4,Hybrid,240.0,1190,April,Good,No,No,0,12.0,No,4.37,0
+FARM-0279,Saki West,2.4,Local,201.0,1122,June,Fair,Yes,Yes,1,17.0,No,3.21,1
+FARM-0768,Oyo West,3.0,Local,125.0,1385,March,Fair,No,No,2,18.0,No,2.6,0
+FARM-0134,Oyo West,2.8,Improved,179.0,1332,April,Fair,No,Yes,3,1.0,Yes,2.82,0
+FARM-0235,Kishi (Irepo),1.5,Local,179.0,1187,April,Poor,Yes,No,2,10.0,Yes,2.42,0
+FARM-0114,Saki West,4.0,Hybrid,10.0,1585,April,Fair,No,Yes,2,11.0,No,2.77,0
+FARM-0799,Oyo West,1.0,Hybrid,75.0,1521,April,Fair,No,Yes,2,10.0,No,3.7,0
+FARM-0898,Saki West,0.7,Hybrid,68.0,1152,April,Poor,Yes,Yes,4,14.0,No,3.33,1
+FARM-0399,Akinyele,2.4,Local,229.0,1187,May,Fair,No,Yes,2,21.0,Yes,3.16,0
+FARM-0388,Akinyele,3.9,Local,184.0,1126,June,Poor,No,No,2,2.0,No,1.32,0
+FARM-0544,Akinyele,3.2,Local,259.0,1009,March,Fair,No,Yes,1,9.0,Yes,2.11,0
+FARM-0646,Saki West,10.3,Improved,251.0,1067,April,Fair,No,Yes,5,19.0,Yes,4.0,0
+FARM-0029,Ogbomoso North,3.9,Improved,60.0,1110,April,Fair,Yes,No,2,10.0,Yes,2.65,0
+FARM-0860,Iseyin,4.6,Local,155.0,1319,April,Poor,No,Yes,2,31.0,No,2.86,0
+FARM-0470,Ibarapa East,0.6,Improved,182.0,1231,April,Fair,No,Yes,0,19.0,Yes,3.46,0
+FARM-0760,Saki West,1.3,Improved,235.0,1558,May,Poor,No,No,0,14.0,No,2.32,0
+FARM-1057,Ibarapa East,3.4,Improved,146.0,922,March,Good,No,Yes,2,1.0,No,2.49,0
+FARM-0262,Kishi (Irepo),2.7,Local,126.0,842,April,Fair,No,No,3,22.0,No,1.71,0
+FARM-0433,Kishi (Irepo),2.7,Local,273.0,874,May,Fair,No,No,4,14.0,Yes,1.66,0
+FARM-0557,Kishi (Irepo),1.9,Local,166.0,1077,April,Fair,No,Yes,4,12.0,Yes,2.35,0
+FARM-1065,Kishi (Irepo),23.1,Improved,177.0,1412,April,Good,No,No,3,17.0,Yes,3.89,0
+FARM-0249,Ogbomoso North,1.9,Hybrid,203.0,1006,May,Fair,No,Yes,0,19.0,No,3.62,0
+FARM-0485,Saki West,1.4,Local,61.0,1240,May,Good,No,No,1,11.0,Yes,1.81,0
+FARM-0536,Saki West,2.8,Improved,156.0,691,May,Poor,No,No,0,1.0,No,1.01,0
+FARM-0784,Kishi (Irepo),3.8,Improved,102.0,836,June,Fair,No,No,1,18.0,No,2.02,0
+FARM-0222,Ibarapa East,3.3,Hybrid,100.0,1109,April,Fair,No,Yes,2,9.0,Yes,3.3,0
+FARM-0915,Kishi (Irepo),2.6,Improved,187.0,718,May,Poor,No,No,1,12.0,Yes,1.47,0
+FARM-0963,Akinyele,1.3,Improved,139.0,1306,May,Fair,No,Yes,6,3.0,Yes,3.62,0
+FARM-0941,Akinyele,6.1,Improved,132.0,1342,May,Poor,No,No,2,20.0,No,2.92,0
+FARM-0596,Iseyin,1.5,Hybrid,156.0,1129,May,Fair,No,No,0,23.0,Yes,3.61,0
+FARM-0412,Akinyele,0.9,Improved,118.0,1217,March,Fair,No,No,0,1.0,Yes,2.32,0
+FARM-0667,Oyo West,1.1,Local,199.0,1137,April,Fair,Yes,Yes,3,1.0,No,2.52,1
+FARM-0488,Saki West,7.2,Local,396.0,1083,April,Good,No,Yes,0,3.0,Yes,2.96,0
+FARM-0800,Kishi (Irepo),1.0,Local,346.0,1167,May,Fair,No,No,2,8.0,No,2.45,0
+FARM-0097,Iseyin,0.9,Improved,272.0,1031,June,Good,No,No,0,28.0,Yes,3.45,0
+FARM-0818,Iseyin,8.1,Improved,216.0,982,April,Fair,No,Yes,2,20.0,Yes,2.22,0
+FARM-1028,Akinyele,1.7,Local,242.0,1168,April,Fair,No,No,1,27.0,Yes,2.56,0
+FARM-0188,Iseyin,3.7,Local,234.0,1163,April,Fair,No,Yes,3,8.0,No,2.68,0
+FARM-0373,Saki West,2.8,Improved,162.0,1103,April,Good,No,No,3,5.0,Yes,3.09,0
+FARM-0021,Akinyele,1.9,Improved,282.0,1477,May,Fair,No,No,3,4.0,No,3.11,0
+FARM-0886,Akinyele,5.3,Improved,142.0,854,June,Poor,Yes,Yes,0,28.0,Yes,2.29,1
+FARM-0449,Kishi (Irepo),1.5,Improved,150.0,880,April,Poor,No,No,1,13.0,No,1.84,0
+FARM-0942,Akinyele,1.8,Improved,72.0,1480,May,Fair,No,No,0,10.0,No,2.69,0
+FARM-0462,Akinyele,1.2,Improved,147.0,1492,May,Fair,No,No,1,26.0,No,2.78,0
+FARM-0076,Kishi (Irepo),7.1,Improved,170.0,1459,May,Poor,No,Yes,1,3.0,No,3.17,0
+FARM-1020,Iseyin,0.0,Hybrid,134.0,1025,April,Fair,No,No,0,17.0,No,3.51,0
+FARM-0386,Ogbomoso North,5.4,Local,265.0,978,March,Good,No,No,1,20.0,Yes,3.04,0
+FARM-0337,Oyo West,2.2,Hybrid,56.0,765,April,Fair,No,Yes,1,13.0,Yes,2.6,0
+FARM-0428,Iseyin,1.7,Hybrid,175.0,937,April,Good,Yes,Yes,2,20.0,No,3.7,1
+FARM-0032,Oyo West,1.9,Local,137.0,1114,March,Fair,No,Yes,1,20.0,No,1.72,0
+FARM-0064,Saki West,2.2,Local,183.0,947,April,Good,No,Yes,0,21.0,No,2.39,0
+FARM-1083,Iseyin,1.3,Improved,321.0,963,April,Good,No,Yes,1,31.0,No,3.68,0
+FARM-0747,Iseyin,1.3,Hybrid,330.0,1433,March,Poor,No,Yes,1,4.0,No,4.16,0
+FARM-0839,Akinyele,2.5,Improved,267.0,1260,April,Fair,No,No,0,35.0,Yes,3.45,0
+FARM-0424,Ibarapa East,3.6,Local,166.0,988,April,Fair,No,Yes,2,29.0,No,2.13,0
+FARM-0680,Iseyin,1.4,Improved,218.0,1035,April,Good,No,Yes,1,23.0,Yes,3.19,0
+FARM-1069,Oyo West,2.3,Local,173.0,1152,March,Poor,No,No,2,8.0,No,1.94,0
+FARM-0533,Ibarapa East,1.9,Local,186.0,1171,June,Fair,No,No,7,9.0,Yes,2.67,0
+FARM-0627,Kishi (Irepo),1.6,Hybrid,232.0,777,April,Poor,Yes,Yes,1,5.0,No,2.26,1
+FARM-0301,Ogbomoso North,4.7,Improved,271.0,1096,April,Poor,No,No,1,14.0,Yes,3.62,0
+FARM-0422,Saki West,1.1,Local,248.0,1151,May,Good,No,Yes,2,1.0,No,2.85,0
+FARM-0704,Kishi (Irepo),2.1,Improved,179.0,1493,April,Fair,No,Yes,2,19.0,No,3.31,0
+FARM-0359,Ogbomoso North,3.3,Improved,110.0,1227,April,Poor,No,No,2,1.0,No,2.44,0
+FARM-0981,Kishi (Irepo),5.2,Local,114.0,1440,April,Good,No,Yes,0,20.0,No,3.01,0
+FARM-1017,Kishi (Irepo),1.0,Improved,64.0,1122,April,Fair,No,Yes,1,22.0,Yes,2.57,0
+FARM-0928,Ibarapa East,0.8,Local,162.0,1156,May,Good,No,No,1,10.0,Yes,2.32,0
+FARM-0628,Iseyin,1.3,Local,292.0,1060,April,Poor,No,Yes,1,2.0,No,2.48,0
+FARM-0710,Oyo West,1.6,Improved,163.0,1094,May,Fair,No,Yes,3,13.0,No,2.63,0
+FARM-0610,Iseyin,2.5,Hybrid,219.0,1269,May,Good,No,Yes,0,7.0,No,3.87,0
+FARM-0317,Saki West,1.5,Local,170.0,1400,April,Fair,No,Yes,0,12.0,Yes,2.56,0
+FARM-0475,Iseyin,3.9,Improved,326.0,868,April,Poor,No,No,2,18.0,Yes,2.51,0
+FARM-0702,Saki West,7.1,Local,200.0,1125,April,Fair,No,Yes,1,12.0,Yes,2.44,0
+FARM-0795,Oyo West,3.6,Hybrid,43.0,1089,March,Poor,No,Yes,0,10.0,Yes,3.01,0
+FARM-0743,Oyo West,2.2,Local,117.0,1065,May,Good,No,Yes,3,17.0,No,2.21,0
+FARM-0285,Akinyele,5.0,Local,325.0,1107,May,Fair,Yes,Yes,2,8.0,No,3.12,1
+FARM-0524,Iseyin,1.6,Local,238.0,1274,April,Poor,No,Yes,1,19.0,No,2.07,0
+FARM-1061,Ogbomoso North,5.2,Hybrid,225.0,1106,April,Good,No,Yes,2,11.0,Yes,3.77,0
+FARM-0551,Ogbomoso North,3.6,Hybrid,220.0,918,April,Good,No,No,3,1.0,No,3.08,0
+FARM-0525,Akinyele,1.6,Local,127.0,1190,April,Poor,No,Yes,2,33.0,Yes,2.57,0
+FARM-0792,Iseyin,2.5,Improved,245.0,1466,May,Fair,Yes,Yes,3,17.0,Yes,3.71,1
+FARM-0918,Ogbomoso North,3.5,Hybrid,314.0,1230,April,Fair,No,No,1,11.0,No,3.61,0
+FARM-0330,Saki West,3.2,Hybrid,60.0,1250,April,Good,No,Yes,0,13.0,Yes,3.51,0
+FARM-0770,Saki West,4.1,Improved,188.0,1035,March,Poor,No,Yes,1,13.0,No,2.16,0
+FARM-0246,Oyo West,4.3,Local,220.0,1121,June,Good,No,No,1,4.0,No,2.09,0
+FARM-0911,Akinyele,2.8,Improved,179.0,1279,March,Good,No,No,2,20.0,No,2.1,0
+FARM-0357,Ogbomoso North,4.9,Improved,121.0,1273,June,Fair,No,Yes,3,7.0,No,2.0,0
+FARM-0275,Oyo West,4.3,Hybrid,117.0,971,May,Fair,No,No,0,1.0,Yes,2.24,0
+FARM-0474,Ibarapa East,1.4,Hybrid,122.0,1470,May,Good,No,No,1,13.0,Yes,3.59,0
+FARM-0590,Saki West,1.6,Local,165.0,1156,April,Fair,No,Yes,0,8.0,No,2.82,0
+FARM-0063,Ibarapa East,6.3,Improved,304.0,1282,April,Good,No,Yes,2,14.0,Yes,4.19,0
+FARM-0581,Iseyin,17.5,Hybrid,178.0,1013,March,Poor,No,No,2,13.0,Yes,3.61,0
+FARM-1008,Oyo West,2.6,Hybrid,0.0,823,April,Poor,No,No,1,15.0,Yes,1.9,0
+FARM-0546,Ogbomoso North,3.2,Local,183.0,836,April,Fair,No,Yes,1,14.0,No,1.67,0
+FARM-0096,Iseyin,1.5,Hybrid,231.0,1214,April,Poor,No,No,1,10.0,No,3.28,0
+FARM-0725,Oyo West,1.3,Local,108.0,1496,April,Fair,No,Yes,2,9.0,No,2.25,0
+FARM-0909,Akinyele,5.3,Improved,211.0,791,May,Poor,No,Yes,0,3.0,No,1.68,0
+FARM-0287,Akinyele,3.1,Hybrid,102.0,1086,May,Poor,No,Yes,2,20.0,No,2.82,0
+FARM-0583,Iseyin,3.3,Hybrid,203.0,1200,June,Good,No,Yes,1,12.0,No,4.29,0
+FARM-0537,Ogbomoso North,1.2,Local,93.0,1524,April,Fair,No,No,1,23.0,Yes,1.72,0
+FARM-0836,Saki West,1.3,Improved,163.0,1107,April,Poor,No,Yes,4,5.0,Yes,3.57,0
+FARM-0001,Akinyele,4.9,Improved,201.0,1414,June,Fair,No,No,1,15.0,No,2.34,0
+FARM-1077,Saki West,7.9,Local,269.0,1123,March,Good,No,No,2,8.0,No,2.48,0
+FARM-0048,Ogbomoso North,4.2,Hybrid,22.0,1700,May,Poor,No,Yes,1,9.0,Yes,2.36,0
+FARM-0034,Ogbomoso North,1.9,Improved,219.0,937,June,Fair,Yes,Yes,1,31.0,No,3.16,1
+FARM-0849,Ibarapa East,2.0,Improved,179.0,1152,April,Poor,No,Yes,0,13.0,Yes,2.25,0
+FARM-1001,Kishi (Irepo),4.4,Hybrid,293.0,1281,June,Fair,No,Yes,2,6.0,No,3.78,0
+FARM-0325,Akinyele,1.2,Local,267.0,1084,May,Fair,No,Yes,3,27.0,Yes,2.82,0
+FARM-0767,Akinyele,7.8,Improved,282.0,1122,March,Poor,No,Yes,0,19.0,Yes,3.53,0
+FARM-0564,Saki West,3.5,Improved,160.0,1264,April,Fair,No,Yes,0,9.0,Yes,3.47,0
+FARM-0884,Iseyin,4.4,Local,216.0,1114,May,Poor,No,Yes,1,17.0,No,2.64,0
+FARM-0820,Iseyin,9.9,Hybrid,332.0,1153,June,Fair,No,Yes,3,5.0,Yes,4.05,0
+FARM-0446,Ibarapa East,2.0,Local,178.0,1380,May,Good,No,Yes,1,23.0,Yes,2.65,0
+FARM-0756,Kishi (Irepo),1.1,Improved,136.0,1092,June,Fair,Yes,No,1,9.0,No,3.22,0
+FARM-0183,Ogbomoso North,4.2,Improved,144.0,1141,May,Fair,No,No,0,5.0,No,2.63,0
+FARM-0866,Oyo West,3.3,Local,319.0,1358,April,Poor,No,No,0,17.0,No,2.44,0
+FARM-0977,Kishi (Irepo),4.9,Improved,0.0,1219,June,Poor,Yes,Yes,2,15.0,Yes,2.02,1
+FARM-0515,Ogbomoso North,4.4,Improved,197.0,1102,May,Fair,Yes,No,1,8.0,Yes,3.03,0
+FARM-0147,Ogbomoso North,0.4,Local,194.0,1331,April,Poor,No,Yes,1,24.0,No,2.1,0
+FARM-0265,Kishi (Irepo),2.8,Local,305.0,1452,May,Poor,No,Yes,2,16.0,Yes,2.97,0
+FARM-0477,Ibarapa East,2.1,Local,236.0,1044,April,Poor,No,No,1,20.0,No,1.11,0
+FARM-0595,Saki West,2.5,Local,219.0,1491,May,Fair,No,Yes,0,13.0,Yes,2.04,0
+FARM-0209,Ibarapa East,5.0,Improved,102.0,1367,April,Fair,No,No,1,24.0,No,2.61,0
+FARM-0840,Saki West,1.9,Local,179.0,1090,May,Good,No,Yes,1,20.0,Yes,2.42,0
+FARM-0439,Saki West,1.3,Improved,99.0,915,June,Fair,No,Yes,0,20.0,No,2.0,0
+FARM-0631,Iseyin,2.6,Improved,114.0,1163,April,Good,No,Yes,1,20.0,Yes,3.54,0
+FARM-0766,Akinyele,5.3,Improved,192.0,1115,March,Good,No,No,1,20.0,No,3.43,0
+FARM-0812,Ogbomoso North,4.4,Hybrid,142.0,869,May,Fair,No,Yes,1,20.0,No,2.67,0
+FARM-0589,Ogbomoso North,5.7,Improved,139.0,1667,April,Poor,Yes,Yes,3,7.0,No,2.62,1
+FARM-1042,Iseyin,2.2,Local,119.0,1173,June,Fair,No,No,1,10.0,Yes,1.8,0
+FARM-1053,Saki West,3.9,Local,228.0,1445,March,Fair,No,Yes,1,13.0,Yes,2.93,0
+FARM-0418,Iseyin,4.4,Hybrid,185.0,1477,May,Poor,No,Yes,1,25.0,Yes,3.88,0
+FARM-0364,Iseyin,3.1,Local,246.0,1349,May,Fair,No,Yes,1,18.0,No,3.07,0
+FARM-0594,Ibarapa East,1.9,Improved,135.0,1075,May,Poor,No,Yes,2,20.0,Yes,2.66,0
+FARM-0228,Ibarapa East,4.8,Improved,129.0,1188,March,Good,No,No,0,8.0,Yes,2.91,0
+FARM-0753,Iseyin,-1.5,Improved,255.0,1300,May,Good,No,Yes,0,6.0,Yes,3.25,0
+FARM-0046,Ogbomoso North,8.3,Improved,201.0,1435,May,Good,No,Yes,0,13.0,No,3.53,0
+FARM-0991,Iseyin,0.6,Improved,230.0,1221,May,Poor,No,Yes,1,25.0,Yes,3.62,0
+FARM-0024,Akinyele,2.3,Hybrid,125.0,1101,April,Poor,No,No,2,1.0,No,3.17,0
+FARM-1081,Oyo West,1.9,Hybrid,177.0,1548,April,Good,No,Yes,1,1.0,No,4.12,0
+FARM-1084,Ogbomoso North,2.5,Improved,228.0,1075,April,Fair,Yes,Yes,3,26.0,Yes,3.29,1
+FARM-0219,Akinyele,1.3,Improved,297.0,1259,April,Poor,No,Yes,0,18.0,No,3.36,0
+FARM-0093,Ibarapa East,1.8,Hybrid,101.0,974,June,Poor,No,Yes,3,16.0,Yes,3.58,0
+FARM-0930,Kishi (Irepo),2.9,Improved,179.0,1472,April,Good,Yes,Yes,3,13.0,No,3.78,1
+FARM-0232,Saki West,3.1,Improved,173.0,1057,May,Good,No,No,2,13.0,No,3.0,0
+FARM-1091,Saki West,4.9,Local,260.0,1102,April,Good,No,No,0,4.0,No,2.57,0
+FARM-1005,Ibarapa East,0.9,Local,147.0,1145,April,Fair,No,Yes,0,5.0,No,1.61,0
+FARM-0044,Kishi (Irepo),5.9,Local,72.0,1109,May,Good,No,Yes,1,2.0,No,1.55,0
+FARM-0105,Akinyele,2.2,Improved,114.0,1315,June,Good,No,Yes,2,13.0,Yes,2.8,0
+FARM-1064,Akinyele,2.0,Local,143.0,910,May,Poor,No,No,0,10.0,No,0.72,0
+FARM-0141,Oyo West,0.9,Improved,159.0,1211,April,Fair,No,Yes,2,12.0,No,3.75,0
+FARM-0163,Kishi (Irepo),3.6,Local,201.0,907,May,Good,No,Yes,3,26.0,No,2.63,0
+FARM-0198,Ibarapa East,2.2,Hybrid,90.0,1342,June,Fair,No,Yes,0,27.0,No,2.86,0
+FARM-0312,Ogbomoso North,1.6,Hybrid,179.0,1091,April,Good,No,Yes,2,23.0,No,3.66,0
+FARM-0891,Ibarapa East,3.8,Improved,315.0,1395,April,Good,Yes,Yes,1,17.0,No,4.03,1
+FARM-0530,Oyo West,3.6,Local,37.0,1048,April,Poor,No,Yes,2,14.0,No,0.7,0
+FARM-0060,Akinyele,2.1,Improved,179.0,1267,May,Fair,No,No,4,18.0,No,3.69,0
+FARM-0916,Akinyele,1.8,Improved,55.0,1332,May,Poor,No,Yes,1,13.0,No,2.91,0
+FARM-0554,Ogbomoso North,1.7,Local,223.0,963,April,Fair,No,No,1,15.0,Yes,1.86,0
+FARM-1045,Iseyin,1.2,Hybrid,186.0,838,April,Good,No,No,1,15.0,No,2.53,0
+FARM-0668,Akinyele,2.5,Hybrid,45.0,1233,May,Fair,Yes,Yes,0,8.0,No,3.25,1
+FARM-0387,Kishi (Irepo),11.1,Local,190.0,1080,April,Fair,No,Yes,1,14.0,No,2.62,0
+FARM-0641,Oyo West,1.0,Local,179.0,1236,May,Fair,Yes,Yes,1,2.0,No,2.87,1
+FARM-0345,Iseyin,4.5,Local,254.0,765,May,Poor,No,No,3,12.0,Yes,1.35,0
+FARM-0276,Ibarapa East,0.7,Local,98.0,1288,April,Poor,No,Yes,2,19.0,No,2.26,0
+FARM-0912,Ogbomoso North,5.0,Local,131.0,1198,May,Good,No,Yes,1,18.0,Yes,2.92,0
+FARM-0247,Akinyele,3.4,Hybrid,116.0,1169,April,Good,No,Yes,0,21.0,No,3.77,0
+FARM-0929,Ibarapa East,2.2,Improved,252.0,1349,June,Good,No,Yes,3,26.0,No,3.89,0
+FARM-0764,Saki West,0.4,Improved,40.0,991,April,Good,No,No,1,2.0,No,2.03,0
+FARM-0899,Saki West,2.7,Hybrid,49.0,1401,April,Fair,No,No,1,21.0,No,3.21,0
+FARM-1051,Akinyele,1.1,Improved,195.0,1562,April,Poor,No,No,2,15.0,Yes,2.76,0
+FARM-0324,Oyo West,1.1,Local,8.0,1320,May,Good,No,No,3,11.0,No,1.91,0
+FARM-0136,Akinyele,7.9,Hybrid,160.0,1064,May,Fair,No,No,2,13.0,No,3.29,0
+FARM-0971,Ogbomoso North,6.5,Improved,158.0,1017,June,Fair,No,Yes,1,14.0,Yes,2.16,0
+FARM-0319,Kishi (Irepo),1.6,Hybrid,249.0,802,May,Good,Yes,Yes,1,5.0,No,3.64,1
+FARM-0135,Akinyele,1.7,Improved,179.0,1199,April,Fair,Yes,Yes,2,16.0,No,3.59,1
+FARM-0895,Iseyin,7.2,Improved,285.0,1511,April,Fair,No,Yes,1,20.0,No,3.76,0
+FARM-1080,Akinyele,1.2,Hybrid,236.0,1323,May,Fair,No,Yes,0,20.0,No,3.72,0
+FARM-0823,Akinyele,2.9,Local,170.0,1462,May,Fair,No,Yes,2,12.0,No,2.67,0
+FARM-0669,Ibarapa East,1.4,Local,145.0,855,April,Fair,No,No,2,9.0,No,1.03,0
+FARM-0958,Oyo West,2.7,Hybrid,184.0,1477,May,Fair,No,No,3,17.0,Yes,4.38,0
+FARM-0427,Oyo West,1.8,Hybrid,104.0,1041,June,Poor,No,Yes,0,11.0,No,2.81,0
+FARM-0398,Kishi (Irepo),4.0,Improved,231.0,1138,June,Poor,No,Yes,4,2.0,No,3.02,0
+FARM-0993,Kishi (Irepo),6.1,Improved,211.0,1442,April,Fair,No,Yes,0,16.0,No,2.98,0
+FARM-0701,Iseyin,1.4,Hybrid,0.0,1129,May,Good,No,No,0,17.0,No,2.59,0
+FARM-0252,Ibarapa East,4.0,Improved,81.0,1096,May,Fair,No,No,2,15.0,No,2.46,0
+FARM-0952,Saki West,2.8,Improved,199.0,1101,March,Fair,No,Yes,0,15.0,Yes,2.93,0
+FARM-0798,Ibarapa East,1.1,Local,209.0,1093,May,Fair,No,No,2,12.0,No,2.31,0
+FARM-0548,Akinyele,1.9,Improved,197.0,1271,April,Fair,No,No,3,10.0,No,3.33,0
+FARM-0656,Ogbomoso North,1.3,Improved,221.0,737,April,Poor,No,No,3,27.0,Yes,2.08,0
+FARM-1036,Akinyele,2.4,Local,156.0,1036,April,Poor,Yes,Yes,1,10.0,Yes,2.6,1
+FARM-1092,Iseyin,1.9,Improved,277.0,1408,April,Fair,No,Yes,1,15.0,No,3.89,0
+FARM-0970,Ogbomoso North,11.7,Hybrid,232.0,1411,June,Good,No,No,0,17.0,Yes,3.95,0
+FARM-0250,Ibarapa East,4.1,Hybrid,186.0,1195,April,Fair,No,No,0,14.0,No,4.47,0
+FARM-0555,Iseyin,2.3,Local,227.0,1309,June,Good,No,No,1,28.0,No,2.51,0
+FARM-0922,Saki West,2.0,Local,147.0,1263,May,Poor,No,Yes,2,18.0,No,2.64,0
+FARM-0326,Kishi (Irepo),0.9,Hybrid,93.0,1125,May,Poor,No,No,1,6.0,No,2.6,0
+FARM-1087,Ibarapa East,3.3,Hybrid,286.0,940,June,Fair,No,No,2,13.0,Yes,2.64,0
+FARM-1071,Ogbomoso North,0.7,Hybrid,217.0,1263,April,Good,No,Yes,2,21.0,Yes,4.58,0
+FARM-0468,Ogbomoso North,3.2,Improved,294.0,1316,April,Good,No,No,0,20.0,No,3.52,0
+FARM-1006,Saki West,2.3,Hybrid,254.0,1111,March,Fair,Yes,Yes,0,14.0,No,3.84,1
+FARM-0362,Oyo West,1.0,Improved,179.0,1380,March,Good,No,No,0,16.0,No,3.25,0
+FARM-0609,Saki West,1.2,Improved,58.0,1384,April,Fair,No,Yes,2,36.0,Yes,3.61,0
+FARM-0421,Akinyele,3.5,Local,153.0,637,April,Good,No,Yes,2,15.0,No,1.28,0
+FARM-0207,Kishi (Irepo),1.8,Improved,227.0,1300,March,Fair,No,No,1,14.0,No,3.36,0
+FARM-1030,Akinyele,1.0,Local,208.0,1273,May,Good,No,Yes,4,10.0,Yes,3.69,0
+FARM-0789,Kishi (Irepo),2.1,Improved,307.0,1289,April,Good,No,Yes,2,9.0,No,3.55,0
+FARM-0950,Ogbomoso North,2.1,Local,264.0,1093,April,Fair,Yes,No,2,28.0,No,2.43,0
+FARM-0375,Ibarapa East,1.6,Hybrid,105.0,786,April,Fair,No,No,1,2.0,Yes,1.77,0
+FARM-0298,Saki West,2.3,Local,226.0,1269,March,Poor,No,Yes,0,9.0,Yes,2.31,0
+FARM-0706,Ibarapa East,1.2,Improved,159.0,1062,May,Fair,No,Yes,1,28.0,No,2.44,0
+FARM-0482,Ibarapa East,20.0,Local,179.0,1033,April,Fair,No,No,2,10.0,No,1.43,0
+FARM-0834,Ibarapa East,3.6,Hybrid,157.0,1282,May,Poor,No,No,4,19.0,Yes,3.43,0
+FARM-0809,Oyo West,1.6,Improved,304.0,1227,March,Fair,No,Yes,1,18.0,Yes,3.63,0
+FARM-0838,Ibarapa East,4.6,Local,206.0,1447,May,Fair,No,No,1,22.0,No,2.53,0
+FARM-0972,Ogbomoso North,1.4,Improved,220.0,1364,April,Fair,No,Yes,5,21.0,No,3.47,0
+FARM-0779,Iseyin,0.9,Local,99.0,947,April,Poor,No,Yes,3,11.0,No,1.15,0
+FARM-0334,Ogbomoso North,1.4,Local,291.0,1219,April,Poor,No,Yes,1,3.0,Yes,2.65,0
+FARM-0347,Ogbomoso North,3.3,Improved,179.0,854,May,Poor,No,No,4,7.0,No,1.67,0
+FARM-0402,Oyo West,2.6,Improved,90.0,922,March,Good,No,Yes,2,16.0,No,2.71,0
+FARM-0738,Saki West,1.9,Local,338.0,827,April,Poor,No,Yes,1,25.0,Yes,2.57,0
+FARM-0598,Akinyele,1.4,Hybrid,340.0,833,April,Poor,No,Yes,2,8.0,Yes,2.42,0
+FARM-0805,Saki West,2.4,Improved,138.0,1178,April,Fair,No,Yes,1,25.0,Yes,3.3,0
+FARM-0769,Ibarapa East,3.0,Hybrid,345.0,808,April,Fair,Yes,No,2,16.0,No,3.17,0
+FARM-0203,Iseyin,2.5,Local,247.0,1068,April,Fair,No,No,3,12.0,Yes,3.16,0
+FARM-0666,Iseyin,3.7,Hybrid,432.0,1481,June,Fair,Yes,Yes,2,12.0,No,4.41,1
+FARM-0490,Ogbomoso North,3.4,Local,249.0,816,April,Good,No,Yes,2,24.0,Yes,2.03,0
+FARM-1032,Akinyele,4.8,Improved,89.0,1009,June,Fair,No,Yes,2,4.0,No,2.4,0
+FARM-0146,Akinyele,12.3,Local,92.0,1005,March,Good,No,Yes,2,14.0,No,2.05,0
+FARM-0050,Ogbomoso North,3.5,Hybrid,157.0,866,May,Good,Yes,No,0,1.0,Yes,3.03,0
+FARM-0980,Akinyele,1.1,Improved,222.0,855,April,Fair,No,No,2,30.0,No,1.92,0
+FARM-0171,Ibarapa East,2.3,Local,158.0,1359,May,Fair,No,Yes,4,14.0,No,2.42,0
+FARM-0332,Saki West,7.0,Local,258.0,1308,May,Good,No,Yes,2,8.0,Yes,2.78,0
+FARM-0155,Oyo West,2.1,Local,156.0,1311,April,Good,No,No,1,1.0,No,2.51,0
+FARM-0363,Ibarapa East,2.7,Improved,113.0,1056,April,Fair,No,No,0,18.0,Yes,2.47,0
+FARM-0138,Iseyin,3.2,Local,127.0,939,April,Fair,No,No,1,14.0,No,1.97,0
+FARM-0969,Ogbomoso North,3.7,Local,173.0,1225,May,Good,No,Yes,1,5.0,No,3.17,0
+FARM-0190,Ibarapa East,1.0,Improved,178.0,954,May,Poor,No,No,4,5.0,Yes,1.99,0
+FARM-0606,Saki West,3.4,Local,214.0,1254,April,Good,No,Yes,3,11.0,Yes,3.38,0
+FARM-0645,Ogbomoso North,3.8,Local,25.0,886,May,Fair,No,Yes,2,22.0,No,1.1,0
+FARM-0953,Akinyele,3.9,Improved,293.0,1537,March,Fair,No,No,2,17.0,Yes,3.22,0
+FARM-0508,Ogbomoso North,3.4,Improved,171.0,1055,April,Fair,No,Yes,4,22.0,No,3.31,0
+FARM-0830,Akinyele,3.9,Improved,179.0,968,May,Fair,No,Yes,0,16.0,No,2.63,0
+FARM-0833,Iseyin,0.7,Local,60.0,1406,April,Good,No,No,1,17.0,No,2.32,0
+FARM-0242,Ogbomoso North,1.0,Local,305.0,971,June,Fair,No,No,1,26.0,Yes,2.04,0
+FARM-0481,Saki West,8.0,Improved,283.0,989,April,Poor,No,Yes,2,8.0,No,2.71,0
+FARM-0660,Ogbomoso North,2.0,Local,280.0,1114,April,Good,Yes,Yes,2,25.0,No,3.45,1
+FARM-0859,Oyo West,4.3,Improved,183.0,824,April,Fair,No,No,0,14.0,Yes,2.07,0
+FARM-0220,Ibarapa East,3.9,Local,76.0,1073,April,Poor,No,Yes,1,18.0,No,1.38,0
+FARM-0731,Akinyele,5.0,Improved,230.0,1144,May,Good,No,Yes,1,15.0,No,3.77,0
+FARM-0143,Oyo West,4.2,Hybrid,179.0,1324,May,Fair,No,No,0,5.0,No,4.17,0
+FARM-0284,Ogbomoso North,4.7,Improved,212.0,1162,April,Fair,No,No,1,21.0,No,2.81,0
+FARM-0774,Akinyele,2.7,Local,110.0,1299,May,Poor,No,No,1,21.0,No,2.21,0
+FARM-0684,Saki West,7.9,Improved,343.0,1037,April,Good,No,Yes,2,18.0,Yes,3.67,0
+FARM-0566,Ibarapa East,12.1,Local,238.0,1002,April,Poor,No,Yes,1,17.0,No,2.16,0
+FARM-0353,Iseyin,1.4,Improved,163.0,1466,March,Fair,Yes,Yes,1,7.0,Yes,3.28,1
+FARM-0028,Ibarapa East,1.0,Local,143.0,1335,May,Fair,Yes,Yes,3,11.0,No,2.83,1
+FARM-0793,Saki West,3.2,Local,240.0,807,May,Poor,Yes,Yes,0,22.0,No,1.16,1
+FARM-0302,Kishi (Irepo),2.4,Improved,138.0,1180,April,Good,No,No,4,12.0,No,3.73,0
+FARM-0584,Kishi (Irepo),1.4,Improved,179.0,1133,May,Fair,Yes,No,3,14.0,Yes,3.93,0
+FARM-0486,Akinyele,8.2,Improved,175.0,1567,March,Fair,No,Yes,0,14.0,Yes,3.01,0
+FARM-0215,Ibarapa East,1.2,Improved,251.0,775,May,Poor,No,Yes,1,5.0,Yes,1.44,0
+FARM-0343,Iseyin,2.5,Local,129.0,1129,March,Fair,No,No,0,13.0,Yes,1.99,0
+FARM-0808,Akinyele,0.7,Improved,176.0,1012,May,Fair,No,Yes,2,7.0,No,3.36,0
+FARM-0614,Iseyin,2.4,Local,179.0,1275,May,Good,No,No,2,13.0,Yes,2.28,0
+FARM-0638,Akinyele,1.1,Improved,323.0,730,April,Poor,No,No,1,4.0,Yes,1.24,0
+FARM-1073,Iseyin,11.5,Local,103.0,1144,March,Good,No,Yes,2,12.0,No,2.23,0
+FARM-0217,Akinyele,3.6,Improved,199.0,1028,April,Poor,No,No,1,19.0,No,2.47,0
+FARM-0018,Iseyin,3.3,Hybrid,323.0,862,March,Fair,No,Yes,3,3.0,Yes,2.89,0
+FARM-0729,Ogbomoso North,3.4,Hybrid,220.0,1451,April,Poor,Yes,No,0,19.0,No,3.54,0
+FARM-0297,Ogbomoso North,2.6,Local,158.0,1332,June,Fair,No,No,1,16.0,No,2.41,0
+FARM-0676,Ibarapa East,4.7,Improved,67.0,1099,May,Poor,No,No,4,5.0,No,1.9,0
+FARM-0520,Ogbomoso North,6.7,Local,115.0,1040,May,Fair,No,Yes,1,23.0,No,2.58,0
+FARM-0878,Oyo West,2.5,Hybrid,282.0,1083,June,Good,No,No,1,13.0,Yes,3.92,0
+FARM-1085,Ogbomoso North,1.0,Local,266.0,1437,April,Fair,Yes,Yes,0,22.0,No,3.45,1
+FARM-0126,Oyo West,6.4,Local,272.0,806,March,Good,No,Yes,2,13.0,No,2.47,0
+FARM-0070,Iseyin,4.8,Local,186.0,1540,March,Fair,No,No,2,7.0,Yes,2.74,0
+FARM-0460,Kishi (Irepo),3.3,Hybrid,219.0,1330,May,Poor,No,No,1,10.0,No,3.03,0
+FARM-0156,Oyo West,3.9,Improved,243.0,1548,May,Good,Yes,Yes,0,16.0,No,3.73,1
+FARM-0662,Kishi (Irepo),1.5,Hybrid,107.0,742,March,Good,No,Yes,0,17.0,No,2.03,0
+FARM-0005,Kishi (Irepo),1.5,Improved,76.0,1108,June,Good,No,Yes,3,25.0,No,2.4,0
+FARM-1047,Ogbomoso North,1.7,Hybrid,239.0,1266,April,Good,No,Yes,0,12.0,No,4.01,0
+FARM-0408,Saki West,0.8,Improved,152.0,1101,May,Fair,No,Yes,1,13.0,No,3.04,0
+FARM-0671,Saki West,1.0,Improved,231.0,970,April,Fair,No,Yes,4,7.0,No,2.75,0
+FARM-1048,Kishi (Irepo),1.0,Local,191.0,1028,April,Fair,No,Yes,2,21.0,No,2.06,0
+FARM-0983,Akinyele,1.6,Hybrid,150.0,1309,March,Fair,Yes,No,3,15.0,No,3.45,0
+FARM-0517,Akinyele,3.0,Improved,173.0,1482,May,Poor,No,No,0,1.0,No,2.37,0
+FARM-0887,Oyo West,3.6,Improved,222.0,1161,April,Fair,No,Yes,5,13.0,Yes,3.63,0
+FARM-0327,Oyo West,0.8,Hybrid,211.0,1086,April,Poor,No,No,1,21.0,Yes,3.39,0
+FARM-1038,Kishi (Irepo),4.0,Local,147.0,1015,May,Poor,No,Yes,0,19.0,No,1.23,0
+FARM-0030,Iseyin,0.5,Hybrid,145.0,1337,April,Fair,Yes,Yes,0,20.0,No,4.4,1
+FARM-0741,Saki West,1.3,Local,174.0,1397,April,Fair,Yes,No,4,1.0,No,2.41,0
+FARM-0545,Oyo West,6.7,Hybrid,279.0,1301,June,Fair,No,No,1,25.0,No,3.82,0
+FARM-0643,Saki West,1.8,Improved,137.0,1251,April,Fair,No,No,3,27.0,No,3.85,0
+FARM-0604,Iseyin,4.6,Improved,206.0,1111,May,Fair,No,No,0,10.0,No,3.26,0
+FARM-1015,Saki West,8.4,Local,179.0,958,April,Poor,No,Yes,2,17.0,Yes,1.5,0
+FARM-0597,Saki West,3.4,Local,155.0,1231,April,Fair,No,No,3,1.0,No,1.58,0
+FARM-0620,Akinyele,1.6,Local,160.0,1318,May,Fair,No,Yes,0,19.0,Yes,2.43,0
+FARM-0054,Kishi (Irepo),0.9,Local,255.0,1280,April,Fair,No,No,0,16.0,No,2.56,0
+FARM-0683,Ibarapa East,3.7,Hybrid,152.0,1032,April,Fair,No,No,3,14.0,No,3.3,0
+FARM-0157,Kishi (Irepo),1.4,Local,179.0,984,March,Poor,No,Yes,1,13.0,No,2.26,0
+FARM-0333,Akinyele,2.4,Local,303.0,1358,March,Good,No,No,1,26.0,No,3.59,0
+FARM-1012,Akinyele,5.1,Improved,144.0,1128,April,Good,No,Yes,3,5.0,No,4.06,0
+FARM-0739,Ibarapa East,1.7,Local,179.0,1443,April,Good,No,No,1,27.0,Yes,2.7,0
+FARM-0266,Iseyin,2.4,Improved,211.0,1395,March,Fair,No,Yes,1,17.0,Yes,4.12,0
+FARM-0440,Akinyele,6.1,Local,155.0,1361,April,Fair,No,Yes,2,13.0,No,2.79,0
+FARM-0384,Kishi (Irepo),1.9,Local,130.0,1438,April,Fair,No,Yes,1,12.0,Yes,2.2,0
+FARM-0697,Ogbomoso North,4.2,Local,260.0,700,May,Fair,No,No,2,14.0,Yes,1.76,0
+FARM-0012,Ogbomoso North,1.4,Hybrid,308.0,1016,March,Good,No,No,2,20.0,No,3.83,0
+FARM-0151,Iseyin,0.7,Local,359.0,1155,March,Fair,No,Yes,1,11.0,No,3.02,0
+FARM-0293,Akinyele,7.9,Hybrid,224.0,1042,April,Poor,No,Yes,0,12.0,Yes,3.36,0
+FARM-0132,Ogbomoso North,5.4,Improved,144.0,938,March,Poor,No,Yes,2,25.0,Yes,2.35,0
+FARM-0017,Kishi (Irepo),4.8,Improved,196.0,1326,April,Fair,Yes,No,1,22.0,Yes,3.82,0
+FARM-0832,Akinyele,2.2,Local,261.0,1398,April,Poor,No,Yes,1,24.0,No,2.84,0
+FARM-0542,Ogbomoso North,1.7,Local,230.0,1077,April,Poor,No,No,2,1.0,Yes,2.09,0
+FARM-0073,Saki West,2.6,Local,134.0,1456,March,Good,No,Yes,1,9.0,No,2.44,0
+FARM-1067,Oyo West,3.5,Hybrid,263.0,1116,March,Good,Yes,No,1,12.0,Yes,4.56,0
+FARM-0988,Oyo West,1.3,Hybrid,132.0,1380,June,Poor,Yes,No,3,21.0,No,3.84,0
+FARM-0310,Iseyin,6.5,Improved,233.0,1286,April,Fair,No,No,3,12.0,Yes,3.21,0
+FARM-0338,Oyo West,2.8,Local,210.0,1512,April,Good,No,Yes,3,15.0,Yes,2.65,0
+FARM-0724,Ibarapa East,-2.0,Hybrid,74.0,1027,March,Fair,No,Yes,6,13.0,No,3.52,0
+FARM-0376,Ibarapa East,5.8,Local,307.0,1370,May,Fair,No,Yes,0,23.0,Yes,2.83,0
+FARM-0320,Iseyin,3.1,Local,95.0,1092,May,Poor,No,Yes,3,15.0,Yes,2.1,0
+FARM-0416,Ogbomoso North,3.3,Hybrid,150.0,1347,June,Good,No,No,1,18.0,No,3.49,0
+FARM-0152,Ibarapa East,2.3,Hybrid,184.0,1237,April,Poor,No,No,2,19.0,Yes,3.79,0
+FARM-0372,Ibarapa East,2.1,Improved,202.0,1448,April,Poor,No,No,0,8.0,Yes,2.62,0
+FARM-0045,Kishi (Irepo),3.7,Local,219.0,1398,June,Fair,No,No,1,15.0,No,2.66,0
+FARM-0855,Oyo West,0.5,Local,147.0,880,April,Good,No,No,2,13.0,Yes,2.18,0
+FARM-0745,Kishi (Irepo),5.4,Improved,196.0,1435,April,Good,No,No,0,2.0,No,3.37,0
+FARM-0211,Akinyele,1.6,Hybrid,224.0,1463,May,Fair,No,No,2,3.0,Yes,3.9,0
+FARM-0254,Saki West,3.3,Local,259.0,892,May,Fair,No,Yes,1,11.0,Yes,2.56,0
+FARM-0875,Kishi (Irepo),1.2,Improved,319.0,859,May,Poor,No,Yes,0,11.0,No,2.16,0
+FARM-0882,Ogbomoso North,3.7,Improved,174.0,1182,May,Poor,No,No,5,6.0,No,3.15,0
+FARM-0538,Iseyin,0.9,Hybrid,304.0,1030,March,Fair,No,Yes,0,9.0,No,3.12,0
+FARM-0674,Akinyele,9.6,Local,97.0,976,April,Fair,No,No,0,15.0,Yes,1.55,0
+FARM-1066,Iseyin,1.2,Local,377.0,1184,April,Fair,No,No,0,20.0,No,2.43,0
+FARM-0888,Iseyin,1.5,Hybrid,307.0,904,May,Fair,No,Yes,2,32.0,No,3.89,0
+FARM-1088,Ibarapa East,4.1,Hybrid,318.0,1264,May,Fair,No,Yes,3,24.0,Yes,4.67,0
+FARM-0090,Ibarapa East,1.4,Improved,305.0,1444,March,Good,No,No,1,12.0,Yes,3.64,0
+FARM-1013,Ogbomoso North,1.3,Improved,167.0,1167,May,Poor,No,Yes,2,12.0,Yes,3.24,0
+FARM-1050,Oyo West,4.3,Local,102.0,1490,May,Good,No,No,1,19.0,Yes,2.62,0
+FARM-0081,Akinyele,1.9,Local,203.0,1130,June,Poor,No,Yes,1,18.0,No,1.5,0
+FARM-0962,Saki West,4.9,Hybrid,179.0,1278,May,Good,No,No,1,1.0,No,3.32,0
+FARM-0907,Ogbomoso North,7.9,Hybrid,128.0,1361,April,Good,No,No,0,29.0,No,3.98,0
+FARM-0450,Saki West,1.9,Improved,192.0,1307,April,Poor,No,No,1,10.0,No,2.94,0
+FARM-0404,Kishi (Irepo),5.2,Improved,200.0,1339,May,Good,No,Yes,0,10.0,No,4.0,0
+FARM-0393,Oyo West,1.1,Improved,78.0,1218,April,Poor,Yes,Yes,2,10.0,Yes,2.57,1
+FARM-0033,Iseyin,0.4,Hybrid,172.0,1444,April,Fair,No,Yes,1,24.0,No,4.04,0
+FARM-0965,Ogbomoso North,0.6,Local,129.0,1301,March,Good,No,Yes,3,15.0,No,2.44,0
+FARM-0665,Saki West,13.4,Improved,190.0,1007,May,Fair,No,Yes,2,9.0,No,2.25,0
+FARM-0213,Kishi (Irepo),5.5,Local,246.0,915,April,Good,No,No,2,3.0,No,1.89,0
+FARM-0529,Iseyin,1.0,Improved,352.0,1240,April,Fair,No,No,0,12.0,Yes,2.95,0
+FARM-0736,Oyo West,2.3,Improved,125.0,971,May,Fair,No,Yes,2,16.0,Yes,3.03,0
+FARM-0783,Kishi (Irepo),4.6,Hybrid,165.0,947,April,Poor,No,No,0,22.0,No,3.08,0
+FARM-0140,Ibarapa East,5.6,Improved,304.0,1039,April,Fair,No,No,0,8.0,Yes,2.96,0
+FARM-0389,Saki West,1.4,Local,143.0,956,April,Poor,No,No,0,9.0,Yes,0.84,0
+FARM-0125,Ogbomoso North,2.4,Hybrid,182.0,1375,April,Poor,No,Yes,3,1.0,No,3.37,0
+FARM-0949,Oyo West,5.6,Improved,369.0,962,April,Fair,No,Yes,2,12.0,No,2.88,0
+FARM-0815,Akinyele,11.8,Improved,190.0,731,April,Poor,No,Yes,0,6.0,No,1.59,0
+FARM-0118,Oyo West,7.7,Improved,115.0,1401,April,Fair,Yes,Yes,2,20.0,No,3.63,1
+FARM-0117,Ibarapa East,3.9,Hybrid,118.0,846,May,Fair,No,Yes,1,10.0,Yes,2.9,0
+FARM-0867,Ibarapa East,2.6,Local,248.0,1323,May,Poor,No,Yes,1,6.0,No,2.2,0
+FARM-0308,Kishi (Irepo),1.8,Improved,212.0,1328,March,Good,No,No,1,32.0,Yes,3.73,0
+FARM-0307,Kishi (Irepo),2.3,Hybrid,201.0,1238,April,Good,Yes,Yes,1,15.0,Yes,4.29,1
+FARM-0735,Iseyin,2.2,Hybrid,198.0,1106,March,Fair,No,Yes,2,9.0,Yes,3.3,0
+FARM-0231,Akinyele,2.0,Hybrid,320.0,1178,May,Poor,No,Yes,4,14.0,No,4.76,0
+FARM-0579,Saki West,1.4,Hybrid,179.0,726,May,Good,No,Yes,3,13.0,Yes,3.28,0
+FARM-0989,Oyo West,2.2,Local,59.0,706,March,Fair,No,Yes,0,30.0,Yes,0.3,0
+FARM-0360,Iseyin,1.4,Local,71.0,725,May,Good,No,Yes,1,19.0,No,1.56,0
+FARM-1037,Akinyele,1.8,Improved,173.0,1200,May,Good,No,Yes,2,4.0,No,3.25,0
+FARM-0083,Iseyin,3.6,Hybrid,298.0,1226,April,Good,No,No,1,31.0,Yes,4.28,0
+FARM-0210,Kishi (Irepo),6.7,Hybrid,249.0,1481,April,Fair,No,No,1,13.0,Yes,3.91,0
+FARM-0691,Saki West,1.3,Hybrid,254.0,968,June,Fair,No,No,1,28.0,Yes,3.17,0
+FARM-0294,Akinyele,4.2,Improved,261.0,1258,April,Fair,No,Yes,1,16.0,No,3.2,0
+FARM-0237,Iseyin,12.1,Hybrid,216.0,852,April,Fair,No,No,4,9.0,No,2.6,0
+FARM-0411,Saki West,6.5,Improved,175.0,1000,March,Fair,No,Yes,0,1.0,Yes,2.56,0
+FARM-0223,Saki West,1.0,Local,179.0,1128,June,Fair,No,Yes,1,24.0,Yes,1.82,0
+FARM-0290,Ogbomoso North,5.9,Local,206.0,1019,April,Fair,No,No,3,20.0,No,1.61,0
+FARM-0762,Saki West,4.3,Improved,176.0,1093,April,Poor,Yes,Yes,2,1.0,Yes,2.69,1
+FARM-0699,Iseyin,4.5,Improved,164.0,1297,May,Good,Yes,Yes,1,14.0,No,3.5,1
+FARM-0621,Kishi (Irepo),2.2,Local,107.0,1346,May,Fair,No,Yes,2,17.0,No,2.5,0
+FARM-1035,Saki West,3.6,Hybrid,50.0,659,March,Good,No,Yes,0,1.0,Yes,1.34,0
+FARM-0142,Kishi (Irepo),1.4,Hybrid,262.0,1700,April,Fair,No,No,2,21.0,No,3.38,0
+FARM-0174,Iseyin,1.8,Improved,285.0,977,April,Poor,No,No,2,10.0,Yes,2.46,0
+FARM-0642,Akinyele,3.8,Local,161.0,1093,April,Fair,No,Yes,5,18.0,Yes,2.68,0
+FARM-1075,Ibarapa East,2.7,Local,179.0,1181,June,Fair,No,Yes,3,17.0,No,2.87,0
+FARM-0900,Saki West,2.5,Local,201.0,1417,April,Poor,No,Yes,2,19.0,No,2.21,0
+FARM-0897,Oyo West,5.9,Hybrid,67.0,1144,April,Good,No,Yes,0,1.0,Yes,4.2,0
+FARM-1055,Ibarapa East,2.3,Hybrid,158.0,1600,April,Fair,No,Yes,0,19.0,No,3.65,0
+FARM-0944,Kishi (Irepo),5.2,Improved,272.0,1332,May,Fair,No,Yes,0,21.0,No,3.3,0
+FARM-1007,Akinyele,1.6,Local,164.0,1266,April,Good,Yes,No,2,20.0,No,3.04,0
+FARM-0961,Ibarapa East,1.2,Hybrid,12.0,1136,April,Good,No,No,1,13.0,No,3.33,0
+FARM-0990,Saki West,1.6,Improved,227.0,1089,May,Poor,No,No,1,15.0,Yes,2.48,0
+FARM-0119,Iseyin,3.1,Local,52.0,957,April,Fair,No,Yes,1,19.0,Yes,1.47,0
+FARM-0686,Akinyele,0.8,Local,338.0,1049,April,Fair,No,No,4,4.0,No,2.37,0
+FARM-0309,Iseyin,4.0,Local,5.0,1371,April,Poor,No,Yes,0,21.0,No,1.27,0
+FARM-0256,Iseyin,1.1,Hybrid,153.0,1454,April,Good,No,Yes,0,13.0,Yes,4.04,0
+FARM-0291,Ogbomoso North,2.4,Hybrid,164.0,961,April,Fair,No,Yes,0,31.0,Yes,2.77,0
+FARM-0455,Oyo West,1.3,Hybrid,270.0,1153,April,Fair,No,No,1,22.0,No,3.95,0
+FARM-0651,Ogbomoso North,2.9,Hybrid,344.0,728,May,Poor,No,Yes,1,5.0,Yes,2.85,0
+FARM-0168,Akinyele,2.2,Improved,159.0,989,April,Poor,No,No,1,20.0,Yes,1.79,0
+FARM-0243,Akinyele,6.1,Hybrid,205.0,1103,May,Fair,No,No,3,14.0,No,3.8,0
+FARM-1016,Akinyele,1.9,Hybrid,202.0,1301,March,Poor,No,Yes,1,15.0,No,3.53,0
+FARM-0947,Oyo West,3.4,Hybrid,277.0,742,March,Good,No,No,2,26.0,No,3.06,0
+FARM-0352,Akinyele,2.0,Hybrid,133.0,1471,May,Fair,No,Yes,2,5.0,Yes,3.74,0
+FARM-1068,Kishi (Irepo),1.8,Improved,4.0,1117,May,Good,No,No,2,12.0,Yes,2.47,0
+FARM-0624,Oyo West,1.1,Improved,262.0,1129,June,Good,Yes,No,0,5.0,Yes,3.47,0
+FARM-0742,Ibarapa East,2.6,Improved,103.0,1061,April,Fair,No,No,2,7.0,No,2.74,0
+FARM-0086,Iseyin,0.6,Hybrid,134.0,1431,May,Fair,No,No,2,1.0,No,3.41,0
+FARM-0429,Oyo West,3.7,Hybrid,185.0,1224,April,Fair,No,Yes,3,2.0,No,3.8,0
+FARM-0396,Ogbomoso North,1.6,Local,162.0,1295,April,Good,No,Yes,2,21.0,Yes,3.17,0
+FARM-0776,Kishi (Irepo),0.8,Improved,208.0,1017,April,Fair,No,No,0,24.0,No,2.92,0
+FARM-1046,Oyo West,3.6,Hybrid,152.0,1063,April,Poor,No,Yes,2,4.0,No,3.13,0
+FARM-0148,Ibarapa East,1.9,Local,163.0,1389,March,Poor,No,Yes,2,20.0,No,3.07,0
+FARM-0016,Oyo West,1.5,Improved,140.0,1396,April,Fair,No,No,1,7.0,No,2.29,0
+FARM-0721,Oyo West,0.9,Improved,131.0,983,April,Poor,No,Yes,1,13.0,No,2.24,0
+FARM-0480,Saki West,0.5,Local,29.0,918,April,Poor,No,Yes,3,14.0,Yes,2.04,0
+FARM-0238,Oyo West,2.8,Hybrid,118.0,1124,April,Fair,Yes,No,5,29.0,No,3.78,0
+FARM-0150,Akinyele,2.6,Local,128.0,991,March,Good,No,Yes,0,15.0,No,2.29,0
+FARM-0019,Ogbomoso North,1.9,Local,195.0,1224,June,Fair,No,Yes,2,16.0,No,2.07,0
+FARM-0263,Ogbomoso North,2.8,Local,0.0,746,April,Fair,No,Yes,0,34.0,No,0.3,0
+FARM-0497,Kishi (Irepo),4.1,Local,267.0,1168,May,Good,No,Yes,2,24.0,No,3.11,0
+FARM-0575,Oyo West,2.5,Improved,226.0,890,April,Good,No,No,2,21.0,No,2.36,0
+FARM-0682,Akinyele,9.8,Improved,338.0,1112,June,Poor,No,No,0,16.0,No,2.28,0
+FARM-0407,Iseyin,2.1,Hybrid,96.0,1262,May,Fair,No,No,0,4.0,No,3.49,0
+FARM-0051,Ogbomoso North,3.6,Hybrid,164.0,787,May,Poor,No,Yes,3,19.0,Yes,2.5,0
+FARM-0099,Saki West,1.5,Local,257.0,913,May,Good,Yes,Yes,2,20.0,Yes,3.4,1
+FARM-0693,Oyo West,1.3,Local,270.0,1370,March,Poor,No,Yes,0,16.0,Yes,2.64,0
+FARM-0593,Saki West,2.4,Improved,158.0,1137,April,Fair,Yes,Yes,0,1.0,Yes,2.93,1
+FARM-0002,Ogbomoso North,5.6,Hybrid,215.0,1593,May,Poor,No,Yes,1,10.0,Yes,3.25,0
+FARM-0059,Ogbomoso North,1.0,Improved,158.0,1157,May,Poor,No,Yes,2,12.0,Yes,3.52,0
+FARM-0391,Oyo West,4.1,Local,125.0,941,May,Fair,No,Yes,0,2.0,No,1.37,0
+FARM-0244,Akinyele,1.5,Improved,94.0,1030,April,Good,No,No,4,13.0,No,3.1,0
+FARM-0659,Saki West,5.7,Local,103.0,1074,March,Fair,No,No,1,9.0,Yes,1.83,0
+FARM-0271,Ogbomoso North,5.5,Improved,132.0,1312,May,Fair,Yes,No,2,13.0,No,3.3,0
+FARM-0430,Ibarapa East,2.3,Local,214.0,1598,May,Fair,No,No,3,16.0,No,2.61,0
+FARM-0092,Ogbomoso North,3.7,Improved,77.0,1113,April,Poor,No,No,1,10.0,Yes,2.09,0
+FARM-0539,Oyo West,3.4,Hybrid,179.0,1183,May,Fair,No,Yes,2,25.0,Yes,3.76,0
+FARM-0773,Ogbomoso North,5.1,Local,152.0,950,April,Poor,No,No,0,10.0,Yes,1.16,0
+FARM-0413,Ibarapa East,2.3,Improved,187.0,819,April,Good,No,Yes,0,1.0,No,2.41,0
+FARM-0344,Akinyele,1.9,Hybrid,204.0,764,May,Fair,No,Yes,0,16.0,Yes,2.33,0
+FARM-0361,Saki West,1.1,Improved,150.0,1112,April,Fair,No,Yes,2,16.0,Yes,3.08,0
+FARM-0946,Iseyin,3.0,Local,245.0,1164,June,Fair,Yes,No,1,12.0,No,2.26,0
+FARM-0491,Oyo West,4.2,Hybrid,210.0,1051,April,Good,No,Yes,2,15.0,Yes,4.89,0
+FARM-0722,Saki West,1.2,Local,145.0,1560,June,Fair,No,No,2,23.0,No,1.8,0
+FARM-0556,Ogbomoso North,2.0,Local,139.0,1354,April,Fair,No,Yes,1,8.0,Yes,2.44,0
+FARM-0469,Iseyin,0.9,Local,179.0,758,June,Good,No,Yes,1,23.0,No,1.79,0
+FARM-0023,Ogbomoso North,5.5,Improved,164.0,1361,March,Fair,No,Yes,2,16.0,No,3.26,0
+FARM-0842,Ibarapa East,5.1,Local,160.0,1008,May,Fair,No,No,2,14.0,Yes,2.19,0
+FARM-0283,Iseyin,2.1,Hybrid,283.0,1189,April,Fair,No,Yes,4,14.0,No,3.78,0
+FARM-0778,Oyo West,1.8,Hybrid,114.0,1318,April,Good,No,Yes,3,16.0,Yes,4.87,0
+FARM-1004,Kishi (Irepo),2.5,Local,153.0,1131,May,Fair,No,No,2,14.0,No,2.29,0
+FARM-0463,Ibarapa East,2.3,Hybrid,132.0,1453,May,Poor,Yes,Yes,1,1.0,Yes,3.54,1
+FARM-0527,Iseyin,1.0,Hybrid,78.0,1184,March,Good,No,Yes,1,10.0,No,3.21,0
+FARM-0313,Ibarapa East,8.7,Local,165.0,934,June,Good,No,No,0,4.0,No,1.33,0
+FARM-0374,Oyo West,2.2,Improved,207.0,1433,March,Fair,No,Yes,4,19.0,Yes,3.82,0
+FARM-0365,Kishi (Irepo),2.6,Hybrid,179.0,1046,May,Fair,No,Yes,1,4.0,Yes,3.51,0
+FARM-0006,Ogbomoso North,4.1,Local,158.0,1318,April,Poor,Yes,No,4,13.0,No,2.92,0
+FARM-0102,Saki West,1.0,Local,126.0,1083,March,Good,Yes,No,2,19.0,No,2.15,0
+FARM-0639,Iseyin,2.7,Local,272.0,1320,April,Fair,No,No,3,5.0,No,2.69,0
+FARM-0405,Oyo West,1.9,Hybrid,420.0,1394,May,Fair,No,No,2,19.0,Yes,3.78,0
+FARM-0786,Iseyin,0.8,Local,160.0,1563,April,Poor,No,No,2,7.0,No,1.87,0
+FARM-0636,Iseyin,3.3,Improved,124.0,1070,April,Good,No,No,3,6.0,No,3.29,0
+FARM-0504,Ibarapa East,0.9,Improved,170.0,1076,May,Good,No,Yes,1,13.0,Yes,2.5,0
+FARM-0053,Ogbomoso North,13.8,Hybrid,226.0,1124,March,Poor,No,No,1,19.0,No,3.27,0
+FARM-0467,Iseyin,1.2,Hybrid,184.0,1143,April,Good,No,No,2,3.0,Yes,3.77,0
+FARM-0623,Saki West,7.0,Local,345.0,1164,May,Fair,No,No,2,13.0,Yes,2.68,0
+FARM-0004,Oyo West,2.3,Local,70.0,896,May,Good,No,Yes,2,17.0,Yes,1.97,0
+FARM-0857,Ogbomoso North,2.6,Local,72.0,1045,April,Fair,No,No,1,14.0,Yes,2.25,0
+FARM-0844,Saki West,2.9,Local,262.0,611,March,Fair,No,Yes,1,9.0,Yes,0.68,0
+FARM-0443,Ibarapa East,7.6,Local,179.0,1140,May,Fair,No,Yes,4,7.0,Yes,2.68,0
+FARM-0567,Kishi (Irepo),1.8,Improved,180.0,1253,April,Poor,No,Yes,2,22.0,No,2.9,0
+FARM-0120,Ibarapa East,1.4,Local,179.0,1120,April,Good,No,Yes,3,20.0,Yes,3.17,0
+FARM-1058,Saki West,4.2,Local,72.0,1010,April,Poor,No,No,2,13.0,Yes,1.24,0
+FARM-0484,Saki West,2.0,Improved,135.0,1321,May,Poor,No,No,3,15.0,No,3.37,0
+FARM-0448,Saki West,3.6,Hybrid,172.0,1091,March,Poor,No,No,0,3.0,No,3.04,0
+FARM-0543,Kishi (Irepo),0.9,Hybrid,209.0,860,May,Poor,No,No,0,18.0,No,2.42,0
+FARM-0175,Saki West,1.6,Local,130.0,943,March,Good,Yes,No,1,5.0,No,2.33,0
+FARM-0987,Ogbomoso North,1.8,Local,144.0,1082,April,Fair,No,No,2,25.0,No,2.32,0
+FARM-0588,Saki West,9.9,Improved,174.0,1388,May,Good,No,No,0,13.0,No,3.67,0
+FARM-0068,Ibarapa East,1.5,Local,118.0,924,May,Fair,No,Yes,0,16.0,No,1.65,0
+FARM-0355,Iseyin,3.1,Local,172.0,1166,March,Fair,No,Yes,2,1.0,Yes,2.98,0
+FARM-0813,Akinyele,0.7,Local,189.0,883,March,Fair,No,No,0,12.0,Yes,1.98,0
+FARM-1054,Ogbomoso North,3.4,Hybrid,206.0,1414,April,Fair,No,Yes,1,10.0,Yes,3.81,0
+FARM-0415,Ogbomoso North,1.9,Improved,98.0,1317,April,Good,No,Yes,2,8.0,No,2.59,0
+FARM-0014,Iseyin,2.0,Hybrid,158.0,1202,June,Good,No,No,1,24.0,No,3.81,0
+FARM-1063,Oyo West,2.2,Local,134.0,1423,April,Fair,No,No,1,15.0,No,2.02,0
+FARM-0356,Iseyin,2.9,Hybrid,199.0,1429,May,Fair,No,Yes,2,10.0,No,4.34,0
+FARM-0852,Kishi (Irepo),2.6,Hybrid,238.0,997,May,Poor,No,Yes,2,17.0,Yes,3.7,0
+FARM-0637,Ibarapa East,1.6,Hybrid,181.0,1257,March,Poor,No,Yes,1,23.0,Yes,4.04,0
+FARM-0712,Saki West,2.4,Hybrid,212.0,1204,May,Good,No,No,2,13.0,No,4.07,0
+FARM-0113,Ibarapa East,1.3,Improved,0.0,1340,April,Fair,No,No,2,4.0,No,2.3,0
+FARM-0817,Akinyele,9.9,Local,179.0,962,May,Poor,No,No,2,9.0,No,1.27,0
+FARM-0322,Kishi (Irepo),4.8,Hybrid,0.0,1260,June,Fair,No,No,4,9.0,No,2.16,0
+FARM-0718,Saki West,3.4,Improved,179.0,810,April,Good,No,Yes,0,19.0,No,2.35,0
+FARM-0273,Ogbomoso North,2.9,Local,177.0,1133,April,Good,No,No,2,16.0,Yes,2.67,0
+FARM-0630,Oyo West,1.9,Hybrid,199.0,1059,May,Fair,Yes,Yes,1,10.0,Yes,4.01,1
+FARM-0072,Iseyin,4.7,Improved,229.0,1395,May,Good,No,Yes,1,27.0,Yes,4.15,0
+FARM-0560,Saki West,5.3,Improved,181.0,1275,May,Good,No,No,1,13.0,No,2.99,0
+FARM-0782,Akinyele,0.6,Improved,179.0,1321,May,Fair,No,No,2,13.0,Yes,3.6,0
+FARM-1049,Akinyele,3.0,Local,292.0,1043,May,Poor,No,Yes,1,9.0,Yes,1.89,0
+FARM-0400,Kishi (Irepo),1.6,Improved,138.0,1026,March,Good,No,No,1,20.0,Yes,2.9,0
+FARM-0066,Akinyele,3.3,Local,46.0,1124,April,Poor,Yes,Yes,1,9.0,No,2.3,1
+FARM-0395,Kishi (Irepo),1.8,Hybrid,187.0,1055,April,Fair,No,No,2,21.0,No,3.47,0
+FARM-0675,Saki West,3.1,Local,122.0,937,March,Good,No,No,0,14.0,No,1.91,0
+FARM-0432,Kishi (Irepo),0.5,Improved,110.0,1089,May,Fair,No,No,2,16.0,Yes,2.85,0
+FARM-0816,Iseyin,3.0,Improved,172.0,1232,May,Fair,No,No,0,13.0,Yes,3.69,0
+FARM-0426,Akinyele,10.7,Local,277.0,1384,May,Fair,No,Yes,1,3.0,No,2.24,0
+FARM-0926,Kishi (Irepo),3.3,Local,217.0,1384,April,Good,No,Yes,0,4.0,No,2.48,0
+FARM-0535,Iseyin,3.3,Local,146.0,1148,May,Fair,No,No,0,9.0,No,2.0,0
+FARM-0826,Kishi (Irepo),0.5,Local,129.0,1171,June,Poor,No,Yes,2,6.0,No,1.59,0
+FARM-0657,Iseyin,4.4,Hybrid,226.0,1185,March,Fair,Yes,Yes,2,15.0,No,4.74,1
+FARM-0177,Akinyele,10.3,Local,267.0,1413,April,Poor,No,Yes,0,10.0,No,1.68,0
+FARM-0869,Oyo West,2.2,Hybrid,280.0,1083,May,Fair,Yes,Yes,0,23.0,No,4.32,1
+FARM-0505,Akinyele,3.1,Improved,81.0,1455,April,Good,No,Yes,2,1.0,No,2.97,0
+FARM-0112,Iseyin,1.9,Improved,166.0,950,March,Fair,No,Yes,2,11.0,No,3.08,0
+FARM-0874,Akinyele,1.5,Improved,200.0,1120,May,Good,No,No,1,5.0,Yes,3.86,0
+FARM-0775,Ogbomoso North,5.2,Improved,110.0,1193,June,Good,No,Yes,1,3.0,No,2.65,0
+FARM-0824,Ogbomoso North,0.3,Local,220.0,1484,April,Good,No,Yes,0,2.0,No,2.48,0
+FARM-0180,Kishi (Irepo),2.7,Local,205.0,1104,April,Fair,No,No,1,18.0,No,2.11,0
+FARM-0502,Kishi (Irepo),2.0,Hybrid,109.0,734,May,Fair,No,No,0,3.0,No,1.49,0
+FARM-0499,Iseyin,4.6,Improved,73.0,918,April,Fair,No,Yes,1,16.0,No,2.1,0
+FARM-0626,Iseyin,4.4,Hybrid,122.0,1480,April,Poor,No,Yes,2,17.0,Yes,3.37,0
+FARM-0932,Iseyin,1.0,Local,230.0,1253,May,Fair,No,No,2,9.0,No,2.28,0
+FARM-0206,Saki West,4.1,Improved,151.0,1338,May,Poor,No,Yes,0,5.0,Yes,2.46,0
+FARM-0986,Akinyele,5.9,Improved,126.0,1105,April,Good,No,Yes,1,1.0,Yes,3.18,0
+FARM-0124,Akinyele,1.8,Local,179.0,1096,April,Good,No,No,5,13.0,No,2.47,0
+FARM-0831,Iseyin,1.0,Local,195.0,1178,April,Good,No,No,2,1.0,No,2.28,0
+FARM-0465,Iseyin,3.2,Hybrid,219.0,1077,March,Good,No,No,2,6.0,Yes,4.22,0
+FARM-0514,Ogbomoso North,1.4,Improved,252.0,1313,April,Fair,No,No,4,4.0,No,3.31,0
+FARM-1079,Iseyin,2.2,Local,149.0,1002,April,Fair,No,No,2,13.0,No,2.05,0
+FARM-0853,Ogbomoso North,1.4,Local,213.0,1283,April,Fair,No,Yes,3,24.0,Yes,2.9,0
+FARM-0260,Ogbomoso North,3.1,Hybrid,246.0,1171,April,Good,No,Yes,2,12.0,Yes,4.77,0
+FARM-0672,Ogbomoso North,1.4,Improved,206.0,999,May,Fair,No,No,1,5.0,No,2.63,0
+FARM-0306,Akinyele,5.0,Local,243.0,1076,May,Fair,No,Yes,3,3.0,No,2.36,0
+FARM-1027,Saki West,6.8,Hybrid,98.0,1274,May,Poor,No,Yes,2,5.0,No,3.03,0
+FARM-0914,Ibarapa East,0.8,Local,127.0,646,March,Poor,No,No,1,13.0,No,0.48,0
+FARM-0239,Oyo West,0.9,Local,114.0,1229,May,Fair,No,Yes,1,12.0,No,2.33,0
+FARM-0261,Kishi (Irepo),1.8,Local,240.0,1003,May,Good,No,Yes,2,31.0,No,2.77,0
+FARM-0027,Iseyin,0.8,Hybrid,112.0,1138,May,Fair,No,No,2,13.0,No,2.81,0
+FARM-0383,Iseyin,5.4,Hybrid,50.0,1388,March,Fair,No,No,2,13.0,Yes,3.24,0
+FARM-0577,Ogbomoso North,2.9,Hybrid,230.0,1146,April,Fair,No,No,1,22.0,Yes,3.31,0
+FARM-0194,Saki West,2.6,Local,217.0,1221,May,Good,No,Yes,0,15.0,Yes,2.76,0
+FARM-0191,Saki West,1.1,Local,229.0,1523,May,Poor,No,Yes,5,11.0,Yes,3.03,0
+FARM-0695,Kishi (Irepo),4.7,Hybrid,235.0,1271,March,Fair,No,Yes,2,7.0,Yes,4.34,0
+FARM-0534,Ogbomoso North,4.2,Local,179.0,896,March,Fair,No,No,2,26.0,No,1.65,0
+FARM-0954,Iseyin,11.1,Local,116.0,1273,April,Poor,No,No,1,14.0,No,1.9,0
+FARM-0176,Kishi (Irepo),2.4,Improved,207.0,1251,April,Poor,No,No,0,19.0,Yes,3.19,0
+FARM-0216,Oyo West,1.3,Local,123.0,1203,May,Fair,No,No,2,21.0,No,2.09,0
+FARM-0167,Oyo West,3.4,Hybrid,137.0,1181,May,Good,Yes,No,1,15.0,Yes,3.84,0
+FARM-0532,Iseyin,1.1,Hybrid,336.0,1336,May,Fair,No,No,1,17.0,Yes,4.36,0
+FARM-0342,Ogbomoso North,1.7,Hybrid,168.0,947,April,Poor,Yes,No,1,20.0,Yes,2.52,0
+FARM-0195,Oyo West,1.5,Local,275.0,1144,June,Good,No,Yes,0,29.0,No,2.36,0
+FARM-0984,Saki West,3.1,Local,47.0,1287,June,Good,No,No,0,13.0,No,1.11,0
+FARM-0144,Ibarapa East,1.8,Improved,150.0,814,April,Fair,No,No,1,16.0,No,1.85,0
+FARM-0582,Iseyin,1.2,Hybrid,179.0,1316,April,Fair,No,Yes,0,31.0,Yes,4.15,0
+FARM-0633,Iseyin,2.9,Hybrid,217.0,1278,March,Poor,No,Yes,1,12.0,No,4.04,0
+FARM-0825,Saki West,1.4,Hybrid,106.0,1474,April,Fair,No,Yes,2,18.0,No,3.52,0
+FARM-0758,Saki West,1.9,Local,159.0,1112,April,Good,No,No,2,22.0,No,2.8,0
+FARM-0303,Ogbomoso North,3.6,Improved,206.0,706,May,Poor,No,No,3,10.0,Yes,1.69,0
+FARM-0248,Kishi (Irepo),17.2,Hybrid,344.0,941,May,Fair,No,No,1,2.0,No,2.85,0
+FARM-0510,Akinyele,5.1,Hybrid,81.0,1326,April,Fair,No,Yes,1,9.0,No,3.19,0
+FARM-0435,Ogbomoso North,1.1,Hybrid,114.0,1195,June,Fair,No,No,3,3.0,Yes,3.61,0
+FARM-0182,Iseyin,2.0,Improved,197.0,1081,April,Good,No,No,1,21.0,No,3.4,0
+FARM-0286,Oyo West,4.2,Local,125.0,1154,April,Good,No,Yes,2,10.0,No,2.67,0
+FARM-0453,Saki West,9.3,Local,27.0,957,June,Fair,No,No,5,12.0,Yes,1.51,0
+FARM-0013,Akinyele,0.8,Local,118.0,1034,April,Fair,No,Yes,1,7.0,No,1.56,0
+FARM-0489,Kishi (Irepo),5.5,Hybrid,195.0,1297,May,Fair,Yes,Yes,3,3.0,Yes,4.77,1
+FARM-0937,Iseyin,4.8,Hybrid,235.0,1468,April,Fair,No,No,0,17.0,No,3.93,0
+FARM-0720,Kishi (Irepo),1.7,Hybrid,81.0,1256,May,Good,Yes,Yes,0,1.0,Yes,3.37,1
+FARM-0927,Akinyele,1.2,Improved,88.0,1330,May,Fair,No,No,1,7.0,No,3.23,0
+FARM-0340,Iseyin,2.1,Local,83.0,1643,May,Fair,No,No,4,10.0,No,1.93,0
+FARM-0803,Ogbomoso North,1.0,Improved,138.0,855,April,Good,No,No,0,11.0,Yes,2.5,0
+FARM-0673,Akinyele,1.8,Hybrid,99.0,1220,April,Poor,No,Yes,2,1.0,No,2.86,0
+FARM-0919,Akinyele,8.9,Hybrid,155.0,1091,May,Good,No,Yes,2,23.0,No,3.42,0
+FARM-0071,Kishi (Irepo),1.8,Hybrid,160.0,1161,May,Poor,No,Yes,2,19.0,No,3.74,0
+FARM-0688,Kishi (Irepo),1.9,Hybrid,241.0,1426,April,Fair,No,Yes,0,13.0,No,4.0,0
+FARM-1072,Oyo West,8.3,Improved,344.0,1201,April,Good,Yes,Yes,0,21.0,Yes,4.22,1
+FARM-0040,Ogbomoso North,0.8,Improved,163.0,884,June,Good,No,No,0,24.0,No,2.61,0
+FARM-0300,Ogbomoso North,1.9,Hybrid,221.0,1090,May,Good,No,No,1,10.0,No,3.67,0
+FARM-0042,Ogbomoso North,1.8,Hybrid,192.0,1067,April,Fair,No,No,3,21.0,No,2.99,0
+FARM-0390,Ogbomoso North,2.4,Local,142.0,1214,March,Fair,No,No,2,15.0,No,2.19,0
+FARM-0648,Ibarapa East,4.1,Improved,121.0,1003,April,Fair,No,Yes,0,27.0,No,3.11,0
+FARM-0318,Saki West,3.6,Local,103.0,1194,May,Good,Yes,No,1,26.0,Yes,2.92,0
+FARM-0304,Ibarapa East,2.0,Hybrid,150.0,972,May,Fair,No,Yes,2,6.0,No,3.49,0
+FARM-0214,Kishi (Irepo),4.2,Local,166.0,989,April,Good,No,Yes,1,12.0,Yes,1.9,0
+FARM-0632,Akinyele,0.8,Local,128.0,1034,April,Fair,No,Yes,1,38.0,Yes,2.8,0
+FARM-0288,Ibarapa East,1.1,Local,125.0,1240,May,Good,No,Yes,2,1.0,No,2.56,0
+FARM-0703,Akinyele,1.9,Hybrid,110.0,1072,May,Fair,No,No,0,18.0,No,3.76,0
+FARM-0679,Iseyin,2.7,Improved,174.0,1307,May,Good,No,Yes,0,4.0,Yes,2.94,0
+FARM-0225,Oyo West,4.3,Hybrid,159.0,1288,May,Good,No,Yes,4,21.0,No,4.49,0
+FARM-0821,Ibarapa East,5.1,Local,220.0,1019,May,Good,No,Yes,1,25.0,No,2.66,0
+FARM-0726,Ogbomoso North,1.4,Hybrid,179.0,1087,April,Poor,No,Yes,2,14.0,No,3.28,0
+FARM-0100,Iseyin,3.1,Improved,89.0,1465,March,Fair,No,No,3,14.0,No,2.55,0
+FARM-0814,Iseyin,5.5,Local,133.0,1220,May,Poor,No,Yes,1,16.0,Yes,2.26,0
+FARM-0062,Kishi (Irepo),5.0,Hybrid,161.0,1555,April,Fair,No,No,1,4.0,Yes,3.24,0
+FARM-0026,Kishi (Irepo),4.6,Local,126.0,689,June,Good,No,Yes,3,10.0,No,0.9,0
+FARM-0880,Iseyin,2.6,Local,183.0,1059,May,Fair,Yes,Yes,1,5.0,No,2.08,1
+FARM-1033,Kishi (Irepo),1.1,Hybrid,261.0,1115,April,Good,No,Yes,1,32.0,Yes,4.62,0
+FARM-0889,Kishi (Irepo),1.6,Hybrid,296.0,1303,June,Fair,No,Yes,0,16.0,No,3.52,0
+FARM-0945,Ogbomoso North,6.7,Improved,169.0,1457,May,Good,No,No,3,10.0,Yes,3.74,0
+FARM-0410,Ibarapa East,4.0,Local,114.0,1405,April,Good,No,No,3,11.0,No,2.45,0
+FARM-0020,Iseyin,1.9,Improved,10.0,1462,April,Good,No,No,0,21.0,No,3.3,0
+FARM-0890,Oyo West,2.5,Improved,346.0,921,May,Fair,No,Yes,2,9.0,No,2.93,0
+FARM-0994,Ogbomoso North,0.9,Local,88.0,1136,May,Fair,No,Yes,1,1.0,No,2.0,0
+FARM-0495,Ibarapa East,2.9,Hybrid,266.0,1255,March,Fair,Yes,No,1,9.0,Yes,4.38,0
+FARM-0253,Akinyele,3.0,Hybrid,49.0,1188,March,Fair,No,No,2,27.0,Yes,3.89,0
+FARM-0368,Ibarapa East,2.6,Improved,149.0,944,April,Good,No,Yes,1,13.0,No,3.01,0
+FARM-0159,Saki West,1.6,Improved,179.0,1046,May,Poor,Yes,No,1,7.0,Yes,2.72,0
+FARM-0908,Akinyele,8.3,Local,197.0,1074,May,Good,No,Yes,1,36.0,No,3.1,0
+FARM-0920,Akinyele,2.9,Improved,173.0,973,April,Fair,No,Yes,0,10.0,Yes,2.57,0
+FARM-0995,Iseyin,1.5,Improved,179.0,785,May,Fair,No,No,0,5.0,No,1.84,0
+FARM-0394,Iseyin,5.3,Improved,138.0,1210,May,Good,No,No,1,11.0,No,3.67,0
+FARM-0492,Saki West,1.7,Hybrid,207.0,1050,May,Fair,Yes,No,2,12.0,No,3.78,0
+FARM-0196,Ibarapa East,1.3,Hybrid,211.0,1042,April,Good,No,No,2,11.0,No,3.1,0
+FARM-0854,Ogbomoso North,8.8,Local,141.0,1049,May,Poor,No,Yes,2,5.0,Yes,1.71,0
+FARM-0258,Kishi (Irepo),4.4,Local,67.0,1083,March,Fair,No,Yes,0,13.0,No,1.14,0
+FARM-0605,Ibarapa East,4.5,Local,253.0,1204,April,Fair,No,Yes,1,17.0,Yes,2.7,0
+FARM-1018,Iseyin,3.3,Hybrid,63.0,1274,April,Fair,No,Yes,1,16.0,No,3.51,0
+FARM-0740,Akinyele,0.9,Hybrid,126.0,1107,April,Good,No,No,1,11.0,No,3.21,0
+FARM-1011,Ogbomoso North,3.4,Improved,260.0,1171,April,Fair,No,Yes,3,3.0,Yes,3.52,0
+FARM-1076,Kishi (Irepo),2.8,Local,310.0,1082,April,Good,No,Yes,2,19.0,No,2.83,0
+FARM-0137,Oyo West,2.3,Local,146.0,1164,April,Fair,No,Yes,0,8.0,Yes,2.16,0
+FARM-0192,Iseyin,9.5,Improved,173.0,795,March,Good,No,No,1,13.0,No,2.33,0
+FARM-0145,Oyo West,0.6,Improved,206.0,697,April,Good,No,No,1,22.0,Yes,2.35,0
+FARM-0011,Iseyin,2.2,Improved,211.0,1085,March,Fair,No,No,2,17.0,No,2.19,0
+FARM-0873,Saki West,1.5,Local,268.0,1457,April,Good,No,Yes,1,1.0,No,3.09,0
+FARM-0654,Saki West,3.3,Hybrid,246.0,1139,April,Good,No,Yes,0,13.0,Yes,4.25,0
+FARM-0230,Iseyin,1.1,Local,106.0,1407,March,Poor,No,Yes,2,20.0,No,2.48,0
+FARM-0431,Saki West,15.2,Hybrid,160.0,826,April,Fair,No,No,5,11.0,No,3.11,0
+FARM-0055,Iseyin,3.5,Improved,132.0,1215,June,Fair,No,Yes,2,17.0,No,3.28,0
+FARM-0565,Saki West,1.5,Local,90.0,1414,April,Poor,No,No,2,13.0,Yes,1.89,0
+FARM-1010,Ogbomoso North,7.1,Hybrid,306.0,1098,March,Good,No,Yes,1,1.0,Yes,3.75,0
+FARM-0069,Oyo West,1.9,Local,110.0,1004,May,Fair,No,Yes,0,19.0,No,2.06,0
+FARM-0224,Iseyin,3.5,Hybrid,134.0,1151,May,Fair,Yes,Yes,3,16.0,No,4.6,1
+FARM-1052,Iseyin,2.5,Improved,107.0,632,April,Good,No,Yes,1,3.0,No,1.49,0
+FARM-0572,Saki West,2.1,Hybrid,160.0,1030,May,Fair,No,Yes,1,12.0,Yes,3.56,0
+FARM-0879,Ogbomoso North,4.0,Hybrid,265.0,986,May,Good,No,No,2,4.0,No,3.21,0
+FARM-0871,Oyo West,2.2,Improved,227.0,786,April,Good,Yes,Yes,1,7.0,No,3.16,1
+FARM-0810,Iseyin,7.1,Improved,66.0,1351,May,Good,No,No,0,16.0,No,2.31,0
+FARM-0698,Kishi (Irepo),1.9,Local,109.0,893,May,Fair,No,Yes,1,25.0,No,1.95,0
+FARM-0924,Oyo West,1.9,Hybrid,326.0,1357,April,Good,No,Yes,2,13.0,Yes,4.76,0
+FARM-0436,Kishi (Irepo),3.6,Hybrid,97.0,1167,April,Fair,No,Yes,2,6.0,No,3.76,0

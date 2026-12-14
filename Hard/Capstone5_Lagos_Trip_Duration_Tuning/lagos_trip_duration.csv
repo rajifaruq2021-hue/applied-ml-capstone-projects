@@ -1,0 +1,3001 @@
+trip_id,pickup_area,hour,day_of_week,vehicle_type,distance_km,rain,public_holiday,stops,driver_rating,duration_min
+TRIP-00001,Ajah,14,Sat,Car,1.2,No,No,0,4.71,9.6
+TRIP-00002,Ajah,12,Sat,Car,6.4,No,No,1,4.48,33.4
+TRIP-00003,Victoria Island,16,Thu,Car,8.6,No,No,0,4.33,49.6
+TRIP-00004,Ikorodu,17,Sun,Car,4.9,No,No,0,4.71,22.9
+TRIP-00005,Ikorodu,22,Fri,Keke,15.9,No,No,0,4.66,58.1
+TRIP-00006,Ikeja,11,Mon,Bike,7.8,No,No,1,4.61,27.8
+TRIP-00007,Victoria Island,5,Sun,Car,31.6,No,No,0,4.46,86.6
+TRIP-00008,Oshodi,8,Sat,Keke,6.7,No,No,3,4.62,50.3
+TRIP-00009,Lekki,18,Wed,Car,10.2,No,No,0,4.79,69.4
+TRIP-00010,Ajah,12,Wed,Car,2.7,No,No,1,4.54,16.3
+TRIP-00011,Yaba,18,Thu,Car,8.6,No,No,0,4.85,49.3
+TRIP-00012,Surulere,20,Thu,Car,2.5,No,No,1,4.31,12.6
+TRIP-00013,Ikorodu,21,Wed,Car,3.3,Yes,Yes,3,4.32,33.3
+TRIP-00014,Ikeja,9,Thu,Car,13.7,No,No,0,5.0,63.3
+TRIP-00015,Lekki,22,Fri,Keke,4.2,No,No,0,5.0,37.6
+TRIP-00016,Victoria Island,13,Mon,Car,14.8,No,No,0,4.5,43.5
+TRIP-00017,Victoria Island,8,Sat,Keke,13.4,No,No,0,4.51,71.3
+TRIP-00018,Ajah,8,Tue,Car,14.7,No,No,0,4.88,91.7
+TRIP-00019,Oshodi,13,Tue,Car,3.5,No,No,1,4.78,17.7
+TRIP-00020,Ikorodu,20,Thu,Bike,7.8,No,No,0,4.41,26.6
+TRIP-00021,Lekki,6,Mon,Bike,11.6,No,No,3,5.0,51.8
+TRIP-00022,Ajah,20,Sun,Car,19.2,No,No,1,4.63,63.9
+TRIP-00023,Victoria Island,7,Tue,Keke,13.8,No,No,0,4.76,102.0
+TRIP-00024,Oshodi,14,Mon,Car,3.3,No,No,0,4.62,12.6
+TRIP-00025,Ajah,15,Thu,Bike,7.3,No,No,3,4.45,38.4
+TRIP-00026,Surulere,16,Wed,Car,6.4,No,No,3,4.51,52.8
+TRIP-00027,Ikorodu,11,Sun,Car,2.5,No,No,1,4.98,14.5
+TRIP-00028,Lekki,22,Sat,Car,3.5,No,Yes,3,4.21,34.6
+TRIP-00029,Victoria Island,22,Mon,Car,14.7,No,No,2,4.81,51.8
+TRIP-00030,Victoria Island,16,Mon,Car,11.4,No,No,0,4.27,74.2
+TRIP-00031,Oshodi,16,Thu,Car,5.0,No,No,1,4.76,29.7
+TRIP-00032,Ajah,22,Thu,Car,7.9,No,No,1,4.58,37.0
+TRIP-00033,Surulere,6,Sat,Car,9.0,No,No,0,4.49,37.1
+TRIP-00034,Surulere,7,Mon,Car,10.2,Yes,No,3,4.77,81.5
+TRIP-00035,Ikeja,22,Sun,Car,28.1,Yes,No,0,4.9,103.4
+TRIP-00036,Ikorodu,18,Thu,Car,3.9,No,No,1,5.0,36.6
+TRIP-00037,Ikorodu,5,Tue,Bike,3.2,No,No,2,4.84,21.6
+TRIP-00038,Victoria Island,16,Tue,Keke,1.4,Yes,No,0,4.2,20.6
+TRIP-00039,Oshodi,13,Wed,Keke,10.6,No,No,0,4.48,36.0
+TRIP-00040,Ajah,12,Tue,Car,8.3,No,Yes,0,4.72,39.7
+TRIP-00041,Ikorodu,22,Fri,Car,8.3,No,No,0,4.48,27.3
+TRIP-00042,Yaba,22,Sun,Car,9.3,No,No,0,4.43,25.3
+TRIP-00043,Yaba,8,Thu,Car,6.0,No,No,1,4.75,40.5
+TRIP-00044,Yaba,12,Thu,Car,2.9,No,No,1,4.28,20.4
+TRIP-00045,Surulere,5,Sun,Car,13.4,No,No,0,4.45,35.1
+TRIP-00046,Oshodi,8,Mon,Car,9.5,No,No,1,4.49,70.1
+TRIP-00047,Lekki,10,Tue,Car,11.0,No,No,0,4.49,43.0
+TRIP-00048,Yaba,10,Mon,Bike,18.0,No,No,3,4.71,82.9
+TRIP-00049,Yaba,20,Mon,Bike,20.2,No,No,1,4.43,63.1
+TRIP-00050,Yaba,9,Fri,Car,2.5,No,No,0,4.5,17.0
+TRIP-00051,Yaba,23,Wed,Keke,3.6,No,No,0,4.88,21.1
+TRIP-00052,Ajah,22,Fri,Car,8.3,No,No,0,4.8,23.7
+TRIP-00053,Ajah,18,Thu,Car,7.7,Yes,No,0,5.0,70.7
+TRIP-00054,Surulere,16,Sat,Car,9.7,No,No,0,4.83,32.6
+TRIP-00055,Yaba,10,Fri,Car,9.7,No,No,0,4.42,36.3
+TRIP-00056,Oshodi,21,Tue,Car,7.8,No,No,0,4.4,31.8
+TRIP-00057,Victoria Island,8,Wed,Bike,12.0,No,No,3,4.65,57.5
+TRIP-00058,Oshodi,17,Sun,Bike,5.6,Yes,No,0,4.6,24.5
+TRIP-00059,Ikorodu,6,Mon,Keke,16.2,No,No,0,4.25,75.5
+TRIP-00060,Ikeja,12,Tue,Car,4.1,No,No,0,4.41,14.1
+TRIP-00061,Ikeja,9,Tue,Bike,1.7,No,Yes,0,4.95,13.8
+TRIP-00062,Ajah,22,Wed,Car,9.0,No,No,0,4.2,28.2
+TRIP-00063,Ajah,12,Mon,Car,14.8,Yes,No,1,4.41,57.2
+TRIP-00064,Oshodi,9,Wed,Bike,7.7,No,No,1,4.46,34.7
+TRIP-00065,Yaba,9,Mon,Car,11.5,No,No,1,5.0,66.2
+TRIP-00066,Yaba,12,Thu,Keke,12.4,No,No,2,4.84,56.7
+TRIP-00067,Lekki,13,Sun,Keke,1.3,No,No,0,3.98,13.2
+TRIP-00068,Ikorodu,5,Sun,Car,2.2,Yes,No,0,4.56,16.1
+TRIP-00069,Ajah,16,Sun,Keke,5.8,No,No,0,4.17,31.4
+TRIP-00070,Ikorodu,21,Thu,Car,6.4,Yes,No,2,4.62,35.5
+TRIP-00071,Lekki,14,Tue,Bike,2.3,No,No,0,4.41,15.4
+TRIP-00072,Ikorodu,11,Fri,Car,2.4,No,No,0,4.74,15.2
+TRIP-00073,Victoria Island,15,Fri,Car,12.4,No,No,0,4.86,52.1
+TRIP-00074,Victoria Island,8,Sun,Keke,19.7,No,Yes,0,4.14,97.2
+TRIP-00075,Lekki,19,Thu,Car,13.3,No,Yes,0,4.54,48.6
+TRIP-00076,Surulere,10,Thu,Keke,13.3,Yes,No,1,5.0,90.2
+TRIP-00077,Oshodi,10,Thu,Car,10.3,No,No,1,4.52,43.7
+TRIP-00078,Ikorodu,10,Thu,Bike,10.8,Yes,No,0,4.21,37.3
+TRIP-00079,Ikorodu,22,Mon,Keke,15.6,No,No,1,4.57,63.3
+TRIP-00080,Yaba,22,Sat,Car,14.9,Yes,No,0,4.6,55.5
+TRIP-00081,Surulere,6,Mon,Car,7.5,No,No,2,4.79,38.8
+TRIP-00082,Ikeja,10,Fri,Car,19.4,No,No,0,5.0,61.0
+TRIP-00083,Surulere,23,Wed,Keke,9.4,No,No,1,4.52,39.5
+TRIP-00084,Ikeja,19,Sun,Car,1.2,No,No,1,4.88,17.7
+TRIP-00085,Ajah,10,Wed,Car,1.3,No,No,1,4.4,16.9
+TRIP-00086,Ikorodu,21,Wed,Car,3.5,Yes,No,0,4.61,15.2
+TRIP-00087,Ikeja,19,Sun,Car,8.8,No,No,1,4.62,38.5
+TRIP-00088,Oshodi,8,Sun,Bike,5.6,Yes,No,0,4.78,23.2
+TRIP-00089,Victoria Island,22,Sat,Car,23.0,No,No,0,4.35,65.6
+TRIP-00090,Lekki,12,Sun,Bike,1.4,No,No,1,4.54,9.3
+TRIP-00091,Yaba,19,Sat,Car,6.9,No,No,0,4.25,29.6
+TRIP-00092,Ajah,19,Sun,Bike,10.5,No,No,2,4.79,46.6
+TRIP-00093,Lekki,7,Fri,Car,1.5,No,No,0,4.77,13.2
+TRIP-00094,Victoria Island,16,Mon,Car,11.0,Yes,No,1,4.41,87.4
+TRIP-00095,Oshodi,6,Fri,Car,9.0,No,No,1,4.5,36.9
+TRIP-00096,Ajah,23,Thu,Keke,21.3,No,No,0,4.63,75.5
+TRIP-00097,Surulere,23,Tue,Car,5.3,No,No,0,4.65,18.9
+TRIP-00098,Ajah,23,Sun,Car,12.6,Yes,No,0,4.31,47.4
+TRIP-00099,Lekki,23,Sun,Bike,21.0,No,No,1,4.54,62.5
+TRIP-00100,Surulere,17,Sun,Car,10.8,No,No,1,4.46,47.9
+TRIP-00101,Ikorodu,14,Tue,Car,9.9,No,No,2,4.58,41.3
+TRIP-00102,Victoria Island,18,Fri,Bike,9.4,No,No,0,4.35,40.1
+TRIP-00103,Oshodi,13,Fri,Car,10.7,No,No,1,4.67,35.8
+TRIP-00104,Ajah,17,Tue,Car,10.5,No,No,0,4.88,63.9
+TRIP-00105,Victoria Island,18,Fri,Car,23.8,No,No,3,4.44,168.7
+TRIP-00106,Ajah,13,Mon,Car,3.4,No,No,1,4.52,21.2
+TRIP-00107,Ikorodu,19,Sun,Bike,19.2,No,No,2,4.81,63.2
+TRIP-00108,Ikorodu,14,Sat,Car,3.6,No,No,0,4.72,13.5
+TRIP-00109,Oshodi,17,Mon,Keke,4.1,No,No,0,4.47,41.5
+TRIP-00110,Victoria Island,18,Fri,Car,2.9,No,No,0,4.03,23.9
+TRIP-00111,Ikeja,9,Mon,Keke,11.4,No,Yes,0,4.74,52.1
+TRIP-00112,Ajah,21,Fri,Car,7.2,No,No,1,4.18,27.0
+TRIP-00113,Ikorodu,19,Tue,Car,7.3,No,No,3,4.81,46.7
+TRIP-00114,Oshodi,15,Mon,Car,12.3,No,No,0,4.31,47.8
+TRIP-00115,Ikorodu,10,Sun,Car,10.2,No,No,1,4.44,40.5
+TRIP-00116,Ikeja,16,Sun,Bike,7.7,No,No,2,4.52,47.7
+TRIP-00117,Lekki,22,Fri,Car,5.7,No,No,0,4.51,20.3
+TRIP-00118,Victoria Island,15,Fri,Car,12.0,No,No,0,4.04,44.4
+TRIP-00119,Oshodi,9,Fri,Car,13.9,Yes,No,0,5.0,92.0
+TRIP-00120,Lekki,6,Sat,Keke,5.1,No,No,0,4.22,21.0
+TRIP-00121,Ajah,21,Mon,Car,11.1,No,No,0,4.75,30.5
+TRIP-00122,Ajah,14,Mon,Bike,7.9,No,No,0,4.67,27.1
+TRIP-00123,Yaba,19,Wed,Car,10.3,No,No,1,4.47,62.0
+TRIP-00124,Yaba,15,Wed,Keke,9.7,No,No,0,4.51,48.1
+TRIP-00125,Ikeja,19,Tue,Car,18.1,No,No,0,4.54,87.1
+TRIP-00126,Surulere,11,Mon,Car,25.0,Yes,Yes,0,4.52,90.0
+TRIP-00127,Surulere,7,Sun,Keke,3.9,No,No,0,4.49,21.9
+TRIP-00128,Yaba,15,Fri,Bike,10.2,Yes,No,0,4.72,44.4
+TRIP-00129,Lekki,23,Sat,Bike,14.3,No,No,0,4.74,36.9
+TRIP-00130,Victoria Island,19,Fri,Car,11.5,No,Yes,0,4.37,42.9
+TRIP-00131,Oshodi,12,Wed,Car,21.1,Yes,No,1,4.48,87.1
+TRIP-00132,Victoria Island,14,Wed,Keke,13.1,No,No,2,4.43,61.8
+TRIP-00133,Yaba,10,Mon,Car,14.6,No,No,1,4.62,57.4
+TRIP-00134,Ajah,12,Thu,Bike,36.5,No,No,1,4.43,95.5
+TRIP-00135,Surulere,20,Sun,Bike,11.4,No,No,0,4.54,28.8
+TRIP-00136,Ikeja,12,Fri,Keke,26.7,No,No,0,4.66,97.7
+TRIP-00137,Yaba,21,Sat,Bike,5.7,No,No,0,4.5,16.4
+TRIP-00138,Ajah,10,Thu,Car,5.2,No,No,0,4.56,20.9
+TRIP-00139,Yaba,15,Tue,Keke,4.7,No,No,0,3.93,27.0
+TRIP-00140,Ajah,23,Thu,Car,8.6,No,No,0,4.52,35.8
+TRIP-00141,Ajah,22,Tue,Car,6.2,No,No,0,4.87,20.4
+TRIP-00142,Ikorodu,6,Sun,Car,10.5,No,No,1,4.47,39.8
+TRIP-00143,Surulere,18,Sun,Keke,18.6,No,No,1,4.51,94.7
+TRIP-00144,Oshodi,13,Mon,Car,6.1,No,No,1,4.49,21.9
+TRIP-00145,Ikeja,11,Sun,Keke,7.4,Yes,No,0,4.73,36.0
+TRIP-00146,Surulere,11,Wed,Bike,13.5,No,No,0,4.36,35.7
+TRIP-00147,Ikorodu,13,Wed,Car,15.0,No,No,1,4.59,42.5
+TRIP-00148,Victoria Island,10,Sat,Car,1.8,No,No,0,4.39,4.8
+TRIP-00149,Surulere,7,Fri,Car,6.9,No,No,0,4.71,35.3
+TRIP-00150,Victoria Island,11,Thu,Bike,6.1,Yes,No,0,4.93,26.5
+TRIP-00151,Oshodi,9,Fri,Car,7.2,No,No,1,4.7,46.2
+TRIP-00152,Victoria Island,14,Tue,Car,11.6,No,No,2,4.43,45.0
+TRIP-00153,Surulere,13,Mon,Car,20.0,No,No,0,4.81,51.0
+TRIP-00154,Ajah,13,Fri,Keke,26.8,No,No,1,4.79,110.2
+TRIP-00155,Ajah,15,Sat,Bike,8.0,Yes,No,3,4.6,45.4
+TRIP-00156,Oshodi,17,Sat,Car,1.5,No,No,0,4.57,9.8
+TRIP-00157,Surulere,22,Sun,Bike,5.6,No,No,2,4.65,31.2
+TRIP-00158,Yaba,22,Mon,Car,14.1,Yes,No,0,4.89,56.2
+TRIP-00159,Surulere,12,Mon,Car,3.2,No,No,0,4.49,10.7
+TRIP-00160,Ikeja,17,Thu,Keke,3.8,Yes,No,1,4.67,46.5
+TRIP-00161,Yaba,14,Sun,Car,12.7,No,No,1,4.44,42.4
+TRIP-00162,Lekki,10,Tue,Car,13.6,No,No,0,4.9,47.8
+TRIP-00163,Victoria Island,15,Mon,Car,4.5,No,No,1,4.93,25.1
+TRIP-00164,Surulere,23,Tue,Bike,1.5,No,No,0,4.77,10.5
+TRIP-00165,Surulere,17,Fri,Car,16.5,No,No,1,4.24,94.8
+TRIP-00166,Oshodi,7,Mon,Car,8.6,No,No,1,4.32,48.6
+TRIP-00167,Oshodi,21,Sun,Car,6.9,No,No,1,4.67,33.0
+TRIP-00168,Ikorodu,16,Sun,Car,19.6,No,No,2,4.25,73.8
+TRIP-00169,Yaba,9,Mon,Car,9.8,Yes,No,0,4.79,65.4
+TRIP-00170,Lekki,15,Wed,Car,10.2,No,No,0,4.19,41.4
+TRIP-00171,Ikorodu,14,Thu,Car,2.1,No,No,1,4.62,18.1
+TRIP-00172,Victoria Island,12,Sat,Car,8.0,No,No,0,4.42,29.0
+TRIP-00173,Victoria Island,23,Sat,Car,11.5,No,No,2,4.96,44.0
+TRIP-00174,Ikeja,23,Wed,Car,13.9,Yes,No,0,4.5,53.4
+TRIP-00175,Lekki,23,Sat,Bike,4.4,No,Yes,1,4.64,21.3
+TRIP-00176,Lekki,20,Mon,Car,10.5,No,No,3,4.89,57.7
+TRIP-00177,Ajah,11,Fri,Bike,8.2,No,No,2,4.48,35.8
+TRIP-00178,Ajah,13,Wed,Car,26.1,Yes,Yes,0,4.25,90.9
+TRIP-00179,Oshodi,17,Fri,Keke,5.7,No,No,1,4.77,60.8
+TRIP-00180,Victoria Island,11,Tue,Keke,11.9,No,No,0,4.65,45.6
+TRIP-00181,Ikorodu,15,Wed,Bike,10.4,Yes,No,0,4.63,45.2
+TRIP-00182,Ikorodu,22,Thu,Keke,32.7,No,No,0,4.66,116.4
+TRIP-00183,Oshodi,17,Sat,Keke,31.5,No,No,2,4.52,168.7
+TRIP-00184,Lekki,13,Sun,Car,5.0,No,No,0,4.83,18.0
+TRIP-00185,Ajah,8,Sun,Car,4.3,Yes,No,1,4.5,29.3
+TRIP-00186,Yaba,21,Sat,Car,15.2,No,No,1,4.42,51.8
+TRIP-00187,Surulere,17,Fri,Keke,16.6,Yes,No,1,4.73,176.1
+TRIP-00188,Ikeja,9,Mon,Bike,1.4,No,No,2,5.0,38.1
+TRIP-00189,Yaba,19,Wed,Car,6.6,No,No,0,4.46,34.2
+TRIP-00190,Oshodi,10,Sat,Keke,13.6,No,Yes,2,4.9,66.2
+TRIP-00191,Oshodi,6,Thu,Car,11.7,No,No,1,4.53,43.4
+TRIP-00192,Ikeja,15,Tue,Car,3.7,No,No,0,4.34,18.3
+TRIP-00193,Victoria Island,16,Fri,Car,0.9,No,No,2,4.69,18.0
+TRIP-00194,Surulere,23,Mon,Car,7.0,No,No,3,4.64,38.2
+TRIP-00195,Ajah,12,Tue,Bike,26.8,No,No,0,4.6,74.2
+TRIP-00196,Lekki,15,Wed,Car,5.3,No,No,0,4.68,23.1
+TRIP-00197,Ikorodu,16,Tue,Car,13.2,No,No,1,5.0,68.3
+TRIP-00198,Ajah,6,Mon,Bike,24.5,Yes,No,0,4.49,109.0
+TRIP-00199,Oshodi,11,Mon,Car,13.5,No,Yes,0,4.6,40.7
+TRIP-00200,Ikeja,12,Thu,Car,11.9,No,No,0,4.58,44.7
+TRIP-00201,Surulere,10,Mon,Bike,15.7,No,No,0,4.36,46.7
+TRIP-00202,Surulere,11,Thu,Bike,2.2,No,No,0,4.85,10.3
+TRIP-00203,Lekki,9,Thu,Car,9.0,No,No,0,4.65,46.7
+TRIP-00204,Oshodi,16,Sun,Keke,0.8,Yes,No,2,4.34,22.0
+TRIP-00205,Surulere,17,Thu,Car,32.5,Yes,No,3,4.76,260.9
+TRIP-00206,Yaba,13,Thu,Car,18.9,No,No,0,4.82,50.8
+TRIP-00207,Yaba,23,Fri,Bike,5.4,No,No,1,4.53,26.2
+TRIP-00208,Surulere,12,Fri,Car,3.2,No,No,0,4.08,13.3
+TRIP-00209,Surulere,15,Wed,Keke,9.9,No,No,0,4.99,42.9
+TRIP-00210,Ikeja,6,Tue,Car,8.3,No,No,0,4.8,26.6
+TRIP-00211,Ikeja,16,Sun,Car,15.1,No,No,2,4.89,63.0
+TRIP-00212,Lekki,8,Sun,Car,19.2,No,No,1,4.51,77.0
+TRIP-00213,Oshodi,8,Sat,Car,8.4,No,No,1,4.97,39.3
+TRIP-00214,Ajah,10,Mon,Bike,30.3,No,No,1,4.99,85.2
+TRIP-00215,Surulere,18,Thu,Keke,2.5,No,No,0,4.24,28.3
+TRIP-00216,Ajah,10,Mon,Car,4.4,No,No,2,4.31,27.6
+TRIP-00217,Oshodi,16,Wed,Keke,6.6,No,Yes,0,4.69,36.3
+TRIP-00218,Lekki,13,Tue,Bike,10.3,No,No,0,4.86,36.7
+TRIP-00219,Victoria Island,6,Sun,Bike,12.3,Yes,Yes,0,4.79,47.5
+TRIP-00220,Ikorodu,5,Sun,Car,2.3,No,No,0,4.79,8.5
+TRIP-00221,Ikeja,14,Wed,Bike,15.8,Yes,Yes,2,4.55,64.8
+TRIP-00222,Surulere,11,Mon,Keke,9.2,No,No,0,4.02,37.8
+TRIP-00223,Yaba,18,Tue,Car,1.5,No,No,1,4.67,21.2
+TRIP-00224,Ikorodu,13,Tue,Bike,3.0,No,No,0,4.82,15.3
+TRIP-00225,Lekki,23,Mon,Keke,13.4,No,No,0,4.49,50.7
+TRIP-00226,Lekki,9,Thu,Car,2.5,Yes,No,0,5.0,25.3
+TRIP-00227,Ikorodu,5,Sun,Car,12.7,No,No,0,4.51,43.5
+TRIP-00228,Ikorodu,5,Wed,Car,19.5,No,No,0,4.72,58.6
+TRIP-00229,Surulere,16,Sat,Keke,19.6,Yes,No,0,4.77,117.9
+TRIP-00230,Ajah,11,Thu,Car,12.7,No,No,0,4.51,42.7
+TRIP-00231,Victoria Island,21,Fri,Car,7.2,No,No,2,4.46,30.9
+TRIP-00232,Lekki,20,Tue,Keke,17.1,No,No,3,4.54,96.6
+TRIP-00233,Surulere,7,Wed,Car,24.0,No,No,2,4.49,126.1
+TRIP-00234,Oshodi,19,Fri,Bike,10.5,No,No,0,4.89,36.7
+TRIP-00235,Victoria Island,22,Thu,Keke,6.1,No,No,1,4.92,34.2
+TRIP-00236,Surulere,19,Tue,Car,20.3,No,No,1,4.28,97.0
+TRIP-00237,Ikorodu,10,Mon,Keke,2.7,No,No,0,4.13,13.7
+TRIP-00238,Surulere,12,Thu,Keke,3.8,Yes,No,2,4.73,31.3
+TRIP-00239,Oshodi,8,Fri,Car,12.0,No,No,0,4.53,80.1
+TRIP-00240,Lekki,19,Thu,Car,10.1,No,No,1,4.72,59.8
+TRIP-00241,Ajah,15,Sun,Car,7.7,Yes,No,0,4.69,33.1
+TRIP-00242,Ikeja,9,Wed,Car,8.1,No,No,1,4.87,46.1
+TRIP-00243,Ikorodu,8,Thu,Bike,5.1,No,No,2,4.8,34.0
+TRIP-00244,Yaba,9,Sun,Bike,13.4,No,No,0,4.91,43.4
+TRIP-00245,Ikeja,6,Mon,Bike,7.9,No,No,0,4.6,36.2
+TRIP-00246,Ikorodu,9,Mon,Bike,3.1,No,No,0,4.77,14.6
+TRIP-00247,Yaba,11,Sun,Car,6.8,No,No,3,4.76,41.6
+TRIP-00248,Lekki,10,Fri,Keke,1.9,No,No,0,4.6,14.0
+TRIP-00249,Lekki,22,Tue,Car,3.1,No,No,1,4.87,21.3
+TRIP-00250,Ajah,23,Mon,Car,7.9,No,No,0,4.69,27.1
+TRIP-00251,Oshodi,9,Thu,Car,12.7,No,No,2,4.74,80.2
+TRIP-00252,Oshodi,21,Wed,Car,7.4,Yes,No,1,4.3,40.6
+TRIP-00253,Surulere,18,Sun,Bike,14.2,No,No,0,4.67,47.3
+TRIP-00254,Surulere,20,Fri,Keke,11.2,No,No,0,4.48,58.5
+TRIP-00255,Ikeja,19,Wed,Keke,26.2,No,No,0,4.8,155.5
+TRIP-00256,Victoria Island,20,Mon,Car,6.3,No,No,1,4.43,30.1
+TRIP-00257,Lekki,20,Wed,Car,6.4,Yes,No,1,4.49,37.6
+TRIP-00258,Yaba,10,Thu,Car,3.6,No,No,0,4.45,21.4
+TRIP-00259,Ikeja,19,Fri,Car,3.6,No,No,0,4.44,20.8
+TRIP-00260,Ikeja,16,Mon,Car,10.9,No,Yes,1,4.59,46.2
+TRIP-00261,Ajah,12,Wed,Bike,4.6,No,No,0,4.64,20.1
+TRIP-00262,Ikorodu,16,Fri,Keke,8.9,No,No,0,4.13,58.1
+TRIP-00263,Oshodi,16,Mon,Keke,13.2,No,No,0,4.65,97.6
+TRIP-00264,Ajah,21,Thu,Car,11.3,No,No,0,4.45,35.2
+TRIP-00265,Victoria Island,6,Sun,Car,7.9,Yes,No,0,4.37,35.7
+TRIP-00266,Lekki,13,Sat,Bike,10.1,No,No,0,4.85,28.9
+TRIP-00267,Surulere,14,Sat,Keke,11.1,No,No,1,4.9,47.6
+TRIP-00268,Oshodi,14,Thu,Car,13.6,Yes,No,0,4.48,54.9
+TRIP-00269,Yaba,23,Wed,Car,14.9,No,No,1,4.54,44.2
+TRIP-00270,Ajah,6,Thu,Car,15.4,No,No,3,4.49,69.8
+TRIP-00271,Victoria Island,8,Wed,Car,11.6,No,No,1,4.35,79.2
+TRIP-00272,Oshodi,6,Thu,Car,9.3,No,No,0,4.45,40.5
+TRIP-00273,Lekki,14,Tue,Car,1.0,No,No,0,4.85,10.1
+TRIP-00274,Yaba,7,Wed,Car,7.6,No,No,0,4.44,43.6
+TRIP-00275,Yaba,7,Mon,Car,7.6,No,No,0,4.64,38.4
+TRIP-00276,Ajah,14,Tue,Car,14.3,Yes,No,0,4.37,55.6
+TRIP-00277,Ikorodu,21,Fri,Car,3.6,No,No,1,4.86,23.5
+TRIP-00278,Oshodi,15,Sat,Car,6.0,No,No,0,5.0,23.3
+TRIP-00279,Ikorodu,20,Mon,Car,9.5,No,No,0,4.71,33.4
+TRIP-00280,Victoria Island,13,Fri,Keke,13.8,No,No,0,3.91,51.9
+TRIP-00281,Ajah,21,Fri,Car,15.2,No,No,0,4.61,60.0
+TRIP-00282,Yaba,5,Mon,Bike,17.4,No,No,0,4.83,50.4
+TRIP-00283,Ikorodu,12,Tue,Car,2.0,No,No,0,4.74,11.4
+TRIP-00284,Ikorodu,19,Thu,Car,5.7,Yes,No,1,4.35,49.5
+TRIP-00285,Ajah,8,Tue,Car,6.3,Yes,No,1,4.74,58.9
+TRIP-00286,Victoria Island,8,Fri,Keke,0.8,No,No,1,4.13,14.8
+TRIP-00287,Victoria Island,8,Sun,Bike,10.4,No,No,0,4.93,34.1
+TRIP-00288,Surulere,23,Thu,Car,9.7,No,No,0,4.92,31.7
+TRIP-00289,Victoria Island,9,Sat,Keke,16.6,No,No,0,4.41,75.6
+TRIP-00290,Oshodi,22,Tue,Car,10.8,No,Yes,0,4.19,38.6
+TRIP-00291,Oshodi,21,Sun,Bike,9.7,Yes,No,0,4.58,43.5
+TRIP-00292,Lekki,16,Sun,Bike,20.3,No,No,0,4.91,52.1
+TRIP-00293,Ikorodu,10,Wed,Bike,5.5,Yes,No,0,4.87,31.2
+TRIP-00294,Ikorodu,10,Thu,Car,2.5,No,No,2,4.4,17.2
+TRIP-00295,Ikeja,15,Thu,Car,7.0,No,No,2,4.91,37.4
+TRIP-00296,Surulere,19,Thu,Keke,7.2,Yes,No,0,4.02,58.8
+TRIP-00297,Oshodi,19,Mon,Car,5.1,No,No,0,4.49,31.5
+TRIP-00298,Victoria Island,15,Thu,Keke,17.7,No,No,2,4.54,89.6
+TRIP-00299,Yaba,10,Wed,Car,10.2,No,No,0,4.2,35.8
+TRIP-00300,Ajah,15,Sun,Car,5.8,No,No,0,4.74,19.6
+TRIP-00301,Surulere,20,Wed,Car,12.1,No,Yes,0,4.78,37.9
+TRIP-00302,Oshodi,14,Tue,Car,4.6,No,Yes,0,4.95,17.4
+TRIP-00303,Ikorodu,11,Sun,Bike,3.0,No,No,1,4.58,15.9
+TRIP-00304,Surulere,11,Sun,Bike,7.3,No,No,0,4.24,23.3
+TRIP-00305,Ikorodu,20,Fri,Car,14.4,No,No,0,4.74,51.6
+TRIP-00306,Ikorodu,23,Sun,Car,8.5,No,No,0,4.9,21.6
+TRIP-00307,Victoria Island,23,Thu,Car,5.8,No,No,0,4.15,16.0
+TRIP-00308,Ajah,19,Mon,Bike,6.8,Yes,No,1,4.34,43.3
+TRIP-00309,Yaba,17,Mon,Car,10.8,No,No,3,4.6,89.2
+TRIP-00310,Oshodi,10,Sun,Keke,8.9,No,No,0,4.69,40.6
+TRIP-00311,Yaba,12,Fri,Keke,1.6,No,No,3,4.41,30.5
+TRIP-00312,Yaba,5,Wed,Car,3.0,No,No,0,4.58,15.2
+TRIP-00313,Ajah,14,Thu,Car,3.0,No,No,3,4.78,30.0
+TRIP-00314,Surulere,19,Thu,Car,8.5,No,No,2,4.54,54.1
+TRIP-00315,Victoria Island,19,Sun,Car,16.0,No,No,0,4.51,53.7
+TRIP-00316,Surulere,15,Tue,Keke,4.8,No,No,0,4.04,26.8
+TRIP-00317,Ikeja,16,Wed,Car,4.7,No,No,0,4.67,29.8
+TRIP-00318,Victoria Island,10,Thu,Car,3.3,No,No,0,4.95,16.0
+TRIP-00319,Ikorodu,6,Thu,Car,2.4,No,No,0,4.22,11.8
+TRIP-00320,Oshodi,23,Thu,Car,15.4,Yes,No,3,4.21,70.3
+TRIP-00321,Oshodi,7,Sat,Car,6.7,Yes,No,1,4.2,39.8
+TRIP-00322,Ikeja,8,Fri,Car,5.6,No,Yes,0,4.94,33.7
+TRIP-00323,Surulere,8,Thu,Car,16.4,No,No,0,4.28,96.1
+TRIP-00324,Ikeja,15,Mon,Bike,12.9,No,No,0,4.44,35.9
+TRIP-00325,Surulere,7,Mon,Keke,17.8,Yes,No,0,4.2,146.0
+TRIP-00326,Ajah,15,Wed,Car,16.3,No,No,0,4.46,56.4
+TRIP-00327,Ikeja,15,Sat,Bike,9.1,No,No,0,4.81,28.5
+TRIP-00328,Ikorodu,7,Tue,Car,3.4,Yes,Yes,0,4.83,21.8
+TRIP-00329,Ikeja,18,Tue,Car,21.8,No,No,0,4.34,125.0
+TRIP-00330,Yaba,6,Tue,Car,21.8,No,No,2,4.59,82.6
+TRIP-00331,Ikeja,15,Thu,Car,3.7,No,No,0,4.59,21.9
+TRIP-00332,Yaba,19,Sun,Car,16.4,No,No,1,4.66,60.6
+TRIP-00333,Victoria Island,21,Fri,Car,4.0,No,No,0,5.0,13.6
+TRIP-00334,Ajah,16,Fri,Car,12.2,No,No,0,4.2,55.4
+TRIP-00335,Surulere,10,Mon,Car,14.9,No,No,0,4.74,51.1
+TRIP-00336,Ajah,5,Sun,Bike,37.7,No,No,0,4.67,90.1
+TRIP-00337,Yaba,13,Sun,Keke,8.6,No,No,1,4.62,41.0
+TRIP-00338,Ajah,8,Sun,Car,11.5,No,No,1,4.16,53.0
+TRIP-00339,Surulere,18,Mon,Bike,6.4,No,No,0,4.84,29.8
+TRIP-00340,Ikeja,21,Thu,Bike,10.8,Yes,No,1,4.16,44.8
+TRIP-00341,Victoria Island,23,Tue,Car,3.0,No,No,0,4.88,9.7
+TRIP-00342,Yaba,16,Wed,Car,13.7,Yes,No,0,5.0,94.7
+TRIP-00343,Ajah,15,Tue,Car,12.5,Yes,No,2,4.7,72.8
+TRIP-00344,Lekki,5,Thu,Car,8.4,No,No,0,4.71,25.2
+TRIP-00345,Ikeja,21,Wed,Car,21.1,No,No,0,4.59,70.2
+TRIP-00346,Ajah,14,Fri,Car,23.6,No,No,3,4.34,90.4
+TRIP-00347,Ajah,20,Thu,Car,5.5,No,No,1,4.72,27.6
+TRIP-00348,Surulere,14,Sat,Keke,5.3,No,No,0,4.73,21.2
+TRIP-00349,Yaba,6,Sat,Bike,9.7,No,No,0,4.97,27.4
+TRIP-00350,Oshodi,11,Sat,Car,2.6,No,No,0,4.16,14.1
+TRIP-00351,Ikorodu,14,Thu,Car,3.9,No,No,0,4.27,14.2
+TRIP-00352,Victoria Island,21,Wed,Bike,4.2,No,No,0,4.5,24.7
+TRIP-00353,Victoria Island,7,Tue,Car,9.6,No,No,0,4.67,51.4
+TRIP-00354,Surulere,13,Thu,Car,6.3,No,No,0,4.57,23.9
+TRIP-00355,Ajah,11,Thu,Car,9.1,Yes,No,0,4.58,36.3
+TRIP-00356,Victoria Island,12,Sun,Car,28.8,No,No,0,4.23,82.8
+TRIP-00357,Ikeja,10,Thu,Car,10.1,Yes,No,2,4.07,55.1
+TRIP-00358,Ikeja,20,Fri,Car,13.4,No,No,0,4.48,44.9
+TRIP-00359,Yaba,18,Wed,Car,15.7,No,No,3,4.71,112.7
+TRIP-00360,Victoria Island,14,Wed,Car,5.2,No,No,0,4.65,16.2
+TRIP-00361,Victoria Island,17,Wed,Car,25.8,Yes,No,0,4.9,218.1
+TRIP-00362,Surulere,20,Thu,Car,20.9,No,No,1,4.51,80.6
+TRIP-00363,Yaba,9,Mon,Car,3.7,Yes,Yes,1,4.54,27.2
+TRIP-00364,Ikeja,16,Wed,Keke,2.0,No,No,2,4.92,29.5
+TRIP-00365,Surulere,13,Wed,Car,10.8,No,No,0,4.35,34.1
+TRIP-00366,Lekki,10,Fri,Car,9.1,No,No,1,4.34,31.9
+TRIP-00367,Oshodi,10,Thu,Car,3.4,Yes,No,1,4.51,29.2
+TRIP-00368,Yaba,15,Thu,Bike,7.5,No,No,0,4.68,36.3
+TRIP-00369,Yaba,18,Mon,Bike,8.5,No,No,0,4.7,39.0
+TRIP-00370,Victoria Island,22,Mon,Car,18.4,No,No,0,4.42,51.7
+TRIP-00371,Ikorodu,11,Tue,Car,17.3,No,No,2,4.11,59.3
+TRIP-00372,Lekki,15,Thu,Car,6.8,No,No,0,4.46,24.0
+TRIP-00373,Oshodi,23,Fri,Bike,1.9,No,No,1,4.44,18.9
+TRIP-00374,Ikorodu,9,Sat,Keke,10.5,No,No,0,4.12,43.9
+TRIP-00375,Victoria Island,17,Sat,Car,29.5,Yes,No,0,4.81,158.4
+TRIP-00376,Yaba,23,Mon,Car,4.5,Yes,Yes,3,4.53,40.1
+TRIP-00377,Ajah,16,Mon,Car,11.4,No,No,1,4.87,63.5
+TRIP-00378,Yaba,14,Thu,Car,7.0,No,No,0,4.95,27.8
+TRIP-00379,Ikorodu,6,Thu,Car,9.9,No,No,1,4.52,39.7
+TRIP-00380,Victoria Island,12,Tue,Car,18.1,No,No,3,4.66,68.7
+TRIP-00381,Ikeja,8,Fri,Bike,17.0,No,No,3,4.65,73.2
+TRIP-00382,Lekki,17,Wed,Bike,7.8,Yes,No,0,4.4,44.1
+TRIP-00383,Oshodi,22,Sat,Car,19.1,No,No,2,4.28,68.0
+TRIP-00384,Ajah,22,Sat,Car,7.6,No,No,0,4.0,26.4
+TRIP-00385,Ikorodu,21,Fri,Car,7.1,No,No,1,4.83,32.5
+TRIP-00386,Yaba,21,Thu,Car,8.1,No,No,0,4.21,26.7
+TRIP-00387,Lekki,5,Thu,Car,10.1,Yes,No,0,4.55,42.2
+TRIP-00388,Yaba,14,Mon,Keke,12.1,No,No,1,4.35,62.9
+TRIP-00389,Lekki,11,Thu,Car,7.0,No,No,0,4.55,27.2
+TRIP-00390,Lekki,7,Tue,Car,5.3,No,No,0,4.92,24.5
+TRIP-00391,Lekki,13,Sun,Bike,9.1,No,No,0,4.46,31.1
+TRIP-00392,Victoria Island,20,Sun,Car,18.0,Yes,No,0,4.73,74.3
+TRIP-00393,Victoria Island,10,Fri,Car,6.5,No,No,0,4.8,21.9
+TRIP-00394,Surulere,5,Wed,Keke,10.6,No,No,0,4.7,43.7
+TRIP-00395,Victoria Island,6,Tue,Keke,12.8,No,No,0,4.72,59.8
+TRIP-00396,Ikeja,16,Sat,Car,2.9,No,No,0,4.9,16.9
+TRIP-00397,Ajah,5,Mon,Keke,28.5,No,No,0,4.32,112.7
+TRIP-00398,Ajah,5,Tue,Car,2.1,No,No,0,4.66,10.3
+TRIP-00399,Ajah,17,Sat,Bike,10.8,No,No,0,4.67,36.2
+TRIP-00400,Lekki,20,Sun,Bike,8.2,No,No,2,4.76,36.0
+TRIP-00401,Lekki,22,Tue,Car,3.3,No,No,0,4.27,14.4
+TRIP-00402,Ajah,5,Sun,Car,15.2,No,No,0,4.62,49.9
+TRIP-00403,Oshodi,10,Tue,Bike,4.5,No,No,1,4.35,20.4
+TRIP-00404,Lekki,19,Wed,Keke,3.8,No,No,1,4.51,37.5
+TRIP-00405,Oshodi,6,Sat,Car,6.1,No,No,0,4.41,21.3
+TRIP-00406,Surulere,12,Sat,Car,1.0,No,No,1,3.91,20.1
+TRIP-00407,Ajah,17,Fri,Bike,23.5,No,No,0,4.48,85.1
+TRIP-00408,Ajah,10,Wed,Car,10.7,No,No,0,4.65,36.8
+TRIP-00409,Ajah,10,Fri,Car,7.2,No,No,0,4.95,27.6
+TRIP-00410,Yaba,15,Mon,Keke,2.7,No,No,0,4.73,15.3
+TRIP-00411,Ajah,14,Fri,Car,11.4,Yes,No,0,4.56,49.6
+TRIP-00412,Surulere,5,Sat,Car,18.4,No,No,0,4.53,52.4
+TRIP-00413,Yaba,14,Wed,Car,8.3,Yes,No,0,4.16,34.5
+TRIP-00414,Oshodi,9,Mon,Car,14.4,No,No,2,4.38,79.8
+TRIP-00415,Lekki,6,Thu,Car,11.3,No,No,2,4.22,49.9
+TRIP-00416,Ajah,11,Fri,Keke,12.6,No,No,1,3.88,55.3
+TRIP-00417,Lekki,13,Sat,Bike,6.1,No,No,0,4.6,24.2
+TRIP-00418,Yaba,6,Sat,Bike,5.6,No,No,1,4.38,22.1
+TRIP-00419,Oshodi,20,Sat,Car,12.1,No,No,0,4.42,40.6
+TRIP-00420,Ikorodu,17,Fri,Car,1.8,No,No,0,5.0,10.4
+TRIP-00421,Ikeja,11,Mon,Car,2.8,No,No,0,4.63,9.1
+TRIP-00422,Victoria Island,23,Fri,Car,15.0,No,No,0,4.73,46.5
+TRIP-00423,Ikorodu,8,Sun,Car,2.1,No,No,0,4.78,13.9
+TRIP-00424,Yaba,8,Mon,Bike,5.6,No,No,1,4.76,29.6
+TRIP-00425,Victoria Island,18,Wed,Car,14.0,No,No,1,4.31,96.1
+TRIP-00426,Yaba,10,Sun,Keke,14.8,No,No,2,4.23,79.2
+TRIP-00427,Surulere,16,Wed,Bike,7.7,No,No,0,4.77,29.2
+TRIP-00428,Yaba,13,Mon,Car,2.0,No,No,1,4.57,13.8
+TRIP-00429,Yaba,23,Wed,Car,11.9,No,No,0,4.01,34.6
+TRIP-00430,Lekki,7,Tue,Keke,7.8,No,No,1,4.24,58.0
+TRIP-00431,Victoria Island,10,Mon,Car,6.7,Yes,No,0,4.67,32.6
+TRIP-00432,Ajah,12,Thu,Bike,11.6,No,No,1,4.45,37.3
+TRIP-00433,Ajah,15,Fri,Car,9.2,No,No,1,4.27,39.9
+TRIP-00434,Ikeja,6,Thu,Keke,12.4,No,No,3,4.48,70.5
+TRIP-00435,Ikorodu,23,Sat,Car,21.3,Yes,No,0,3.87,79.5
+TRIP-00436,Ikorodu,12,Tue,Car,8.1,No,No,0,4.85,24.3
+TRIP-00437,Ajah,14,Sun,Keke,21.3,No,No,0,4.8,74.9
+TRIP-00438,Lekki,12,Sat,Bike,5.7,No,No,1,4.36,27.0
+TRIP-00439,Ikorodu,9,Mon,Keke,5.7,Yes,Yes,0,4.63,33.7
+TRIP-00440,Oshodi,21,Thu,Car,13.8,Yes,Yes,0,4.76,50.5
+TRIP-00441,Yaba,20,Wed,Car,13.2,No,No,1,4.76,49.8
+TRIP-00442,Ajah,16,Sun,Car,8.2,Yes,No,0,4.48,37.3
+TRIP-00443,Surulere,6,Mon,Keke,13.9,No,No,3,4.69,81.9
+TRIP-00444,Ikorodu,16,Fri,Bike,4.9,No,No,0,4.68,21.3
+TRIP-00445,Victoria Island,8,Thu,Car,7.4,No,No,3,4.71,63.1
+TRIP-00446,Ikeja,23,Thu,Car,6.5,Yes,No,0,4.73,25.5
+TRIP-00447,Yaba,6,Sun,Car,3.5,No,No,1,5.0,19.1
+TRIP-00448,Ikeja,13,Sat,Bike,30.8,No,No,0,4.52,70.2
+TRIP-00449,Oshodi,10,Mon,Bike,2.3,Yes,No,0,4.44,11.8
+TRIP-00450,Lekki,23,Mon,Keke,3.6,No,No,0,4.76,16.8
+TRIP-00451,Oshodi,7,Sat,Car,11.3,No,No,0,4.75,47.7
+TRIP-00452,Victoria Island,15,Fri,Car,2.9,No,No,0,4.56,8.3
+TRIP-00453,Lekki,6,Fri,Car,12.7,No,No,0,4.43,46.8
+TRIP-00454,Victoria Island,20,Wed,Keke,4.7,Yes,No,0,4.14,38.3
+TRIP-00455,Ikorodu,14,Fri,Keke,4.3,No,No,0,4.69,22.9
+TRIP-00456,Victoria Island,23,Fri,Keke,16.2,No,No,0,4.72,57.8
+TRIP-00457,Surulere,14,Wed,Bike,3.6,No,No,0,4.46,12.9
+TRIP-00458,Yaba,21,Fri,Keke,6.5,No,No,0,4.44,32.8
+TRIP-00459,Ajah,20,Tue,Keke,6.4,No,No,2,4.92,38.1
+TRIP-00460,Victoria Island,21,Wed,Car,10.0,No,No,0,4.58,34.8
+TRIP-00461,Ikorodu,9,Fri,Car,11.9,No,No,0,4.69,52.8
+TRIP-00462,Ikeja,7,Sun,Keke,5.4,No,No,0,4.63,26.8
+TRIP-00463,Yaba,7,Sun,Car,22.5,No,No,1,4.42,76.2
+TRIP-00464,Victoria Island,11,Sat,Bike,4.6,No,No,0,4.98,20.1
+TRIP-00465,Ikorodu,6,Sat,Car,5.1,No,No,0,4.9,20.7
+TRIP-00466,Ikeja,6,Mon,Car,5.4,No,No,0,5.0,19.9
+TRIP-00467,Yaba,21,Wed,Car,22.0,No,No,0,5.0,69.2
+TRIP-00468,Lekki,13,Thu,Car,3.2,No,Yes,1,4.61,19.2
+TRIP-00469,Ikeja,8,Mon,Keke,19.9,No,No,0,4.65,145.2
+TRIP-00470,Ikorodu,22,Tue,Bike,10.5,No,No,3,4.63,50.1
+TRIP-00471,Victoria Island,17,Mon,Car,9.2,No,No,2,4.65,75.5
+TRIP-00472,Surulere,6,Wed,Keke,9.4,No,No,2,4.72,54.0
+TRIP-00473,Yaba,11,Mon,Keke,22.7,No,No,0,4.31,91.2
+TRIP-00474,Victoria Island,18,Tue,Car,10.4,No,No,0,4.15,73.2
+TRIP-00475,Ajah,16,Mon,Bike,16.0,No,No,2,4.39,71.4
+TRIP-00476,Surulere,18,Fri,Car,17.2,No,No,0,4.48,100.8
+TRIP-00477,Ikeja,7,Sun,Keke,7.3,No,No,0,4.79,47.6
+TRIP-00478,Ikeja,5,Thu,Car,11.4,No,No,2,4.79,46.5
+TRIP-00479,Yaba,16,Mon,Car,5.6,Yes,No,1,4.51,47.7
+TRIP-00480,Ikeja,20,Fri,Car,11.6,No,No,0,4.73,45.5
+TRIP-00481,Oshodi,13,Fri,Keke,9.0,No,No,1,4.9,40.0
+TRIP-00482,Victoria Island,9,Wed,Keke,18.1,No,No,0,4.68,116.8
+TRIP-00483,Ajah,17,Mon,Car,10.0,No,No,2,4.66,75.3
+TRIP-00484,Yaba,17,Fri,Keke,17.5,No,No,0,4.81,147.5
+TRIP-00485,Ikorodu,6,Sat,Car,3.0,No,No,0,4.66,14.1
+TRIP-00486,Ikorodu,9,Sun,Keke,7.3,No,No,0,5.0,33.6
+TRIP-00487,Ikeja,8,Fri,Keke,12.1,No,No,0,4.97,86.3
+TRIP-00488,Ikorodu,16,Wed,Keke,32.7,Yes,No,1,4.44,261.1
+TRIP-00489,Ajah,7,Sat,Car,8.1,No,No,1,4.7,36.0
+TRIP-00490,Ikorodu,15,Tue,Keke,28.7,Yes,No,0,4.41,166.7
+TRIP-00491,Ajah,9,Thu,Car,5.9,No,No,0,4.53,30.7
+TRIP-00492,Surulere,16,Mon,Car,4.1,No,No,2,5.0,37.0
+TRIP-00493,Ajah,6,Mon,Bike,8.1,No,No,2,4.6,34.2
+TRIP-00494,Ikorodu,22,Mon,Car,14.7,No,No,2,4.14,50.3
+TRIP-00495,Surulere,10,Wed,Bike,8.5,No,No,0,5.0,31.1
+TRIP-00496,Surulere,8,Sat,Keke,8.1,No,Yes,0,4.77,41.5
+TRIP-00497,Oshodi,20,Thu,Car,13.4,Yes,No,0,4.6,62.2
+TRIP-00498,Oshodi,17,Wed,Car,0.9,No,No,1,4.56,12.7
+TRIP-00499,Victoria Island,23,Thu,Car,17.5,No,No,0,4.86,49.6
+TRIP-00500,Ikeja,21,Mon,Keke,1.6,No,No,3,4.79,26.5
+TRIP-00501,Yaba,19,Wed,Bike,7.7,No,No,0,4.57,31.2
+TRIP-00502,Lekki,16,Fri,Keke,19.4,Yes,No,0,4.55,166.9
+TRIP-00503,Yaba,15,Tue,Bike,6.1,Yes,Yes,0,4.6,22.2
+TRIP-00504,Ikorodu,9,Tue,Car,14.2,No,No,0,4.43,67.7
+TRIP-00505,Ikeja,14,Mon,Bike,5.8,No,No,0,4.64,15.2
+TRIP-00506,Ikeja,17,Sat,Car,10.0,No,No,0,4.58,39.7
+TRIP-00507,Victoria Island,23,Wed,Car,11.6,Yes,No,0,4.66,42.1
+TRIP-00508,Victoria Island,11,Tue,Bike,14.3,No,No,0,4.25,38.6
+TRIP-00509,Oshodi,5,Tue,Keke,10.6,No,No,2,4.44,58.6
+TRIP-00510,Victoria Island,18,Tue,Car,12.5,No,No,0,4.47,90.9
+TRIP-00511,Ajah,21,Sun,Car,10.4,Yes,No,1,4.4,43.8
+TRIP-00512,Ajah,15,Tue,Car,6.2,No,No,1,4.34,32.0
+TRIP-00513,Surulere,9,Fri,Keke,17.2,Yes,Yes,1,4.43,102.1
+TRIP-00514,Lekki,19,Sun,Car,13.9,No,No,0,4.68,50.5
+TRIP-00515,Ajah,12,Wed,Car,4.1,No,No,0,4.41,18.6
+TRIP-00516,Ajah,21,Thu,Car,12.0,Yes,No,0,4.8,46.4
+TRIP-00517,Ajah,12,Thu,Keke,3.5,No,No,2,4.69,25.5
+TRIP-00518,Lekki,15,Wed,Car,5.3,Yes,No,0,4.7,32.5
+TRIP-00519,Surulere,20,Thu,Bike,6.2,No,No,0,4.93,21.5
+TRIP-00520,Yaba,11,Tue,Car,10.9,No,No,1,4.29,42.9
+TRIP-00521,Ikorodu,21,Fri,Car,4.7,Yes,No,1,4.8,31.9
+TRIP-00522,Surulere,6,Tue,Car,8.5,No,No,1,4.08,37.8
+TRIP-00523,Lekki,13,Fri,Bike,5.2,No,No,1,4.58,32.8
+TRIP-00524,Lekki,22,Wed,Car,26.5,No,No,0,3.98,77.0
+TRIP-00525,Victoria Island,15,Sat,Car,5.6,Yes,No,0,4.5,23.7
+TRIP-00526,Lekki,6,Tue,Car,4.4,No,No,2,4.68,31.0
+TRIP-00527,Victoria Island,8,Tue,Car,20.6,No,No,1,4.43,134.0
+TRIP-00528,Ikorodu,6,Mon,Car,3.2,No,No,1,4.74,19.0
+TRIP-00529,Ikeja,15,Tue,Keke,8.4,No,No,1,4.69,48.6
+TRIP-00530,Oshodi,13,Tue,Car,21.2,No,Yes,1,4.69,64.2
+TRIP-00531,Yaba,22,Mon,Keke,12.7,Yes,No,2,4.23,70.8
+TRIP-00532,Oshodi,8,Tue,Keke,12.4,No,No,0,4.59,97.3
+TRIP-00533,Oshodi,11,Mon,Keke,12.9,No,No,1,4.73,52.6
+TRIP-00534,Ajah,10,Wed,Car,4.2,No,No,1,4.5,22.2
+TRIP-00535,Surulere,8,Tue,Car,6.7,No,No,0,4.47,44.5
+TRIP-00536,Ajah,22,Tue,Keke,10.4,No,No,1,5.0,52.8
+TRIP-00537,Lekki,13,Wed,Bike,1.6,No,No,1,4.48,16.8
+TRIP-00538,Yaba,20,Wed,Car,7.7,No,No,0,4.77,36.4
+TRIP-00539,Ajah,11,Mon,Car,8.4,No,No,0,4.72,29.4
+TRIP-00540,Ikeja,13,Tue,Car,20.9,No,No,0,4.28,61.8
+TRIP-00541,Oshodi,16,Tue,Keke,3.1,No,No,1,4.7,26.3
+TRIP-00542,Yaba,14,Sun,Car,10.9,No,No,3,4.5,51.8
+TRIP-00543,Lekki,16,Fri,Bike,7.9,No,No,0,4.74,30.2
+TRIP-00544,Oshodi,12,Tue,Keke,10.1,No,No,2,4.88,49.6
+TRIP-00545,Ikeja,13,Mon,Keke,6.5,No,No,0,4.4,28.3
+TRIP-00546,Ikeja,10,Thu,Car,19.4,No,No,0,4.18,62.3
+TRIP-00547,Ikeja,8,Tue,Keke,3.1,Yes,No,0,4.66,43.3
+TRIP-00548,Surulere,23,Tue,Bike,4.7,No,No,0,4.87,26.5
+TRIP-00549,Ajah,17,Sun,Bike,16.1,No,No,2,4.44,56.7
+TRIP-00550,Surulere,22,Tue,Keke,18.2,Yes,No,2,4.94,95.8
+TRIP-00551,Oshodi,20,Mon,Keke,12.3,No,No,1,4.54,66.0
+TRIP-00552,Ikorodu,16,Sat,Keke,5.1,No,No,1,4.7,27.5
+TRIP-00553,Yaba,19,Sat,Car,8.8,No,No,0,4.73,32.0
+TRIP-00554,Ikeja,20,Tue,Car,6.9,No,No,2,4.67,40.3
+TRIP-00555,Ikeja,17,Mon,Car,15.7,No,No,0,4.54,95.1
+TRIP-00556,Victoria Island,12,Mon,Bike,5.3,No,No,1,4.16,26.2
+TRIP-00557,Ikorodu,22,Sun,Car,7.5,No,No,0,4.67,26.0
+TRIP-00558,Surulere,11,Mon,Car,10.6,No,No,0,4.52,34.4
+TRIP-00559,Ikorodu,15,Fri,Car,13.6,No,No,1,4.46,55.8
+TRIP-00560,Ajah,9,Mon,Bike,2.4,No,No,0,4.47,20.3
+TRIP-00561,Ikeja,8,Sun,Car,4.5,No,No,0,4.44,23.2
+TRIP-00562,Ikeja,5,Tue,Car,10.9,No,No,0,4.37,44.1
+TRIP-00563,Oshodi,12,Fri,Car,2.6,No,No,0,4.64,14.3
+TRIP-00564,Oshodi,19,Tue,Bike,18.7,No,No,0,4.77,60.2
+TRIP-00565,Ikorodu,5,Sat,Bike,21.6,No,No,0,4.74,54.0
+TRIP-00566,Surulere,7,Sat,Car,5.0,No,No,1,4.78,28.2
+TRIP-00567,Ikeja,8,Wed,Car,4.3,No,No,3,4.36,42.5
+TRIP-00568,Oshodi,23,Sun,Keke,10.4,No,No,0,5.0,46.3
+TRIP-00569,Ajah,8,Tue,Car,4.7,Yes,No,1,4.69,41.5
+TRIP-00570,Ajah,10,Mon,Car,7.4,Yes,No,1,4.54,44.7
+TRIP-00571,Oshodi,18,Sat,Keke,13.3,No,No,0,4.58,68.6
+TRIP-00572,Ajah,8,Sat,Car,12.6,No,No,0,4.36,47.9
+TRIP-00573,Lekki,6,Thu,Keke,9.3,Yes,No,1,4.64,62.9
+TRIP-00574,Oshodi,19,Mon,Bike,6.9,Yes,No,0,4.05,36.4
+TRIP-00575,Oshodi,7,Fri,Bike,2.4,No,No,0,4.85,17.7
+TRIP-00576,Lekki,18,Sun,Car,3.7,No,No,0,4.87,25.7
+TRIP-00577,Yaba,9,Sat,Car,7.0,No,No,0,4.71,25.7
+TRIP-00578,Victoria Island,22,Mon,Bike,4.7,No,No,1,4.84,18.8
+TRIP-00579,Ajah,12,Sun,Bike,8.8,No,No,0,4.3,25.7
+TRIP-00580,Ajah,11,Tue,Car,19.6,No,No,1,4.43,62.5
+TRIP-00581,Ikorodu,6,Fri,Car,2.9,Yes,No,3,4.48,29.8
+TRIP-00582,Ikeja,16,Fri,Car,23.4,No,No,1,4.64,113.8
+TRIP-00583,Ikeja,22,Tue,Keke,9.4,No,No,0,4.76,40.6
+TRIP-00584,Ikeja,22,Sun,Bike,3.9,Yes,No,0,4.49,19.2
+TRIP-00585,Yaba,20,Fri,Bike,18.8,No,Yes,0,4.25,59.3
+TRIP-00586,Surulere,16,Wed,Car,11.1,No,No,3,4.73,64.9
+TRIP-00587,Yaba,21,Tue,Car,5.7,Yes,No,2,4.5,36.8
+TRIP-00588,Oshodi,18,Wed,Car,15.6,No,No,1,4.62,110.5
+TRIP-00589,Ikorodu,21,Wed,Bike,0.8,No,No,2,4.97,22.9
+TRIP-00590,Surulere,10,Tue,Car,18.9,Yes,No,0,4.79,85.3
+TRIP-00591,Ajah,21,Wed,Car,2.9,Yes,No,0,4.78,17.4
+TRIP-00592,Ajah,10,Fri,Bike,30.9,No,Yes,1,4.56,80.6
+TRIP-00593,Lekki,14,Sun,Bike,19.0,No,No,2,4.63,62.1
+TRIP-00594,Ikorodu,23,Sat,Car,13.0,No,No,0,4.62,46.1
+TRIP-00595,Oshodi,8,Fri,Keke,8.3,No,No,0,4.52,70.6
+TRIP-00596,Yaba,11,Wed,Car,9.4,No,No,0,4.52,31.3
+TRIP-00597,Ikorodu,11,Tue,Car,13.0,No,No,1,4.26,40.0
+TRIP-00598,Victoria Island,17,Fri,Keke,3.0,No,No,0,4.81,35.5
+TRIP-00599,Lekki,20,Tue,Keke,22.5,No,No,2,4.85,115.0
+TRIP-00600,Oshodi,17,Thu,Car,11.7,No,No,0,4.71,79.7
+TRIP-00601,Ikeja,16,Thu,Car,40.6,No,No,2,5.0,189.6
+TRIP-00602,Lekki,13,Sun,Car,14.7,Yes,No,0,4.09,54.4
+TRIP-00603,Oshodi,10,Sat,Bike,6.3,No,No,1,4.92,21.3
+TRIP-00604,Ajah,14,Tue,Car,5.4,Yes,No,1,4.91,43.9
+TRIP-00605,Oshodi,9,Thu,Car,11.4,No,No,1,4.71,65.9
+TRIP-00606,Oshodi,20,Thu,Bike,7.1,No,No,0,4.18,23.6
+TRIP-00607,Ikeja,13,Thu,Car,3.2,No,No,0,4.57,15.6
+TRIP-00608,Ajah,16,Sat,Car,10.6,No,No,0,4.84,40.7
+TRIP-00609,Victoria Island,22,Fri,Car,8.0,No,No,1,4.52,38.6
+TRIP-00610,Ikorodu,17,Wed,Keke,2.7,No,No,1,4.71,28.8
+TRIP-00611,Yaba,8,Wed,Car,12.8,No,No,1,4.33,84.7
+TRIP-00612,Victoria Island,9,Mon,Car,8.8,Yes,No,0,5.0,66.8
+TRIP-00613,Surulere,8,Wed,Car,5.2,No,No,0,4.44,33.5
+TRIP-00614,Surulere,22,Sat,Car,25.0,Yes,No,1,4.25,92.5
+TRIP-00615,Ikeja,17,Sat,Car,3.8,No,No,0,4.61,22.0
+TRIP-00616,Surulere,22,Thu,Car,8.2,No,No,0,3.97,27.0
+TRIP-00617,Ikeja,7,Sat,Car,9.5,No,No,0,4.57,33.1
+TRIP-00618,Victoria Island,14,Mon,Car,4.4,No,No,3,4.62,32.6
+TRIP-00619,Surulere,6,Thu,Keke,3.5,No,No,0,4.62,30.1
+TRIP-00620,Ikeja,14,Fri,Car,11.0,No,No,1,4.55,39.4
+TRIP-00621,Yaba,7,Fri,Car,4.1,Yes,No,0,4.59,29.0
+TRIP-00622,Ikorodu,20,Tue,Keke,2.1,No,No,0,4.68,15.3
+TRIP-00623,Surulere,10,Wed,Bike,12.8,No,No,0,4.74,33.9
+TRIP-00624,Lekki,20,Thu,Car,12.2,No,No,0,4.53,46.2
+TRIP-00625,Oshodi,16,Sun,Car,20.9,No,No,0,4.47,72.7
+TRIP-00626,Yaba,7,Mon,Car,25.1,No,No,1,4.24,116.7
+TRIP-00627,Ajah,8,Thu,Car,5.9,Yes,No,1,4.68,58.6
+TRIP-00628,Lekki,13,Sat,Car,3.0,Yes,No,3,4.93,36.7
+TRIP-00629,Victoria Island,19,Sat,Car,22.4,Yes,No,0,4.57,100.6
+TRIP-00630,Ikorodu,7,Fri,Bike,2.8,No,No,0,4.44,13.2
+TRIP-00631,Lekki,18,Thu,Car,0.9,No,No,1,4.08,14.3
+TRIP-00632,Lekki,5,Tue,Bike,9.4,No,No,0,4.56,23.2
+TRIP-00633,Yaba,9,Tue,Car,1.9,No,No,0,4.91,17.9
+TRIP-00634,Ikeja,11,Wed,Bike,6.9,No,Yes,1,4.83,30.3
+TRIP-00635,Ajah,5,Wed,Bike,2.4,No,No,1,4.86,14.5
+TRIP-00636,Yaba,10,Fri,Car,4.5,Yes,No,2,4.78,34.2
+TRIP-00637,Surulere,7,Fri,Keke,9.3,No,No,1,4.62,66.9
+TRIP-00638,Ikorodu,23,Tue,Bike,12.4,No,No,0,4.76,41.1
+TRIP-00639,Oshodi,7,Fri,Bike,8.2,No,No,0,4.6,30.2
+TRIP-00640,Ajah,17,Tue,Keke,6.7,No,No,0,4.64,57.8
+TRIP-00641,Yaba,17,Sat,Car,9.6,No,No,0,4.59,37.8
+TRIP-00642,Lekki,21,Sun,Car,10.6,No,Yes,0,4.18,32.9
+TRIP-00643,Yaba,23,Wed,Car,0.8,Yes,No,3,4.91,22.4
+TRIP-00644,Yaba,11,Wed,Car,1.6,No,No,2,4.45,22.3
+TRIP-00645,Victoria Island,5,Mon,Bike,10.1,No,No,1,4.4,37.1
+TRIP-00646,Ikeja,19,Sat,Bike,9.0,No,No,0,5.0,24.2
+TRIP-00647,Oshodi,21,Thu,Car,34.2,Yes,No,3,4.64,142.5
+TRIP-00648,Oshodi,18,Sun,Bike,13.5,Yes,No,2,4.52,66.6
+TRIP-00649,Yaba,7,Fri,Bike,7.7,Yes,No,0,4.55,35.4
+TRIP-00650,Ikeja,6,Wed,Keke,7.5,No,Yes,0,4.62,38.4
+TRIP-00651,Oshodi,23,Sun,Car,9.7,No,No,0,4.71,27.9
+TRIP-00652,Surulere,9,Sun,Keke,7.1,No,No,2,4.74,49.6
+TRIP-00653,Oshodi,10,Tue,Car,12.6,No,No,0,5.0,46.8
+TRIP-00654,Victoria Island,13,Tue,Bike,4.8,No,Yes,1,4.86,22.3
+TRIP-00655,Ikorodu,8,Fri,Car,11.2,No,No,0,4.34,60.7
+TRIP-00656,Ikorodu,5,Mon,Car,7.8,No,No,0,4.67,27.7
+TRIP-00657,Yaba,11,Wed,Car,5.9,Yes,No,1,4.74,27.6
+TRIP-00658,Ikorodu,8,Thu,Keke,9.7,No,Yes,0,4.57,49.6
+TRIP-00659,Oshodi,11,Mon,Car,11.0,Yes,No,2,4.53,61.6
+TRIP-00660,Victoria Island,18,Mon,Car,9.0,No,No,0,4.42,65.6
+TRIP-00661,Victoria Island,20,Sun,Car,7.9,No,No,0,4.11,30.3
+TRIP-00662,Lekki,8,Tue,Car,7.0,No,No,1,4.13,49.5
+TRIP-00663,Ajah,17,Mon,Car,4.8,No,No,0,4.6,38.6
+TRIP-00664,Oshodi,13,Fri,Keke,2.1,No,No,0,4.88,8.3
+TRIP-00665,Lekki,8,Sat,Keke,10.9,No,No,1,4.53,67.9
+TRIP-00666,Yaba,10,Wed,Bike,25.3,No,No,0,4.57,69.4
+TRIP-00667,Ikeja,18,Thu,Keke,4.1,No,No,3,4.4,58.5
+TRIP-00668,Lekki,12,Wed,Car,5.7,No,No,2,4.75,28.8
+TRIP-00669,Ikeja,12,Thu,Bike,3.3,No,No,0,4.77,11.0
+TRIP-00670,Yaba,19,Thu,Bike,22.8,No,No,1,4.83,85.5
+TRIP-00671,Ikorodu,22,Tue,Car,18.1,No,Yes,0,4.64,50.1
+TRIP-00672,Ikeja,16,Fri,Car,3.5,Yes,No,0,4.84,29.8
+TRIP-00673,Ajah,20,Sun,Car,16.8,No,No,0,4.87,51.5
+TRIP-00674,Ajah,22,Thu,Car,12.9,No,No,2,4.69,56.9
+TRIP-00675,Ajah,7,Sat,Bike,7.1,No,No,1,4.84,25.2
+TRIP-00676,Ikeja,17,Thu,Car,18.8,No,No,0,4.81,109.8
+TRIP-00677,Ikorodu,21,Mon,Bike,2.1,No,No,0,4.6,9.7
+TRIP-00678,Ikorodu,22,Tue,Car,5.1,Yes,No,1,4.64,32.1
+TRIP-00679,Ikeja,10,Sat,Car,12.6,No,No,0,4.03,41.2
+TRIP-00680,Yaba,18,Sat,Car,8.0,No,No,1,4.37,40.5
+TRIP-00681,Ikeja,7,Sat,Car,10.9,No,No,2,4.56,53.8
+TRIP-00682,Surulere,17,Mon,Car,12.1,No,No,1,4.15,81.7
+TRIP-00683,Surulere,22,Fri,Bike,4.9,Yes,No,1,4.35,26.5
+TRIP-00684,Ikorodu,17,Mon,Car,11.3,Yes,No,3,4.83,104.0
+TRIP-00685,Yaba,18,Wed,Bike,7.0,No,No,1,4.66,36.1
+TRIP-00686,Oshodi,21,Fri,Car,11.6,No,No,0,4.87,39.1
+TRIP-00687,Lekki,9,Sun,Car,5.4,No,No,0,4.55,23.1
+TRIP-00688,Ikorodu,17,Sun,Bike,8.0,Yes,No,0,4.57,33.3
+TRIP-00689,Surulere,17,Sat,Car,5.1,No,No,0,4.71,23.7
+TRIP-00690,Oshodi,23,Wed,Car,37.4,No,No,1,4.56,99.8
+TRIP-00691,Ikeja,12,Fri,Car,7.8,No,No,2,4.41,34.1
+TRIP-00692,Ikeja,17,Tue,Bike,8.0,No,No,0,4.55,34.2
+TRIP-00693,Ikeja,9,Sun,Keke,9.3,No,No,1,4.9,48.2
+TRIP-00694,Ikorodu,10,Sat,Car,8.7,No,No,0,4.46,33.7
+TRIP-00695,Ikeja,9,Thu,Car,12.3,Yes,No,3,4.32,87.9
+TRIP-00696,Ajah,16,Sat,Car,3.7,No,No,0,4.33,23.4
+TRIP-00697,Ajah,17,Tue,Car,14.2,Yes,No,0,4.64,118.6
+TRIP-00698,Ikeja,7,Wed,Car,4.0,No,Yes,0,4.83,10.2
+TRIP-00699,Surulere,10,Mon,Car,2.0,No,No,0,5.0,10.6
+TRIP-00700,Ikorodu,20,Mon,Car,5.9,No,No,0,4.73,25.3
+TRIP-00701,Ikeja,19,Sun,Keke,1.8,No,No,0,4.85,9.2
+TRIP-00702,Ajah,6,Mon,Car,3.3,No,No,1,4.37,21.7
+TRIP-00703,Surulere,20,Thu,Keke,12.5,Yes,No,1,4.77,80.0
+TRIP-00704,Ikeja,11,Tue,Keke,1.5,No,No,0,4.47,7.5
+TRIP-00705,Lekki,8,Wed,Bike,4.9,No,No,0,4.32,20.5
+TRIP-00706,Yaba,21,Tue,Car,7.0,No,No,0,4.4,26.5
+TRIP-00707,Ikorodu,11,Tue,Car,9.6,No,No,0,5.0,31.2
+TRIP-00708,Surulere,19,Tue,Bike,5.4,Yes,No,2,4.5,38.7
+TRIP-00709,Ikorodu,12,Thu,Car,2.7,No,No,0,4.33,15.5
+TRIP-00710,Lekki,5,Wed,Car,9.8,No,No,3,4.77,42.4
+TRIP-00711,Oshodi,16,Thu,Car,9.4,No,No,1,4.53,60.2
+TRIP-00712,Ikeja,12,Fri,Car,8.9,Yes,No,2,4.73,39.9
+TRIP-00713,Ikorodu,18,Wed,Keke,16.3,No,No,0,4.38,123.3
+TRIP-00714,Oshodi,23,Wed,Car,6.4,No,No,0,4.62,18.8
+TRIP-00715,Ajah,21,Mon,Car,4.5,No,No,0,4.55,13.3
+TRIP-00716,Ajah,14,Tue,Car,15.8,No,No,1,4.55,57.8
+TRIP-00717,Ikorodu,21,Wed,Car,4.0,Yes,No,0,4.91,19.2
+TRIP-00718,Ikorodu,16,Tue,Car,6.1,No,No,0,4.66,30.4
+TRIP-00719,Victoria Island,17,Sat,Car,6.6,No,Yes,1,4.45,35.8
+TRIP-00720,Ikeja,14,Mon,Bike,12.4,Yes,No,0,4.39,43.9
+TRIP-00721,Ajah,21,Sat,Keke,12.6,Yes,No,0,4.11,61.3
+TRIP-00722,Surulere,12,Fri,Car,16.1,No,No,1,4.43,60.3
+TRIP-00723,Victoria Island,8,Tue,Car,3.3,No,No,0,4.43,29.8
+TRIP-00724,Ajah,12,Sat,Car,19.3,Yes,No,0,5.0,67.8
+TRIP-00725,Surulere,15,Mon,Car,10.6,Yes,No,0,4.79,49.6
+TRIP-00726,Ikorodu,13,Sat,Bike,4.0,No,Yes,0,4.73,16.3
+TRIP-00727,Ikeja,21,Fri,Car,22.7,No,No,2,4.71,75.2
+TRIP-00728,Lekki,19,Thu,Car,10.1,No,No,1,4.1,58.5
+TRIP-00729,Ikeja,5,Thu,Car,14.6,No,No,2,4.43,57.6
+TRIP-00730,Ikeja,19,Thu,Bike,9.1,No,No,1,4.22,40.1
+TRIP-00731,Oshodi,18,Wed,Car,6.4,No,No,2,4.92,56.8
+TRIP-00732,Ikeja,13,Tue,Bike,3.8,No,No,0,4.95,14.1
+TRIP-00733,Ikeja,6,Mon,Car,14.4,No,No,0,4.13,49.6
+TRIP-00734,Ajah,11,Wed,Car,11.0,Yes,No,0,4.66,48.2
+TRIP-00735,Victoria Island,19,Thu,Keke,2.7,No,Yes,0,5.0,21.3
+TRIP-00736,Victoria Island,11,Thu,Car,7.3,No,No,1,4.39,33.7
+TRIP-00737,Ajah,21,Wed,Car,4.2,No,No,0,4.48,16.6
+TRIP-00738,Oshodi,19,Fri,Car,7.0,No,No,1,4.64,50.7
+TRIP-00739,Ikorodu,21,Sat,Car,9.6,No,No,0,4.69,26.0
+TRIP-00740,Yaba,14,Thu,Keke,19.4,No,No,1,5.0,84.5
+TRIP-00741,Oshodi,20,Wed,Bike,3.6,No,No,2,4.89,26.2
+TRIP-00742,Victoria Island,15,Wed,Keke,2.9,No,No,0,4.34,17.7
+TRIP-00743,Ajah,22,Fri,Car,17.2,Yes,No,0,4.79,68.1
+TRIP-00744,Ajah,23,Sat,Car,17.2,No,No,0,4.39,47.4
+TRIP-00745,Ikorodu,19,Fri,Keke,20.1,No,No,2,4.99,131.3
+TRIP-00746,Oshodi,16,Tue,Car,6.2,No,Yes,0,4.29,31.8
+TRIP-00747,Ikorodu,5,Thu,Keke,10.6,No,No,0,4.28,36.5
+TRIP-00748,Surulere,6,Mon,Car,13.2,Yes,No,1,4.45,65.7
+TRIP-00749,Victoria Island,17,Fri,Keke,5.3,No,No,0,4.44,45.1
+TRIP-00750,Oshodi,22,Thu,Car,12.5,No,No,0,4.49,38.1
+TRIP-00751,Ikeja,21,Tue,Keke,16.6,Yes,No,1,4.52,84.4
+TRIP-00752,Ikorodu,7,Sat,Keke,4.2,No,No,0,5.0,25.4
+TRIP-00753,Yaba,16,Sat,Car,10.4,No,No,1,5.0,43.6
+TRIP-00754,Yaba,23,Tue,Keke,4.4,No,No,0,4.6,28.1
+TRIP-00755,Surulere,20,Sat,Car,8.9,No,No,0,4.61,32.7
+TRIP-00756,Ajah,22,Sun,Car,7.3,No,No,2,4.62,38.8
+TRIP-00757,Ikeja,20,Wed,Car,7.3,No,No,0,4.71,33.4
+TRIP-00758,Oshodi,20,Mon,Keke,8.0,Yes,No,0,4.45,54.2
+TRIP-00759,Victoria Island,17,Mon,Bike,23.6,No,No,0,4.15,90.2
+TRIP-00760,Ikorodu,15,Sat,Car,14.0,No,No,1,4.48,54.8
+TRIP-00761,Oshodi,6,Fri,Keke,3.2,Yes,No,0,4.37,22.2
+TRIP-00762,Ikeja,11,Sun,Bike,13.9,No,No,1,4.75,45.0
+TRIP-00763,Victoria Island,9,Tue,Bike,11.0,No,No,0,4.58,43.4
+TRIP-00764,Ikeja,6,Tue,Keke,9.9,No,No,0,4.67,43.2
+TRIP-00765,Oshodi,23,Wed,Keke,10.6,Yes,No,1,4.78,58.6
+TRIP-00766,Victoria Island,14,Wed,Car,11.9,No,No,0,4.77,34.0
+TRIP-00767,Lekki,6,Thu,Bike,3.2,Yes,No,0,5.0,17.1
+TRIP-00768,Ikeja,16,Sun,Bike,6.3,No,No,2,4.33,30.9
+TRIP-00769,Surulere,15,Mon,Bike,19.9,No,No,0,4.27,54.3
+TRIP-00770,Yaba,12,Fri,Bike,5.4,No,No,1,4.59,26.3
+TRIP-00771,Ajah,16,Fri,Keke,10.9,No,No,0,4.98,69.5
+TRIP-00772,Oshodi,13,Tue,Bike,6.1,No,No,1,4.72,21.8
+TRIP-00773,Victoria Island,18,Tue,Bike,10.4,No,Yes,0,4.39,34.7
+TRIP-00774,Oshodi,8,Wed,Car,8.6,No,No,0,5.0,58.1
+TRIP-00775,Lekki,10,Mon,Car,8.1,No,No,0,4.53,32.9
+TRIP-00776,Ikeja,19,Thu,Bike,2.2,No,No,0,4.84,11.7
+TRIP-00777,Victoria Island,5,Sun,Car,11.4,No,No,0,4.86,35.6
+TRIP-00778,Yaba,21,Mon,Bike,13.3,No,No,0,4.48,36.7
+TRIP-00779,Ikeja,12,Sun,Car,25.3,Yes,No,1,4.87,95.3
+TRIP-00780,Ikorodu,11,Tue,Bike,15.5,No,No,2,4.66,51.5
+TRIP-00781,Ikorodu,20,Tue,Keke,19.3,No,No,1,4.27,94.0
+TRIP-00782,Surulere,16,Sun,Car,14.6,Yes,Yes,0,4.88,79.0
+TRIP-00783,Lekki,7,Wed,Car,11.1,Yes,No,2,4.03,81.6
+TRIP-00784,Ikeja,12,Tue,Keke,7.1,No,No,1,4.31,36.9
+TRIP-00785,Surulere,19,Sun,Car,6.6,No,No,0,4.86,28.4
+TRIP-00786,Surulere,5,Mon,Car,22.2,No,No,0,4.77,64.1
+TRIP-00787,Surulere,8,Thu,Car,20.8,No,No,0,4.77,110.4
+TRIP-00788,Yaba,21,Wed,Bike,5.5,No,No,0,4.43,16.2
+TRIP-00789,Ikeja,20,Sun,Car,15.1,No,No,1,4.46,53.8
+TRIP-00790,Victoria Island,19,Fri,Keke,4.7,No,No,0,4.63,31.4
+TRIP-00791,Ikeja,9,Mon,Car,3.9,No,No,1,4.55,31.1
+TRIP-00792,Surulere,18,Thu,Car,12.4,Yes,No,0,4.78,95.1
+TRIP-00793,Ajah,13,Wed,Car,9.0,No,No,0,4.43,32.2
+TRIP-00794,Yaba,9,Mon,Car,7.0,No,No,3,4.52,50.0
+TRIP-00795,Ikorodu,20,Wed,Car,3.0,No,No,0,4.83,14.0
+TRIP-00796,Ajah,11,Sat,Car,5.4,Yes,No,1,4.25,33.7
+TRIP-00797,Lekki,22,Wed,Car,13.9,Yes,No,1,4.47,57.0
+TRIP-00798,Ikeja,11,Fri,Car,0.8,No,No,3,4.51,23.1
+TRIP-00799,Yaba,20,Fri,Keke,15.6,No,No,0,4.76,67.0
+TRIP-00800,Yaba,8,Tue,Car,13.1,No,No,0,4.2,76.1
+TRIP-00801,Victoria Island,6,Thu,Car,3.0,No,No,0,3.99,21.8
+TRIP-00802,Yaba,23,Tue,Keke,23.0,No,No,2,4.62,99.9
+TRIP-00803,Ajah,11,Sat,Car,15.9,Yes,No,0,4.98,61.6
+TRIP-00804,Ikeja,19,Thu,Car,7.6,Yes,No,2,4.32,56.0
+TRIP-00805,Oshodi,12,Fri,Car,9.4,No,No,0,4.74,29.2
+TRIP-00806,Surulere,17,Thu,Car,3.4,No,No,1,4.22,31.4
+TRIP-00807,Ajah,19,Mon,Car,5.2,No,No,1,4.88,36.7
+TRIP-00808,Ikorodu,8,Mon,Car,5.1,Yes,No,0,4.86,45.1
+TRIP-00809,Victoria Island,5,Thu,Car,4.1,No,No,0,4.37,28.7
+TRIP-00810,Victoria Island,20,Sat,Car,6.8,No,No,0,4.62,23.5
+TRIP-00811,Ikeja,5,Wed,Car,15.2,Yes,No,0,5.0,60.4
+TRIP-00812,Lekki,14,Mon,Car,8.3,Yes,Yes,0,4.53,32.5
+TRIP-00813,Ikeja,7,Sat,Car,8.3,No,No,1,4.97,34.3
+TRIP-00814,Ajah,7,Sun,Car,10.8,Yes,No,0,4.74,57.5
+TRIP-00815,Victoria Island,18,Tue,Car,16.0,No,No,1,4.54,105.8
+TRIP-00816,Victoria Island,11,Sat,Car,8.1,No,No,0,4.16,26.2
+TRIP-00817,Ajah,14,Thu,Car,7.6,No,Yes,0,4.42,24.7
+TRIP-00818,Ikeja,8,Thu,Car,6.6,No,No,0,5.0,39.1
+TRIP-00819,Yaba,15,Wed,Bike,2.3,Yes,No,1,4.42,20.5
+TRIP-00820,Yaba,17,Thu,Bike,13.5,No,No,0,4.66,50.3
+TRIP-00821,Yaba,13,Sat,Car,3.5,No,No,1,5.0,15.3
+TRIP-00822,Surulere,7,Wed,Car,35.8,No,No,0,4.37,162.2
+TRIP-00823,Ajah,20,Sun,Bike,1.7,No,No,1,4.61,11.4
+TRIP-00824,Ikorodu,9,Thu,Keke,5.0,No,No,0,4.28,37.8
+TRIP-00825,Surulere,18,Sat,Bike,13.3,Yes,No,0,4.66,51.1
+TRIP-00826,Ikeja,18,Tue,Car,2.3,No,Yes,1,3.99,19.8
+TRIP-00827,Surulere,22,Sat,Car,14.4,Yes,No,1,4.76,62.5
+TRIP-00828,Ikorodu,16,Fri,Bike,4.1,No,No,0,4.94,17.0
+TRIP-00829,Ikeja,17,Wed,Keke,1.7,No,No,0,4.36,13.7
+TRIP-00830,Ikorodu,7,Sat,Car,13.7,No,No,1,4.59,47.6
+TRIP-00831,Yaba,6,Sat,Car,7.8,No,No,0,4.92,29.1
+TRIP-00832,Ikeja,16,Tue,Bike,6.5,No,No,2,4.7,37.0
+TRIP-00833,Ajah,7,Sat,Car,19.4,No,No,0,4.72,70.0
+TRIP-00834,Ajah,5,Mon,Keke,2.9,Yes,No,2,4.29,27.0
+TRIP-00835,Ikorodu,19,Sun,Keke,5.6,No,No,2,4.19,37.9
+TRIP-00836,Ajah,8,Sat,Car,5.3,No,No,1,4.76,25.8
+TRIP-00837,Ajah,12,Tue,Keke,4.3,No,No,0,4.52,26.5
+TRIP-00838,Ikorodu,5,Fri,Car,11.1,No,No,0,4.73,36.0
+TRIP-00839,Lekki,17,Thu,Bike,8.9,No,No,0,4.68,34.5
+TRIP-00840,Ikorodu,23,Tue,Car,15.5,No,No,0,4.33,42.9
+TRIP-00841,Surulere,14,Wed,Car,8.9,No,Yes,1,4.8,35.5
+TRIP-00842,Lekki,19,Fri,Bike,21.3,No,No,2,4.76,86.2
+TRIP-00843,Victoria Island,22,Sun,Car,3.6,Yes,No,0,4.71,23.0
+TRIP-00844,Surulere,15,Mon,Car,4.8,No,No,1,4.97,24.2
+TRIP-00845,Yaba,11,Thu,Car,3.2,No,No,2,4.42,25.1
+TRIP-00846,Yaba,18,Mon,Car,21.1,No,No,1,4.77,133.0
+TRIP-00847,Ikeja,16,Tue,Car,3.9,No,No,0,4.34,21.7
+TRIP-00848,Ikorodu,6,Fri,Car,19.1,No,No,0,4.48,58.6
+TRIP-00849,Victoria Island,14,Mon,Bike,2.4,No,No,0,4.33,10.9
+TRIP-00850,Yaba,13,Sun,Car,12.2,No,No,0,4.83,39.5
+TRIP-00851,Ikorodu,10,Wed,Bike,25.5,Yes,No,0,4.69,92.7
+TRIP-00852,Ajah,21,Mon,Car,3.3,No,No,1,5.0,19.1
+TRIP-00853,Ajah,14,Thu,Keke,8.6,No,No,0,4.83,33.7
+TRIP-00854,Lekki,12,Sat,Car,7.4,No,Yes,0,4.2,21.8
+TRIP-00855,Surulere,22,Tue,Keke,15.2,No,No,0,4.7,57.4
+TRIP-00856,Oshodi,10,Thu,Car,15.5,No,No,2,4.52,63.5
+TRIP-00857,Oshodi,6,Tue,Car,22.7,No,No,2,4.84,87.5
+TRIP-00858,Yaba,10,Mon,Car,1.2,Yes,No,1,4.76,18.6
+TRIP-00859,Yaba,21,Sun,Keke,34.1,Yes,No,1,4.66,168.0
+TRIP-00860,Victoria Island,9,Fri,Car,15.4,No,No,0,4.11,83.2
+TRIP-00861,Surulere,17,Sat,Car,4.8,No,No,3,4.89,39.4
+TRIP-00862,Lekki,17,Tue,Car,9.1,No,No,3,4.56,71.1
+TRIP-00863,Ajah,11,Thu,Car,11.3,No,No,0,4.96,34.6
+TRIP-00864,Ajah,23,Thu,Car,12.7,Yes,No,0,4.18,55.1
+TRIP-00865,Ikorodu,13,Fri,Car,17.2,No,No,0,4.26,49.5
+TRIP-00866,Victoria Island,19,Sun,Bike,3.6,No,No,0,4.47,23.4
+TRIP-00867,Ikorodu,13,Mon,Car,16.5,No,No,0,4.98,46.2
+TRIP-00868,Ikorodu,8,Sat,Car,17.2,No,No,0,4.47,63.6
+TRIP-00869,Surulere,11,Thu,Car,17.1,Yes,No,0,5.0,71.3
+TRIP-00870,Surulere,13,Fri,Bike,4.6,No,Yes,1,4.13,21.0
+TRIP-00871,Ikorodu,13,Tue,Car,4.8,No,No,1,4.46,33.0
+TRIP-00872,Ajah,21,Tue,Car,15.3,No,No,0,4.37,47.1
+TRIP-00873,Ikorodu,18,Sat,Car,9.3,Yes,No,0,4.62,49.1
+TRIP-00874,Ikorodu,16,Mon,Keke,10.9,No,No,0,4.77,67.7
+TRIP-00875,Lekki,18,Fri,Bike,21.0,No,No,0,4.37,87.3
+TRIP-00876,Yaba,21,Sun,Keke,11.8,No,No,3,4.49,61.4
+TRIP-00877,Yaba,10,Tue,Car,12.2,No,No,3,4.46,64.2
+TRIP-00878,Ikeja,6,Tue,Car,9.8,No,No,0,4.66,34.2
+TRIP-00879,Lekki,13,Fri,Keke,13.1,No,No,0,4.88,48.3
+TRIP-00880,Yaba,22,Sun,Car,5.2,No,No,0,5.0,26.8
+TRIP-00881,Victoria Island,13,Thu,Car,16.9,Yes,No,0,4.8,60.4
+TRIP-00882,Oshodi,12,Mon,Keke,3.6,No,No,0,4.62,21.4
+TRIP-00883,Ikeja,19,Tue,Bike,2.9,No,No,0,4.85,14.0
+TRIP-00884,Oshodi,17,Mon,Car,6.0,No,No,0,4.44,49.2
+TRIP-00885,Lekki,15,Fri,Car,14.9,No,No,0,4.33,55.1
+TRIP-00886,Ikeja,6,Fri,Car,25.1,Yes,No,0,4.62,113.6
+TRIP-00887,Yaba,12,Sun,Car,7.6,No,No,0,5.0,29.0
+TRIP-00888,Ikeja,13,Sat,Car,5.7,No,No,0,4.45,16.7
+TRIP-00889,Victoria Island,8,Wed,Keke,6.5,No,No,0,4.73,58.4
+TRIP-00890,Yaba,17,Mon,Car,10.6,No,No,0,4.24,68.3
+TRIP-00891,Victoria Island,23,Thu,Keke,15.7,No,No,0,4.77,56.0
+TRIP-00892,Yaba,18,Fri,Keke,9.2,No,No,1,4.97,84.2
+TRIP-00893,Victoria Island,8,Sun,Bike,13.6,No,No,0,4.75,45.5
+TRIP-00894,Oshodi,19,Tue,Car,4.9,No,No,0,4.67,33.8
+TRIP-00895,Lekki,12,Sat,Car,11.3,No,No,2,4.54,41.8
+TRIP-00896,Ajah,11,Tue,Car,9.9,No,No,0,4.66,32.9
+TRIP-00897,Yaba,15,Thu,Car,6.9,No,No,1,4.52,37.2
+TRIP-00898,Ikorodu,12,Mon,Car,11.2,No,No,1,4.75,38.5
+TRIP-00899,Ikorodu,7,Fri,Car,9.8,No,No,0,4.53,49.9
+TRIP-00900,Ajah,12,Fri,Bike,3.0,Yes,No,0,4.84,14.5
+TRIP-00901,Ikeja,10,Fri,Bike,16.6,No,No,1,4.48,57.3
+TRIP-00902,Ikeja,7,Thu,Car,10.3,No,No,1,4.55,58.3
+TRIP-00903,Victoria Island,7,Tue,Bike,3.5,No,No,1,4.2,18.6
+TRIP-00904,Ikeja,14,Tue,Bike,1.4,No,No,1,4.65,14.7
+TRIP-00905,Lekki,14,Wed,Keke,1.9,No,No,0,4.47,14.1
+TRIP-00906,Yaba,8,Thu,Keke,21.3,No,No,0,4.89,161.6
+TRIP-00907,Oshodi,7,Fri,Keke,5.1,Yes,No,2,4.66,57.2
+TRIP-00908,Surulere,8,Tue,Car,5.5,No,No,0,4.48,47.9
+TRIP-00909,Ajah,9,Mon,Bike,5.4,No,No,0,4.81,29.8
+TRIP-00910,Ikeja,20,Fri,Keke,21.5,No,No,0,4.45,95.8
+TRIP-00911,Victoria Island,22,Sun,Car,9.5,No,No,0,4.56,33.8
+TRIP-00912,Ajah,8,Fri,Bike,6.3,No,No,1,4.51,33.2
+TRIP-00913,Lekki,6,Wed,Keke,10.5,Yes,No,0,4.6,62.7
+TRIP-00914,Ikeja,18,Sat,Car,7.7,No,No,3,4.6,46.5
+TRIP-00915,Lekki,23,Tue,Car,28.1,No,No,0,4.58,75.0
+TRIP-00916,Ikorodu,18,Thu,Car,35.9,No,No,0,5.0,198.2
+TRIP-00917,Ikeja,9,Fri,Car,21.7,Yes,No,1,4.77,135.4
+TRIP-00918,Yaba,19,Mon,Keke,11.2,No,No,1,5.0,79.5
+TRIP-00919,Victoria Island,6,Fri,Car,2.5,No,No,0,4.8,7.8
+TRIP-00920,Oshodi,8,Sun,Keke,4.4,No,No,1,4.44,37.5
+TRIP-00921,Ajah,5,Sat,Keke,16.3,No,No,0,4.61,64.3
+TRIP-00922,Lekki,7,Sat,Car,22.1,No,No,0,4.43,81.4
+TRIP-00923,Lekki,16,Sun,Car,2.7,No,No,0,4.48,13.8
+TRIP-00924,Surulere,6,Sat,Bike,13.2,No,No,0,4.02,38.5
+TRIP-00925,Victoria Island,13,Sun,Keke,10.5,No,No,0,4.4,39.6
+TRIP-00926,Ikorodu,10,Sat,Car,18.3,No,No,1,4.26,53.7
+TRIP-00927,Yaba,16,Sun,Bike,14.4,No,No,0,4.32,48.7
+TRIP-00928,Victoria Island,10,Mon,Car,13.0,Yes,No,0,4.71,57.1
+TRIP-00929,Ikorodu,10,Sun,Car,8.8,No,No,1,4.69,37.6
+TRIP-00930,Yaba,13,Tue,Car,2.9,No,No,0,4.55,11.3
+TRIP-00931,Victoria Island,10,Sun,Car,9.9,No,No,1,4.5,44.3
+TRIP-00932,Ikeja,21,Tue,Car,5.4,Yes,No,0,4.67,28.9
+TRIP-00933,Lekki,10,Sun,Keke,10.2,No,No,2,4.88,54.2
+TRIP-00934,Oshodi,5,Fri,Car,45.0,Yes,No,0,4.47,158.5
+TRIP-00935,Ikorodu,19,Thu,Car,10.1,Yes,No,0,4.9,68.1
+TRIP-00936,Ikeja,5,Fri,Car,20.5,No,No,0,4.74,63.3
+TRIP-00937,Victoria Island,14,Fri,Car,1.8,No,No,1,4.53,16.3
+TRIP-00938,Oshodi,20,Mon,Car,14.6,No,Yes,1,4.71,50.0
+TRIP-00939,Ikeja,13,Sun,Car,2.5,Yes,No,0,4.91,9.4
+TRIP-00940,Surulere,13,Thu,Car,12.2,No,No,0,4.66,35.7
+TRIP-00941,Ikorodu,6,Sun,Bike,8.4,No,No,3,4.39,36.6
+TRIP-00942,Ikeja,5,Mon,Car,6.3,No,No,0,4.47,21.8
+TRIP-00943,Surulere,20,Wed,Car,17.6,No,No,0,4.18,60.8
+TRIP-00944,Ikorodu,10,Sat,Bike,18.8,No,No,0,4.92,52.9
+TRIP-00945,Ajah,8,Sat,Bike,15.3,No,No,0,4.14,42.7
+TRIP-00946,Ikorodu,18,Fri,Keke,8.2,Yes,No,0,4.45,81.5
+TRIP-00947,Yaba,21,Thu,Bike,7.1,Yes,No,1,4.59,42.2
+TRIP-00948,Ajah,5,Tue,Keke,3.6,No,No,1,4.64,26.0
+TRIP-00949,Ajah,23,Wed,Car,7.9,Yes,No,0,4.8,37.9
+TRIP-00950,Victoria Island,19,Sat,Car,3.2,No,No,0,4.35,15.4
+TRIP-00951,Surulere,21,Sat,Car,4.4,No,Yes,1,4.64,23.8
+TRIP-00952,Surulere,22,Sat,Keke,12.2,No,No,1,4.86,50.9
+TRIP-00953,Victoria Island,19,Sun,Car,1.3,Yes,No,0,4.43,14.9
+TRIP-00954,Ikorodu,13,Sat,Car,7.4,No,No,0,4.72,27.5
+TRIP-00955,Ikorodu,13,Wed,Car,5.3,No,No,2,4.5,32.8
+TRIP-00956,Ikorodu,17,Tue,Car,9.2,No,Yes,1,4.64,41.6
+TRIP-00957,Ikeja,20,Wed,Car,4.3,Yes,No,1,5.0,25.8
+TRIP-00958,Oshodi,23,Sat,Car,19.2,No,No,0,4.04,57.0
+TRIP-00959,Victoria Island,18,Sun,Keke,11.8,No,No,1,4.84,67.5
+TRIP-00960,Ikeja,9,Fri,Car,6.6,Yes,No,2,4.7,57.7
+TRIP-00961,Ikeja,20,Tue,Car,6.3,No,No,0,4.82,26.9
+TRIP-00962,Lekki,22,Sat,Car,13.3,No,Yes,2,4.44,47.8
+TRIP-00963,Lekki,21,Sat,Car,8.4,No,No,0,4.34,25.1
+TRIP-00964,Victoria Island,21,Sat,Car,12.5,No,No,0,4.46,36.5
+TRIP-00965,Ikeja,7,Sun,Keke,2.7,No,No,0,4.88,17.9
+TRIP-00966,Ikorodu,19,Wed,Keke,2.4,No,No,1,4.61,21.4
+TRIP-00967,Yaba,20,Tue,Keke,9.8,No,No,2,4.57,61.0
+TRIP-00968,Ajah,22,Thu,Car,6.8,No,No,0,4.32,24.9
+TRIP-00969,Ikorodu,21,Tue,Bike,5.7,Yes,No,1,4.74,31.5
+TRIP-00970,Surulere,13,Tue,Car,3.0,No,No,0,4.62,14.4
+TRIP-00971,Ajah,10,Fri,Car,3.0,No,No,1,4.63,20.4
+TRIP-00972,Surulere,5,Mon,Car,26.7,No,No,2,4.36,82.5
+TRIP-00973,Yaba,12,Wed,Car,3.1,No,No,1,4.64,17.4
+TRIP-00974,Oshodi,5,Wed,Car,2.3,No,No,0,4.79,20.3
+TRIP-00975,Ikorodu,12,Sat,Car,9.1,No,No,1,4.66,37.3
+TRIP-00976,Lekki,19,Thu,Car,24.2,No,No,0,4.65,122.7
+TRIP-00977,Yaba,9,Sun,Bike,17.8,No,No,0,4.5,55.4
+TRIP-00978,Victoria Island,11,Mon,Keke,7.1,No,Yes,0,4.76,35.0
+TRIP-00979,Lekki,15,Fri,Car,5.1,No,No,1,4.53,23.2
+TRIP-00980,Ikorodu,23,Mon,Car,9.7,No,No,1,4.59,31.0
+TRIP-00981,Victoria Island,15,Thu,Bike,2.7,No,No,0,4.68,13.9
+TRIP-00982,Surulere,14,Fri,Car,14.4,No,No,2,4.72,56.7
+TRIP-00983,Yaba,10,Tue,Car,6.1,Yes,No,1,4.55,38.1
+TRIP-00984,Ajah,17,Sun,Bike,10.5,No,No,0,4.77,34.9
+TRIP-00985,Oshodi,14,Tue,Bike,27.1,No,No,3,5.0,84.6
+TRIP-00986,Yaba,22,Tue,Car,16.7,No,Yes,1,4.59,54.4
+TRIP-00987,Ikeja,19,Sun,Car,5.8,No,No,1,4.5,33.8
+TRIP-00988,Lekki,18,Wed,Car,5.7,Yes,No,0,4.06,49.3
+TRIP-00989,Victoria Island,21,Fri,Keke,5.5,No,No,0,4.68,25.7
+TRIP-00990,Ajah,9,Sun,Car,3.2,No,No,1,4.8,26.3
+TRIP-00991,Ikorodu,15,Wed,Car,4.6,No,No,0,4.57,24.3
+TRIP-00992,Oshodi,11,Thu,Car,12.6,No,No,0,5.0,51.1
+TRIP-00993,Yaba,18,Sun,Car,4.1,No,No,0,4.56,21.0
+TRIP-00994,Surulere,16,Tue,Car,4.8,No,No,0,4.9,24.1
+TRIP-00995,Ikeja,23,Thu,Car,7.5,Yes,No,1,4.63,37.5
+TRIP-00996,Oshodi,17,Thu,Car,19.5,Yes,Yes,0,4.74,103.1
+TRIP-00997,Surulere,6,Tue,Bike,13.0,No,No,1,4.39,45.2
+TRIP-00998,Surulere,18,Sat,Car,14.6,No,Yes,1,4.85,58.3
+TRIP-00999,Ikorodu,9,Wed,Bike,3.4,No,No,0,5.0,20.9
+TRIP-01000,Ikeja,5,Sun,Keke,3.5,No,No,2,4.51,32.7
+TRIP-01001,Lekki,23,Tue,Car,11.0,Yes,No,0,4.23,44.8
+TRIP-01002,Ikeja,18,Sun,Car,8.4,No,No,2,4.81,45.4
+TRIP-01003,Lekki,6,Wed,Car,5.2,No,No,0,4.48,25.8
+TRIP-01004,Ikorodu,8,Wed,Bike,5.4,No,No,0,4.62,24.5
+TRIP-01005,Ikorodu,7,Tue,Car,4.8,No,No,0,4.34,29.3
+TRIP-01006,Ikorodu,20,Sun,Car,9.7,No,No,0,4.37,30.2
+TRIP-01007,Oshodi,20,Sun,Car,9.5,No,No,0,4.51,33.4
+TRIP-01008,Oshodi,18,Tue,Car,0.9,No,No,0,5.0,14.6
+TRIP-01009,Ikeja,17,Mon,Bike,8.8,No,No,1,4.61,40.7
+TRIP-01010,Lekki,13,Sun,Bike,5.0,No,No,0,4.85,22.7
+TRIP-01011,Yaba,8,Mon,Keke,2.1,Yes,No,0,4.35,27.8
+TRIP-01012,Ikorodu,17,Mon,Car,23.5,Yes,No,0,4.82,175.2
+TRIP-01013,Ikorodu,23,Tue,Car,28.1,No,No,1,4.34,78.8
+TRIP-01014,Yaba,19,Fri,Keke,5.3,No,No,1,4.49,42.0
+TRIP-01015,Ikorodu,14,Mon,Keke,7.2,No,No,0,4.54,37.7
+TRIP-01016,Ajah,16,Tue,Car,4.5,No,No,1,4.92,34.8
+TRIP-01017,Yaba,16,Sat,Car,12.2,No,No,0,4.6,45.7
+TRIP-01018,Surulere,22,Thu,Car,3.7,No,No,0,5.0,18.8
+TRIP-01019,Victoria Island,15,Sun,Car,3.7,No,No,0,4.74,12.7
+TRIP-01020,Victoria Island,21,Wed,Car,9.3,No,No,0,4.99,27.5
+TRIP-01021,Ajah,5,Tue,Car,5.9,No,No,0,4.54,19.8
+TRIP-01022,Ikorodu,18,Mon,Keke,7.4,Yes,No,0,4.36,83.1
+TRIP-01023,Ikorodu,14,Tue,Keke,16.2,No,No,0,4.41,68.2
+TRIP-01024,Oshodi,23,Mon,Car,18.9,No,Yes,2,4.62,63.7
+TRIP-01025,Lekki,22,Tue,Bike,5.3,No,No,0,4.83,13.7
+TRIP-01026,Ajah,10,Sat,Car,13.8,No,No,0,4.55,43.6
+TRIP-01027,Lekki,16,Sat,Car,3.5,No,No,0,4.12,16.2
+TRIP-01028,Ikeja,13,Sat,Car,5.5,No,No,0,4.62,22.2
+TRIP-01029,Ikorodu,15,Sat,Car,19.3,No,No,0,5.0,59.2
+TRIP-01030,Ajah,10,Wed,Car,6.9,No,No,0,4.56,34.0
+TRIP-01031,Yaba,5,Sat,Bike,21.6,No,No,1,4.59,73.7
+TRIP-01032,Oshodi,8,Thu,Car,7.3,No,No,0,4.41,49.2
+TRIP-01033,Victoria Island,7,Tue,Keke,1.6,No,No,0,4.68,21.1
+TRIP-01034,Victoria Island,21,Fri,Bike,5.3,No,No,1,4.42,20.8
+TRIP-01035,Lekki,6,Fri,Bike,19.6,No,No,0,4.52,63.9
+TRIP-01036,Yaba,14,Wed,Car,8.5,No,No,0,4.67,29.0
+TRIP-01037,Surulere,14,Fri,Car,19.9,Yes,No,2,4.72,87.6
+TRIP-01038,Ikeja,7,Wed,Car,9.3,No,No,0,4.21,57.8
+TRIP-01039,Ajah,11,Mon,Car,10.4,Yes,No,0,4.38,57.8
+TRIP-01040,Ikeja,14,Fri,Car,31.0,No,No,0,4.8,98.9
+TRIP-01041,Yaba,8,Tue,Car,3.6,Yes,No,0,4.99,31.5
+TRIP-01042,Ikorodu,20,Mon,Car,6.8,No,No,1,5.0,35.5
+TRIP-01043,Oshodi,8,Mon,Bike,2.5,Yes,No,2,4.35,33.7
+TRIP-01044,Ajah,14,Fri,Car,10.2,No,Yes,2,4.61,41.6
+TRIP-01045,Oshodi,23,Wed,Keke,10.2,No,No,0,4.52,42.2
+TRIP-01046,Oshodi,5,Sun,Car,3.9,No,No,1,4.45,17.7
+TRIP-01047,Yaba,9,Thu,Keke,10.6,No,No,0,4.7,74.1
+TRIP-01048,Ikeja,16,Tue,Keke,1.6,No,Yes,3,4.33,30.7
+TRIP-01049,Surulere,5,Sat,Keke,15.2,No,No,2,4.87,64.8
+TRIP-01050,Oshodi,8,Sun,Car,8.0,Yes,No,0,4.77,39.8
+TRIP-01051,Ajah,21,Sat,Car,3.9,No,No,0,5.0,18.7
+TRIP-01052,Lekki,16,Fri,Car,4.9,No,No,1,4.79,40.0
+TRIP-01053,Ikorodu,21,Wed,Car,11.2,No,No,0,4.58,41.3
+TRIP-01054,Surulere,9,Tue,Car,28.5,No,No,1,5.0,135.9
+TRIP-01055,Ikeja,19,Fri,Bike,6.6,No,No,0,4.28,28.9
+TRIP-01056,Surulere,20,Mon,Keke,25.8,No,No,2,4.8,125.8
+TRIP-01057,Ajah,15,Wed,Bike,1.2,No,No,0,4.93,16.2
+TRIP-01058,Victoria Island,18,Wed,Keke,6.4,No,No,0,4.67,58.5
+TRIP-01059,Ikeja,11,Sat,Car,2.8,No,No,0,4.32,16.0
+TRIP-01060,Lekki,10,Thu,Bike,20.3,No,No,1,4.78,69.3
+TRIP-01061,Surulere,20,Thu,Car,7.9,No,No,1,4.78,38.0
+TRIP-01062,Lekki,12,Sun,Bike,1.9,No,No,2,4.15,25.2
+TRIP-01063,Ikorodu,5,Sat,Bike,33.8,No,No,0,4.53,85.2
+TRIP-01064,Lekki,14,Fri,Car,6.1,No,No,0,4.53,32.7
+TRIP-01065,Lekki,17,Thu,Car,5.3,Yes,Yes,1,4.53,36.1
+TRIP-01066,Victoria Island,22,Wed,Bike,17.4,No,Yes,0,4.67,47.0
+TRIP-01067,Victoria Island,13,Thu,Car,6.0,No,No,1,4.24,30.0
+TRIP-01068,Oshodi,15,Thu,Car,8.3,No,No,0,4.37,34.2
+TRIP-01069,Oshodi,12,Fri,Car,5.3,No,No,0,4.33,19.2
+TRIP-01070,Ikeja,14,Fri,Bike,5.4,No,No,0,4.62,16.8
+TRIP-01071,Ikorodu,17,Tue,Car,4.2,No,No,2,4.69,42.8
+TRIP-01072,Ikeja,14,Thu,Car,17.7,No,No,2,4.34,61.9
+TRIP-01073,Surulere,21,Sun,Car,8.4,No,No,0,4.54,21.1
+TRIP-01074,Ajah,9,Tue,Car,3.4,Yes,No,2,4.99,35.5
+TRIP-01075,Oshodi,6,Tue,Car,14.0,No,No,3,4.7,77.7
+TRIP-01076,Victoria Island,11,Wed,Keke,4.7,No,No,1,4.55,31.6
+TRIP-01077,Ikorodu,18,Sun,Car,4.9,No,No,0,4.75,30.6
+TRIP-01078,Ikorodu,12,Fri,Bike,7.0,No,No,0,4.89,20.3
+TRIP-01079,Victoria Island,6,Wed,Car,16.2,Yes,No,0,4.53,72.8
+TRIP-01080,Lekki,20,Wed,Car,5.6,No,No,0,4.59,22.5
+TRIP-01081,Ikeja,5,Mon,Car,12.6,No,No,1,4.45,42.8
+TRIP-01082,Ikorodu,9,Mon,Car,23.9,No,No,3,4.41,124.3
+TRIP-01083,Oshodi,6,Tue,Keke,8.3,Yes,No,1,4.14,56.3
+TRIP-01084,Oshodi,8,Thu,Bike,9.8,No,No,0,4.56,41.2
+TRIP-01085,Ikeja,6,Wed,Car,5.2,No,No,0,4.43,18.7
+TRIP-01086,Ikeja,7,Tue,Bike,10.2,No,Yes,3,4.65,47.2
+TRIP-01087,Victoria Island,13,Wed,Car,13.8,No,No,1,4.22,42.5
+TRIP-01088,Ikorodu,18,Thu,Car,18.1,No,No,0,4.43,109.3
+TRIP-01089,Surulere,17,Sat,Bike,12.8,No,Yes,0,4.31,40.9
+TRIP-01090,Lekki,23,Fri,Bike,20.7,Yes,No,1,4.53,81.7
+TRIP-01091,Lekki,23,Thu,Keke,11.2,No,No,0,4.37,51.2
+TRIP-01092,Oshodi,22,Fri,Car,6.9,No,No,0,4.4,28.3
+TRIP-01093,Ajah,17,Sun,Bike,7.8,No,No,1,4.39,36.9
+TRIP-01094,Victoria Island,15,Sun,Car,11.2,No,No,2,4.67,53.1
+TRIP-01095,Surulere,15,Thu,Keke,2.7,No,No,0,4.54,16.8
+TRIP-01096,Lekki,5,Sun,Bike,9.1,No,No,0,4.26,27.7
+TRIP-01097,Ikeja,12,Tue,Car,1.3,No,No,1,4.63,9.6
+TRIP-01098,Lekki,9,Mon,Keke,27.5,No,No,1,4.44,184.6
+TRIP-01099,Ikeja,5,Sun,Bike,12.2,No,No,0,4.42,31.6
+TRIP-01100,Ikeja,9,Wed,Car,25.1,No,No,2,4.11,125.5
+TRIP-01101,Oshodi,19,Fri,Car,14.1,No,No,0,4.44,72.6
+TRIP-01102,Oshodi,9,Mon,Car,15.5,No,No,0,5.0,82.2
+TRIP-01103,Yaba,14,Thu,Bike,8.5,No,No,2,4.61,36.7
+TRIP-01104,Oshodi,19,Mon,Car,13.3,No,No,0,4.64,68.5
+TRIP-01105,Lekki,19,Sat,Car,6.3,No,No,0,4.74,27.3
+TRIP-01106,Surulere,9,Sat,Car,11.5,No,No,0,4.37,44.7
+TRIP-01107,Ikeja,15,Mon,Keke,27.1,No,No,1,4.44,121.6
+TRIP-01108,Ajah,22,Sun,Car,7.2,No,No,3,4.52,42.0
+TRIP-01109,Ikorodu,15,Thu,Car,21.3,No,No,0,4.7,73.6
+TRIP-01110,Lekki,6,Sat,Car,5.1,No,No,1,4.44,23.6
+TRIP-01111,Oshodi,21,Fri,Car,6.7,Yes,No,0,4.54,26.9
+TRIP-01112,Ajah,15,Mon,Car,8.1,No,No,1,4.18,34.6
+TRIP-01113,Surulere,11,Fri,Bike,7.2,Yes,No,0,4.56,26.5
+TRIP-01114,Yaba,19,Fri,Car,2.2,No,No,0,4.56,15.6
+TRIP-01115,Oshodi,8,Fri,Car,12.7,No,No,0,4.57,81.6
+TRIP-01116,Ikeja,11,Wed,Keke,13.1,No,No,0,4.29,58.7
+TRIP-01117,Lekki,8,Wed,Keke,3.5,Yes,No,0,4.66,42.4
+TRIP-01118,Yaba,19,Fri,Car,18.2,Yes,No,0,4.8,118.3
+TRIP-01119,Lekki,8,Sat,Car,13.2,Yes,No,0,4.61,62.6
+TRIP-01120,Lekki,23,Thu,Bike,7.8,No,No,0,4.85,31.8
+TRIP-01121,Yaba,11,Thu,Car,3.5,No,No,0,4.88,14.7
+TRIP-01122,Lekki,19,Sun,Bike,6.7,Yes,No,0,4.89,24.0
+TRIP-01123,Ikorodu,9,Mon,Bike,7.8,No,No,3,4.37,58.5
+TRIP-01124,Surulere,23,Wed,Car,14.1,No,No,0,4.83,44.6
+TRIP-01125,Victoria Island,18,Tue,Car,21.2,No,No,0,4.44,131.5
+TRIP-01126,Victoria Island,23,Mon,Keke,3.0,Yes,No,0,4.62,18.6
+TRIP-01127,Oshodi,13,Sat,Bike,11.1,No,No,0,4.64,30.9
+TRIP-01128,Ikeja,19,Thu,Car,1.6,No,No,3,4.5,37.1
+TRIP-01129,Ikeja,22,Thu,Keke,26.7,No,No,3,4.42,117.7
+TRIP-01130,Ajah,22,Wed,Keke,12.9,No,No,0,4.43,50.1
+TRIP-01131,Lekki,21,Wed,Car,16.3,No,Yes,0,4.73,46.4
+TRIP-01132,Ikorodu,11,Mon,Keke,19.0,No,No,0,4.84,73.3
+TRIP-01133,Oshodi,10,Sun,Car,5.0,No,No,1,4.84,22.6
+TRIP-01134,Surulere,10,Tue,Car,2.5,Yes,No,0,4.6,17.9
+TRIP-01135,Surulere,12,Thu,Car,3.8,No,No,0,4.33,13.9
+TRIP-01136,Ikorodu,21,Sat,Car,11.0,No,No,0,4.54,34.6
+TRIP-01137,Victoria Island,9,Wed,Bike,9.4,Yes,No,2,4.54,57.1
+TRIP-01138,Victoria Island,18,Wed,Car,15.0,No,No,0,4.52,96.7
+TRIP-01139,Ikeja,16,Wed,Bike,6.4,No,No,0,4.47,25.9
+TRIP-01140,Ikorodu,10,Wed,Bike,5.4,No,No,2,4.6,28.1
+TRIP-01141,Yaba,10,Tue,Keke,2.6,No,No,0,4.97,11.1
+TRIP-01142,Ajah,5,Thu,Car,9.9,No,No,0,4.69,28.2
+TRIP-01143,Yaba,16,Tue,Car,14.2,No,No,0,4.51,67.7
+TRIP-01144,Ikeja,5,Sun,Bike,17.2,No,No,0,4.46,46.0
+TRIP-01145,Ikorodu,12,Thu,Car,12.6,No,No,0,4.7,44.6
+TRIP-01146,Victoria Island,15,Sun,Bike,3.3,No,No,1,4.65,19.9
+TRIP-01147,Lekki,14,Tue,Car,18.0,Yes,Yes,0,4.29,69.1
+TRIP-01148,Ajah,7,Fri,Keke,12.8,No,No,0,4.5,88.3
+TRIP-01149,Lekki,9,Mon,Car,8.0,No,No,1,4.46,52.2
+TRIP-01150,Ajah,11,Sun,Bike,21.8,No,No,0,4.76,63.1
+TRIP-01151,Ajah,11,Thu,Car,6.9,No,No,0,4.72,22.8
+TRIP-01152,Oshodi,22,Thu,Car,8.5,No,No,0,4.98,31.1
+TRIP-01153,Surulere,18,Sun,Bike,8.0,Yes,No,3,4.83,48.0
+TRIP-01154,Ajah,19,Tue,Car,6.4,No,No,0,4.32,33.0
+TRIP-01155,Ikorodu,11,Fri,Keke,6.8,Yes,No,0,4.69,44.2
+TRIP-01156,Yaba,15,Mon,Car,15.1,No,No,0,4.32,54.8
+TRIP-01157,Surulere,10,Sat,Car,11.9,No,No,0,4.51,34.5
+TRIP-01158,Victoria Island,9,Thu,Car,1.7,Yes,No,0,3.93,18.2
+TRIP-01159,Ikeja,15,Thu,Keke,19.7,No,No,1,4.3,94.0
+TRIP-01160,Oshodi,21,Fri,Bike,5.9,No,No,0,4.86,25.7
+TRIP-01161,Yaba,5,Sat,Car,4.4,No,No,1,4.93,20.1
+TRIP-01162,Oshodi,5,Sun,Car,2.0,No,No,0,4.97,10.0
+TRIP-01163,Yaba,5,Tue,Car,1.5,No,No,0,4.83,7.3
+TRIP-01164,Ikorodu,13,Wed,Car,4.0,Yes,No,0,4.76,22.6
+TRIP-01165,Victoria Island,5,Fri,Car,11.4,Yes,No,0,3.9,45.8
+TRIP-01166,Yaba,20,Sat,Keke,4.4,No,No,0,4.66,23.6
+TRIP-01167,Yaba,16,Tue,Car,3.1,No,No,1,4.28,21.4
+TRIP-01168,Surulere,6,Fri,Car,10.9,No,No,1,4.58,39.9
+TRIP-01169,Surulere,22,Thu,Keke,1.5,No,No,0,4.82,9.7
+TRIP-01170,Yaba,20,Sat,Car,20.8,Yes,No,0,4.96,83.6
+TRIP-01171,Ajah,5,Tue,Car,7.3,No,No,0,4.58,24.1
+TRIP-01172,Ikeja,6,Thu,Keke,5.2,No,No,0,4.78,28.9
+TRIP-01173,Ajah,20,Tue,Car,3.0,No,No,1,4.75,23.2
+TRIP-01174,Lekki,10,Fri,Car,2.3,No,No,1,4.55,13.9
+TRIP-01175,Ikorodu,12,Fri,Keke,11.5,Yes,No,1,4.9,60.2
+TRIP-01176,Ikorodu,18,Wed,Car,8.1,No,No,0,4.85,51.8
+TRIP-01177,Ikeja,13,Thu,Car,10.4,Yes,No,0,4.18,39.8
+TRIP-01178,Ikeja,21,Sun,Car,16.5,No,No,3,4.57,62.0
+TRIP-01179,Lekki,21,Sun,Car,10.7,No,No,0,4.4,37.5
+TRIP-01180,Surulere,20,Thu,Bike,13.9,No,No,0,4.47,41.0
+TRIP-01181,Oshodi,5,Wed,Car,16.8,No,No,0,4.14,46.0
+TRIP-01182,Ikeja,20,Mon,Car,11.8,No,No,3,4.73,57.4
+TRIP-01183,Ikorodu,23,Thu,Bike,19.8,No,No,0,4.81,51.8
+TRIP-01184,Lekki,7,Thu,Keke,4.2,Yes,No,1,4.87,45.1
+TRIP-01185,Victoria Island,15,Mon,Bike,2.5,No,No,0,4.3,14.3
+TRIP-01186,Ikeja,17,Mon,Car,1.4,No,No,0,5.0,14.5
+TRIP-01187,Oshodi,20,Wed,Car,19.7,No,No,2,4.63,80.6
+TRIP-01188,Yaba,14,Mon,Car,1.6,No,No,2,4.59,17.6
+TRIP-01189,Yaba,17,Wed,Bike,13.3,Yes,No,0,4.62,64.8
+TRIP-01190,Oshodi,10,Fri,Car,27.4,No,No,1,4.85,110.0
+TRIP-01191,Lekki,21,Tue,Car,18.5,Yes,No,0,4.36,77.1
+TRIP-01192,Surulere,21,Tue,Keke,13.9,Yes,No,0,4.46,76.6
+TRIP-01193,Surulere,13,Fri,Keke,20.4,Yes,No,2,4.57,104.5
+TRIP-01194,Ikorodu,12,Sat,Keke,4.6,No,No,0,4.34,29.1
+TRIP-01195,Yaba,8,Wed,Keke,8.9,Yes,No,0,4.96,88.5
+TRIP-01196,Surulere,13,Tue,Keke,8.6,No,Yes,1,4.52,42.7
+TRIP-01197,Ikeja,13,Sat,Car,5.2,Yes,No,1,4.33,27.7
+TRIP-01198,Victoria Island,13,Wed,Car,1.9,No,No,2,4.51,23.5
+TRIP-01199,Surulere,19,Sat,Keke,1.4,Yes,No,1,4.68,15.0
+TRIP-01200,Ikeja,19,Fri,Car,10.5,No,No,0,4.92,51.7
+TRIP-01201,Surulere,21,Thu,Car,18.0,No,Yes,0,4.35,51.8
+TRIP-01202,Surulere,16,Fri,Car,6.0,No,No,0,5.0,31.7
+TRIP-01203,Lekki,17,Sat,Car,5.2,No,No,1,4.52,33.7
+TRIP-01204,Ajah,20,Sat,Keke,15.1,No,No,0,4.42,63.3
+TRIP-01205,Lekki,15,Mon,Car,1.7,No,No,1,4.54,17.3
+TRIP-01206,Ajah,20,Wed,Keke,8.7,No,No,0,4.82,45.2
+TRIP-01207,Victoria Island,21,Thu,Car,7.6,No,No,3,4.63,47.3
+TRIP-01208,Surulere,9,Tue,Keke,6.6,No,No,1,4.74,52.2
+TRIP-01209,Ajah,17,Mon,Car,1.8,No,No,0,4.59,19.8
+TRIP-01210,Lekki,10,Thu,Car,12.0,No,No,0,4.92,41.6
+TRIP-01211,Surulere,21,Wed,Car,5.0,No,No,0,4.94,20.1
+TRIP-01212,Victoria Island,5,Mon,Car,10.8,No,No,0,4.96,34.5
+TRIP-01213,Oshodi,12,Sat,Bike,9.4,No,No,0,4.95,31.9
+TRIP-01214,Yaba,23,Sun,Car,28.9,No,No,1,4.72,83.7
+TRIP-01215,Surulere,16,Mon,Bike,5.3,No,No,0,4.46,25.0
+TRIP-01216,Yaba,6,Thu,Keke,8.3,No,No,0,4.25,40.1
+TRIP-01217,Ajah,19,Sat,Bike,11.9,No,No,3,4.22,55.0
+TRIP-01218,Victoria Island,16,Fri,Car,9.8,No,No,0,4.4,58.1
+TRIP-01219,Oshodi,5,Tue,Car,18.4,No,No,0,4.19,53.6
+TRIP-01220,Lekki,6,Sun,Bike,2.8,Yes,No,1,4.76,18.0
+TRIP-01221,Ikeja,11,Mon,Car,14.4,No,No,0,4.84,51.1
+TRIP-01222,Surulere,21,Sun,Car,7.3,No,No,0,5.0,25.7
+TRIP-01223,Lekki,14,Sat,Car,6.0,No,No,0,4.72,23.5
+TRIP-01224,Oshodi,12,Tue,Bike,5.6,No,No,1,4.8,21.8
+TRIP-01225,Ikeja,17,Thu,Car,7.6,No,No,0,4.44,51.9
+TRIP-01226,Ajah,23,Sun,Car,3.4,Yes,No,2,4.78,23.3
+TRIP-01227,Ajah,17,Mon,Car,4.4,No,No,0,4.47,30.7
+TRIP-01228,Oshodi,20,Thu,Car,6.4,No,No,1,5.0,36.6
+TRIP-01229,Victoria Island,17,Sat,Bike,10.8,Yes,No,0,4.14,45.7
+TRIP-01230,Yaba,14,Sat,Car,5.4,Yes,No,0,4.64,23.5
+TRIP-01231,Surulere,17,Fri,Car,18.7,No,No,0,4.74,116.5
+TRIP-01232,Lekki,5,Sun,Keke,18.4,Yes,No,0,4.53,85.3
+TRIP-01233,Ajah,16,Fri,Keke,3.3,No,No,0,4.87,33.5
+TRIP-01234,Ikorodu,16,Thu,Bike,12.0,No,No,0,4.75,44.8
+TRIP-01235,Surulere,8,Sun,Car,5.1,No,No,0,3.93,25.1
+TRIP-01236,Surulere,16,Tue,Car,8.5,No,No,0,5.0,39.4
+TRIP-01237,Lekki,14,Thu,Car,12.6,Yes,No,2,4.86,62.7
+TRIP-01238,Lekki,13,Fri,Car,0.9,Yes,No,0,4.46,5.6
+TRIP-01239,Ajah,12,Tue,Car,3.5,No,Yes,0,4.53,14.2
+TRIP-01240,Ikeja,16,Wed,Car,4.6,Yes,No,1,4.31,39.0
+TRIP-01241,Lekki,10,Tue,Car,22.8,No,No,0,4.53,76.7
+TRIP-01242,Surulere,6,Tue,Car,2.4,No,No,0,4.46,13.3
+TRIP-01243,Oshodi,6,Thu,Keke,4.0,No,No,2,4.33,30.3
+TRIP-01244,Oshodi,19,Sat,Car,5.7,No,No,2,4.98,38.1
+TRIP-01245,Surulere,16,Tue,Bike,2.0,No,No,0,4.42,11.5
+TRIP-01246,Ajah,20,Wed,Car,8.3,No,No,0,4.6,32.6
+TRIP-01247,Ikeja,20,Mon,Car,9.0,Yes,No,0,4.28,41.3
+TRIP-01248,Lekki,8,Wed,Keke,14.9,No,No,0,4.74,120.3
+TRIP-01249,Ikorodu,19,Sat,Bike,11.2,No,No,0,4.66,38.5
+TRIP-01250,Ajah,17,Thu,Car,5.6,No,Yes,0,4.96,25.5
+TRIP-01251,Lekki,7,Sat,Car,11.3,No,No,0,4.72,42.1
+TRIP-01252,Ikeja,10,Sun,Bike,7.4,No,No,0,5.0,23.5
+TRIP-01253,Victoria Island,8,Thu,Bike,5.9,No,No,0,4.24,23.2
+TRIP-01254,Surulere,22,Wed,Keke,9.5,No,No,0,4.75,32.4
+TRIP-01255,Ikeja,12,Tue,Car,10.2,Yes,No,1,4.75,45.9
+TRIP-01256,Yaba,11,Fri,Car,12.1,No,No,1,4.15,45.7
+TRIP-01257,Victoria Island,7,Mon,Keke,3.1,No,No,0,4.82,20.6
+TRIP-01258,Yaba,15,Mon,Car,1.2,No,No,0,4.31,7.7
+TRIP-01259,Surulere,9,Wed,Car,16.6,Yes,No,0,4.54,105.7
+TRIP-01260,Surulere,10,Tue,Car,9.4,No,No,2,4.61,41.9
+TRIP-01261,Surulere,21,Mon,Car,10.7,No,No,0,4.93,31.5
+TRIP-01262,Ikorodu,15,Tue,Car,13.4,No,Yes,0,4.29,42.2
+TRIP-01263,Ikeja,13,Wed,Bike,25.2,Yes,No,0,4.77,92.5
+TRIP-01264,Victoria Island,7,Sat,Car,2.2,No,No,1,4.62,16.2
+TRIP-01265,Ajah,16,Sun,Car,4.6,No,No,1,4.96,28.2
+TRIP-01266,Surulere,10,Sat,Bike,2.6,No,No,0,4.33,9.5
+TRIP-01267,Lekki,10,Wed,Keke,13.0,Yes,No,0,4.1,85.5
+TRIP-01268,Yaba,19,Thu,Car,21.6,No,No,0,4.18,103.9
+TRIP-01269,Ajah,6,Sun,Car,5.9,No,No,0,4.93,22.9
+TRIP-01270,Ikorodu,13,Sun,Car,4.3,No,No,0,4.59,14.4
+TRIP-01271,Ikeja,18,Mon,Car,5.9,No,No,1,4.71,45.9
+TRIP-01272,Surulere,21,Sun,Car,23.5,No,No,1,4.81,76.3
+TRIP-01273,Victoria Island,19,Sun,Car,4.8,Yes,No,1,4.84,30.7
+TRIP-01274,Ajah,8,Sat,Car,17.0,No,No,1,4.92,64.7
+TRIP-01275,Yaba,13,Wed,Bike,7.3,No,No,2,4.71,30.9
+TRIP-01276,Surulere,8,Wed,Bike,6.7,No,No,0,4.39,20.7
+TRIP-01277,Oshodi,5,Thu,Car,16.8,No,Yes,0,4.41,45.3
+TRIP-01278,Ajah,10,Fri,Car,6.1,No,No,1,4.9,26.6
+TRIP-01279,Surulere,5,Tue,Car,12.4,No,No,0,4.52,35.9
+TRIP-01280,Surulere,8,Thu,Bike,2.8,No,No,1,4.33,23.8
+TRIP-01281,Lekki,5,Wed,Keke,20.5,No,No,0,4.44,83.9
+TRIP-01282,Ajah,16,Mon,Car,23.9,No,No,0,4.58,118.3
+TRIP-01283,Victoria Island,12,Thu,Keke,4.7,No,No,0,4.46,24.1
+TRIP-01284,Surulere,21,Wed,Keke,8.7,No,No,0,4.72,33.1
+TRIP-01285,Oshodi,23,Sat,Car,11.2,No,No,1,4.26,38.8
+TRIP-01286,Victoria Island,7,Mon,Bike,15.2,No,Yes,0,4.82,43.8
+TRIP-01287,Yaba,8,Tue,Bike,5.2,Yes,No,1,4.57,38.9
+TRIP-01288,Surulere,17,Wed,Car,3.1,No,No,1,4.04,29.8
+TRIP-01289,Lekki,10,Wed,Keke,8.6,No,No,0,4.58,43.0
+TRIP-01290,Oshodi,8,Tue,Keke,6.4,No,No,0,4.68,56.5
+TRIP-01291,Oshodi,13,Wed,Keke,3.8,Yes,No,0,4.35,21.4
+TRIP-01292,Yaba,20,Thu,Keke,1.3,No,No,0,4.48,9.9
+TRIP-01293,Surulere,6,Sun,Car,17.0,Yes,No,3,4.5,81.2
+TRIP-01294,Ajah,7,Fri,Car,7.9,No,No,2,4.47,51.3
+TRIP-01295,Oshodi,18,Sun,Car,4.3,No,No,2,4.29,38.1
+TRIP-01296,Ikeja,15,Tue,Keke,8.7,No,No,2,5.0,52.0
+TRIP-01297,Lekki,12,Sun,Car,1.5,No,No,0,4.56,13.4
+TRIP-01298,Lekki,19,Fri,Car,18.1,No,No,0,4.62,93.4
+TRIP-01299,Surulere,11,Fri,Keke,29.4,No,No,0,4.45,110.0
+TRIP-01300,Ajah,15,Tue,Keke,11.2,No,No,0,4.83,54.6
+TRIP-01301,Ikorodu,17,Thu,Car,21.9,Yes,No,1,4.7,173.3
+TRIP-01302,Surulere,9,Sat,Bike,1.6,No,No,0,4.22,11.7
+TRIP-01303,Yaba,12,Sun,Keke,5.5,No,No,0,4.89,20.9
+TRIP-01304,Ajah,19,Thu,Car,10.7,No,No,0,4.67,51.5
+TRIP-01305,Yaba,11,Fri,Car,7.3,Yes,No,0,4.68,31.3
+TRIP-01306,Oshodi,20,Wed,Car,17.4,Yes,No,0,4.53,87.9
+TRIP-01307,Lekki,18,Wed,Car,2.3,No,Yes,0,4.33,20.4
+TRIP-01308,Victoria Island,13,Sun,Car,5.1,No,No,2,4.75,30.8
+TRIP-01309,Lekki,9,Sun,Car,17.6,No,No,1,4.11,65.1
+TRIP-01310,Surulere,19,Wed,Keke,10.4,Yes,No,1,4.79,89.7
+TRIP-01311,Ikeja,20,Mon,Keke,32.6,No,Yes,3,4.6,140.5
+TRIP-01312,Victoria Island,13,Sat,Car,7.4,Yes,No,0,4.41,31.7
+TRIP-01313,Ajah,18,Sun,Bike,3.9,No,No,0,4.5,18.1
+TRIP-01314,Yaba,20,Wed,Car,2.9,Yes,No,2,4.49,32.7
+TRIP-01315,Ikeja,21,Tue,Car,14.0,No,No,0,4.47,45.7
+TRIP-01316,Ajah,18,Sat,Bike,24.9,No,No,1,4.69,74.3
+TRIP-01317,Lekki,14,Mon,Car,18.4,Yes,No,0,4.31,80.0
+TRIP-01318,Ikorodu,11,Fri,Keke,8.9,Yes,No,0,4.11,52.9
+TRIP-01319,Lekki,12,Tue,Car,11.5,No,No,1,4.68,37.8
+TRIP-01320,Ikorodu,15,Sat,Car,4.1,No,No,0,4.96,28.5
+TRIP-01321,Yaba,23,Thu,Car,8.0,No,No,0,4.2,22.4
+TRIP-01322,Oshodi,7,Sat,Car,15.1,No,No,1,4.83,57.5
+TRIP-01323,Victoria Island,9,Mon,Keke,6.5,No,No,0,4.51,47.1
+TRIP-01324,Victoria Island,13,Thu,Keke,7.0,No,Yes,1,4.67,37.6
+TRIP-01325,Surulere,13,Tue,Bike,45.0,No,No,0,4.45,108.2
+TRIP-01326,Lekki,5,Fri,Keke,11.9,No,No,0,4.78,48.1
+TRIP-01327,Ikorodu,13,Fri,Car,1.8,No,No,1,4.1,14.6
+TRIP-01328,Yaba,11,Mon,Keke,10.4,Yes,No,0,4.77,48.2
+TRIP-01329,Ikeja,6,Sun,Keke,4.6,No,No,1,4.44,30.9
+TRIP-01330,Ikeja,20,Sun,Car,12.2,Yes,No,0,4.48,55.4
+TRIP-01331,Yaba,7,Sun,Car,9.6,Yes,Yes,0,4.68,48.8
+TRIP-01332,Ikorodu,11,Fri,Car,17.1,Yes,No,0,4.32,60.0
+TRIP-01333,Ikorodu,5,Wed,Car,7.5,No,No,1,4.6,31.3
+TRIP-01334,Yaba,8,Fri,Bike,15.3,No,Yes,2,4.48,54.7
+TRIP-01335,Ajah,23,Sun,Car,12.8,No,No,0,4.49,34.9
+TRIP-01336,Ikeja,10,Thu,Car,2.1,No,No,1,4.21,23.5
+TRIP-01337,Ikeja,14,Fri,Car,19.8,No,No,0,4.69,61.4
+TRIP-01338,Oshodi,12,Fri,Car,9.1,No,No,0,4.3,24.7
+TRIP-01339,Ikeja,8,Tue,Bike,2.8,No,Yes,1,4.42,23.9
+TRIP-01340,Victoria Island,6,Thu,Car,11.8,No,No,1,4.81,50.3
+TRIP-01341,Yaba,14,Fri,Car,17.6,No,No,1,4.54,66.2
+TRIP-01342,Yaba,16,Fri,Car,9.3,No,No,0,4.73,49.3
+TRIP-01343,Oshodi,21,Tue,Car,14.3,No,No,1,4.69,47.6
+TRIP-01344,Ikorodu,18,Sat,Car,5.1,No,No,1,4.72,24.9
+TRIP-01345,Ikeja,16,Fri,Keke,10.4,No,No,1,4.39,69.3
+TRIP-01346,Ikeja,21,Wed,Car,7.4,No,No,2,4.53,32.7
+TRIP-01347,Yaba,23,Thu,Car,1.6,Yes,No,0,4.94,11.5
+TRIP-01348,Ikeja,8,Fri,Car,4.6,No,No,0,4.25,31.7
+TRIP-01349,Lekki,20,Wed,Car,15.1,No,No,0,4.27,57.7
+TRIP-01350,Victoria Island,9,Tue,Car,14.5,Yes,No,1,4.47,99.5
+TRIP-01351,Lekki,8,Wed,Bike,12.4,Yes,No,0,4.33,62.5
+TRIP-01352,Yaba,12,Thu,Keke,7.8,No,No,2,4.55,41.9
+TRIP-01353,Lekki,12,Mon,Car,3.3,No,No,1,3.99,31.2
+TRIP-01354,Victoria Island,16,Sat,Bike,5.4,Yes,Yes,1,4.66,37.1
+TRIP-01355,Surulere,8,Tue,Keke,7.0,Yes,No,0,4.57,72.5
+TRIP-01356,Ikorodu,6,Thu,Keke,7.0,No,No,0,4.18,35.0
+TRIP-01357,Victoria Island,13,Fri,Car,2.6,No,No,0,4.21,14.7
+TRIP-01358,Surulere,14,Mon,Car,7.5,No,No,2,4.92,39.9
+TRIP-01359,Yaba,21,Thu,Bike,1.6,No,No,2,4.48,16.1
+TRIP-01360,Oshodi,7,Sun,Bike,15.8,No,No,3,4.48,63.8
+TRIP-01361,Ikeja,19,Sun,Keke,1.8,No,No,0,4.49,17.2
+TRIP-01362,Ikorodu,20,Sat,Car,2.4,No,No,0,4.11,7.4
+TRIP-01363,Surulere,11,Tue,Car,8.2,No,No,0,4.56,29.2
+TRIP-01364,Ikeja,20,Thu,Car,24.0,No,No,0,4.49,86.4
+TRIP-01365,Oshodi,5,Tue,Car,7.4,Yes,No,0,4.76,35.2
+TRIP-01366,Lekki,16,Fri,Bike,15.5,No,No,0,4.51,55.1
+TRIP-01367,Yaba,11,Sat,Car,10.4,No,No,1,4.56,35.1
+TRIP-01368,Ajah,8,Tue,Car,11.3,No,No,0,4.34,69.1
+TRIP-01369,Surulere,23,Thu,Bike,10.3,Yes,No,0,5.0,41.3
+TRIP-01370,Lekki,6,Sat,Car,14.0,No,No,1,4.72,55.7
+TRIP-01371,Yaba,5,Sun,Car,7.0,No,No,1,4.44,24.5
+TRIP-01372,Ajah,13,Mon,Car,4.8,No,No,0,4.73,14.5
+TRIP-01373,Lekki,7,Sat,Car,3.3,No,No,2,4.68,24.8
+TRIP-01374,Ikeja,11,Sat,Bike,20.2,Yes,No,0,4.58,69.2
+TRIP-01375,Ikorodu,11,Tue,Keke,13.0,No,No,2,4.42,55.2
+TRIP-01376,Surulere,5,Tue,Bike,9.8,No,No,1,4.63,30.9
+TRIP-01377,Ikorodu,8,Sat,Car,30.6,Yes,No,0,4.75,137.1
+TRIP-01378,Ikorodu,11,Thu,Car,10.8,Yes,No,0,4.31,42.5
+TRIP-01379,Victoria Island,23,Wed,Keke,15.5,No,No,0,4.53,57.3
+TRIP-01380,Yaba,11,Sun,Car,15.0,No,No,0,4.94,42.8
+TRIP-01381,Oshodi,18,Tue,Car,8.4,No,No,0,4.66,57.8
+TRIP-01382,Victoria Island,13,Sun,Bike,10.9,No,No,1,4.47,47.8
+TRIP-01383,Surulere,11,Fri,Bike,3.5,Yes,No,0,4.48,19.4
+TRIP-01384,Ikorodu,15,Sun,Keke,14.3,No,No,0,5.0,57.2
+TRIP-01385,Oshodi,13,Sat,Car,7.9,Yes,No,1,5.0,37.8
+TRIP-01386,Yaba,12,Sun,Car,9.6,No,No,1,3.96,34.2
+TRIP-01387,Surulere,15,Thu,Bike,13.0,No,No,1,4.31,46.9
+TRIP-01388,Victoria Island,8,Thu,Bike,3.9,No,No,0,4.93,15.3
+TRIP-01389,Ajah,13,Mon,Car,12.3,No,No,0,4.96,35.9
+TRIP-01390,Lekki,19,Thu,Car,6.6,No,No,0,4.07,34.9
+TRIP-01391,Yaba,23,Mon,Car,12.9,No,No,0,4.7,37.4
+TRIP-01392,Lekki,5,Mon,Car,5.4,No,No,0,4.64,34.2
+TRIP-01393,Ikeja,8,Sat,Car,10.1,No,No,2,4.75,61.1
+TRIP-01394,Yaba,12,Thu,Car,10.3,No,No,0,4.72,32.8
+TRIP-01395,Yaba,14,Thu,Car,4.0,No,No,1,4.4,18.0
+TRIP-01396,Ikeja,7,Fri,Bike,16.5,No,No,2,4.3,64.4
+TRIP-01397,Surulere,16,Tue,Car,3.3,No,No,0,4.48,24.7
+TRIP-01398,Yaba,18,Fri,Bike,4.9,No,No,3,4.77,35.6
+TRIP-01399,Oshodi,7,Sun,Keke,12.8,No,No,0,4.87,61.7
+TRIP-01400,Surulere,20,Sun,Keke,13.7,No,Yes,1,4.52,61.1
+TRIP-01401,Ikeja,19,Fri,Bike,2.6,No,No,0,4.42,9.2
+TRIP-01402,Yaba,16,Sat,Keke,2.1,No,No,0,4.29,12.5
+TRIP-01403,Yaba,6,Fri,Car,6.9,Yes,No,3,4.98,47.2
+TRIP-01404,Ajah,7,Wed,Keke,9.0,Yes,No,2,4.81,90.9
+TRIP-01405,Ikorodu,18,Fri,Car,15.2,No,No,0,4.42,88.9
+TRIP-01406,Oshodi,8,Sun,Car,9.6,No,No,0,4.51,38.3
+TRIP-01407,Victoria Island,13,Mon,Car,13.4,No,No,0,4.61,39.5
+TRIP-01408,Ikeja,21,Sat,Car,4.0,No,No,1,4.29,20.8
+TRIP-01409,Surulere,13,Sun,Car,8.2,No,No,2,4.12,34.2
+TRIP-01410,Yaba,23,Fri,Car,3.7,No,No,3,4.74,27.8
+TRIP-01411,Lekki,6,Tue,Car,22.1,No,No,2,4.32,90.0
+TRIP-01412,Ikeja,16,Mon,Car,8.9,No,Yes,1,5.0,33.6
+TRIP-01413,Yaba,16,Mon,Car,2.4,Yes,No,0,4.52,28.4
+TRIP-01414,Oshodi,5,Wed,Bike,4.1,No,No,0,4.59,18.5
+TRIP-01415,Ajah,7,Tue,Car,2.7,No,No,2,4.81,27.7
+TRIP-01416,Ikeja,22,Fri,Bike,8.7,No,No,0,4.71,37.3
+TRIP-01417,Victoria Island,11,Tue,Car,3.1,No,No,0,4.41,17.4
+TRIP-01418,Oshodi,17,Mon,Bike,7.2,Yes,No,2,4.76,49.4
+TRIP-01419,Ikeja,8,Mon,Bike,4.7,Yes,No,0,4.42,35.7
+TRIP-01420,Oshodi,20,Sat,Keke,8.5,No,No,0,5.0,43.3
+TRIP-01421,Ajah,5,Fri,Car,0.8,No,No,0,4.86,9.9
+TRIP-01422,Victoria Island,19,Sun,Keke,9.1,No,No,1,4.77,50.8
+TRIP-01423,Oshodi,20,Sat,Bike,1.7,No,No,0,4.85,11.1
+TRIP-01424,Ikorodu,16,Fri,Bike,10.5,No,No,1,4.3,44.8
+TRIP-01425,Ajah,23,Sun,Car,8.9,No,No,1,4.87,45.9
+TRIP-01426,Lekki,22,Tue,Keke,4.9,No,No,0,4.76,21.7
+TRIP-01427,Ikorodu,22,Thu,Car,1.8,No,No,1,4.58,11.3
+TRIP-01428,Ikorodu,23,Tue,Car,6.3,No,No,1,5.0,26.5
+TRIP-01429,Ikeja,22,Wed,Bike,10.0,No,No,1,4.46,32.9
+TRIP-01430,Oshodi,21,Tue,Car,8.1,No,No,2,4.59,38.2
+TRIP-01431,Surulere,18,Mon,Keke,6.3,No,No,0,4.88,56.0
+TRIP-01432,Ajah,19,Sun,Keke,9.4,Yes,No,0,4.67,61.4
+TRIP-01433,Surulere,23,Mon,Car,15.2,Yes,No,2,4.47,69.8
+TRIP-01434,Victoria Island,16,Fri,Bike,2.2,Yes,No,1,4.53,17.2
+TRIP-01435,Surulere,14,Thu,Car,5.2,No,No,0,4.94,18.0
+TRIP-01436,Victoria Island,11,Sat,Car,2.3,No,No,1,4.32,6.5
+TRIP-01437,Surulere,21,Mon,Car,9.4,No,No,0,4.81,35.5
+TRIP-01438,Oshodi,17,Wed,Car,3.8,Yes,No,0,4.47,40.9
+TRIP-01439,Oshodi,11,Wed,Keke,12.5,No,No,2,4.51,61.5
+TRIP-01440,Yaba,14,Thu,Car,2.6,No,No,1,4.54,19.8
+TRIP-01441,Ajah,6,Wed,Keke,14.3,No,No,2,4.63,86.6
+TRIP-01442,Victoria Island,5,Sun,Keke,2.9,Yes,Yes,0,4.19,17.2
+TRIP-01443,Yaba,16,Wed,Car,11.6,Yes,No,0,4.72,77.8
+TRIP-01444,Victoria Island,5,Mon,Car,13.2,No,No,0,4.47,41.8
+TRIP-01445,Oshodi,14,Sat,Keke,23.9,No,No,2,4.9,101.2
+TRIP-01446,Oshodi,13,Thu,Bike,7.7,No,No,0,4.67,27.3
+TRIP-01447,Yaba,22,Fri,Car,4.2,No,No,0,4.21,16.8
+TRIP-01448,Lekki,11,Thu,Car,7.0,Yes,No,0,4.7,31.2
+TRIP-01449,Yaba,13,Mon,Bike,8.7,No,No,0,4.45,28.3
+TRIP-01450,Ikeja,13,Wed,Keke,9.2,Yes,No,1,4.28,49.0
+TRIP-01451,Lekki,10,Wed,Car,4.8,No,No,3,4.56,34.0
+TRIP-01452,Lekki,17,Sun,Car,9.7,No,No,0,4.88,42.0
+TRIP-01453,Oshodi,23,Mon,Car,4.7,No,No,0,4.46,24.1
+TRIP-01454,Victoria Island,15,Sat,Car,8.0,No,No,0,4.95,28.1
+TRIP-01455,Ajah,17,Wed,Keke,3.1,No,No,0,4.55,40.4
+TRIP-01456,Lekki,5,Thu,Car,6.9,No,No,0,4.83,23.7
+TRIP-01457,Lekki,15,Thu,Bike,0.9,No,No,0,4.51,11.0
+TRIP-01458,Ikeja,13,Thu,Keke,7.6,No,No,0,4.91,28.4
+TRIP-01459,Lekki,17,Thu,Car,2.3,No,No,0,4.98,24.1
+TRIP-01460,Yaba,7,Tue,Keke,6.0,Yes,No,0,4.24,51.7
+TRIP-01461,Lekki,16,Mon,Car,6.5,No,No,0,4.89,38.5
+TRIP-01462,Surulere,7,Thu,Keke,12.7,No,No,2,4.65,90.4
+TRIP-01463,Ajah,22,Sat,Bike,25.0,No,No,0,4.63,61.2
+TRIP-01464,Surulere,20,Mon,Car,17.3,No,No,0,4.83,64.8
+TRIP-01465,Oshodi,7,Fri,Car,2.6,No,No,3,4.18,36.0
+TRIP-01466,Oshodi,17,Wed,Car,25.8,Yes,No,0,4.55,224.5
+TRIP-01467,Surulere,8,Wed,Car,12.1,No,No,0,4.89,68.2
+TRIP-01468,Ikorodu,14,Tue,Car,17.3,No,No,0,4.71,54.8
+TRIP-01469,Ikorodu,16,Thu,Keke,4.5,No,No,0,4.49,30.1
+TRIP-01470,Yaba,5,Wed,Car,1.2,No,No,0,4.84,9.2
+TRIP-01471,Oshodi,23,Sun,Car,3.3,No,No,0,4.6,14.7
+TRIP-01472,Ikeja,5,Tue,Car,6.9,Yes,No,0,5.0,31.3
+TRIP-01473,Yaba,17,Fri,Keke,14.1,Yes,No,0,5.0,149.2
+TRIP-01474,Surulere,14,Mon,Car,9.0,No,No,0,4.29,31.8
+TRIP-01475,Lekki,18,Fri,Car,4.1,No,Yes,0,4.77,18.5
+TRIP-01476,Surulere,21,Sat,Car,4.1,Yes,No,0,4.66,20.7
+TRIP-01477,Ikorodu,6,Mon,Car,18.6,No,No,0,4.7,65.5
+TRIP-01478,Lekki,7,Fri,Car,6.2,No,No,2,4.81,46.6
+TRIP-01479,Oshodi,15,Mon,Car,2.5,No,No,0,4.69,11.0
+TRIP-01480,Yaba,21,Fri,Bike,15.0,Yes,No,1,5.0,59.3
+TRIP-01481,Ikorodu,20,Fri,Car,18.7,No,No,2,4.66,74.5
+TRIP-01482,Oshodi,23,Thu,Car,7.3,No,No,0,4.47,22.3
+TRIP-01483,Lekki,13,Sat,Bike,12.1,Yes,Yes,0,4.68,42.2
+TRIP-01484,Ajah,6,Fri,Car,11.2,No,No,1,4.31,49.0
+TRIP-01485,Ikorodu,10,Sat,Car,9.6,Yes,No,1,4.76,46.9
+TRIP-01486,Yaba,7,Tue,Bike,20.5,No,No,0,4.08,67.2
+TRIP-01487,Yaba,14,Mon,Keke,4.8,No,No,0,4.76,32.1
+TRIP-01488,Surulere,18,Thu,Car,0.8,Yes,No,0,4.43,6.4
+TRIP-01489,Lekki,11,Thu,Car,9.7,No,No,0,4.59,33.2
+TRIP-01490,Victoria Island,16,Wed,Car,8.6,No,No,0,4.49,50.4
+TRIP-01491,Victoria Island,18,Sun,Car,2.7,Yes,No,1,4.55,20.1
+TRIP-01492,Ajah,21,Wed,Car,5.8,No,No,2,4.72,30.5
+TRIP-01493,Victoria Island,21,Sun,Bike,8.2,No,No,1,4.81,35.3
+TRIP-01494,Ikeja,16,Sat,Car,5.1,Yes,No,0,4.85,32.0
+TRIP-01495,Victoria Island,14,Sun,Keke,10.9,No,No,1,4.64,49.4
+TRIP-01496,Ikorodu,18,Wed,Car,12.2,No,No,0,4.39,72.8
+TRIP-01497,Surulere,22,Sun,Car,20.3,No,Yes,1,4.76,61.3
+TRIP-01498,Yaba,8,Wed,Car,12.9,No,Yes,0,5.0,52.2
+TRIP-01499,Oshodi,20,Fri,Keke,15.3,No,No,0,4.71,72.3
+TRIP-01500,Surulere,15,Thu,Car,38.4,No,No,1,4.57,138.0
+TRIP-01501,Surulere,19,Wed,Bike,17.2,No,No,2,4.47,70.4
+TRIP-01502,Victoria Island,12,Tue,Car,12.5,Yes,No,3,4.33,62.3
+TRIP-01503,Surulere,7,Fri,Car,5.9,No,No,0,4.95,27.3
+TRIP-01504,Yaba,14,Sat,Keke,8.2,No,No,0,4.66,31.2
+TRIP-01505,Oshodi,22,Tue,Bike,8.0,No,No,2,4.55,36.4
+TRIP-01506,Surulere,15,Tue,Car,28.9,No,No,1,4.81,108.0
+TRIP-01507,Yaba,20,Fri,Car,11.8,No,No,0,4.61,42.4
+TRIP-01508,Ikorodu,14,Tue,Car,15.3,No,No,1,4.47,51.0
+TRIP-01509,Yaba,7,Fri,Car,9.5,No,No,0,4.95,44.1
+TRIP-01510,Surulere,11,Tue,Car,7.1,No,No,0,4.66,28.0
+TRIP-01511,Yaba,10,Wed,Car,5.6,Yes,No,1,4.41,35.7
+TRIP-01512,Ajah,19,Thu,Keke,4.5,No,No,3,4.52,45.2
+TRIP-01513,Ikeja,22,Tue,Car,4.2,No,No,0,4.49,13.4
+TRIP-01514,Oshodi,21,Sat,Car,5.1,No,No,0,4.68,26.8
+TRIP-01515,Victoria Island,23,Sun,Bike,13.5,No,No,0,4.65,40.9
+TRIP-01516,Ikeja,12,Sun,Keke,10.9,No,No,0,4.35,35.1
+TRIP-01517,Ajah,19,Mon,Car,7.4,No,No,0,4.44,46.6
+TRIP-01518,Victoria Island,13,Mon,Car,1.1,No,No,1,4.58,14.3
+TRIP-01519,Ajah,15,Tue,Keke,1.7,Yes,No,0,4.29,17.0
+TRIP-01520,Ajah,23,Sat,Bike,17.3,No,No,0,4.44,47.9
+TRIP-01521,Ikeja,20,Thu,Car,16.5,No,Yes,2,4.29,63.4
+TRIP-01522,Ikeja,16,Sun,Car,15.7,No,No,0,4.39,59.3
+TRIP-01523,Ajah,20,Sun,Car,13.4,No,No,0,4.44,38.7
+TRIP-01524,Yaba,9,Mon,Car,15.0,No,No,0,4.43,70.2
+TRIP-01525,Oshodi,9,Sat,Bike,7.7,No,Yes,1,4.5,37.3
+TRIP-01526,Surulere,22,Sat,Bike,17.0,No,Yes,0,3.86,50.3
+TRIP-01527,Ajah,17,Sun,Car,9.7,No,No,0,4.72,39.9
+TRIP-01528,Ikeja,10,Thu,Car,14.3,No,No,1,5.0,54.0
+TRIP-01529,Oshodi,13,Thu,Car,7.5,Yes,No,0,4.34,33.1
+TRIP-01530,Victoria Island,7,Fri,Bike,5.4,No,No,0,4.56,16.4
+TRIP-01531,Ikeja,13,Sun,Car,2.3,No,No,0,4.34,11.5
+TRIP-01532,Lekki,5,Tue,Car,11.8,No,No,0,4.47,34.5
+TRIP-01533,Lekki,23,Thu,Car,3.4,No,No,0,4.28,17.7
+TRIP-01534,Yaba,12,Tue,Car,33.8,No,No,3,4.52,111.0
+TRIP-01535,Oshodi,22,Thu,Car,12.5,No,No,2,4.36,49.2
+TRIP-01536,Ajah,9,Sun,Car,7.2,No,No,1,4.28,33.3
+TRIP-01537,Yaba,9,Mon,Car,29.6,No,No,2,4.48,148.0
+TRIP-01538,Ikeja,10,Mon,Keke,5.8,No,No,0,4.87,38.1
+TRIP-01539,Oshodi,14,Tue,Car,19.1,No,No,1,4.53,54.9
+TRIP-01540,Victoria Island,11,Wed,Car,13.6,Yes,No,0,4.85,50.6
+TRIP-01541,Oshodi,8,Fri,Keke,6.4,No,No,0,4.95,57.0
+TRIP-01542,Oshodi,9,Wed,Bike,7.5,No,No,3,4.37,43.8
+TRIP-01543,Surulere,14,Sat,Keke,22.7,No,No,2,4.43,93.6
+TRIP-01544,Surulere,12,Sat,Car,9.2,No,No,1,5.0,30.8
+TRIP-01545,Victoria Island,21,Mon,Car,2.6,No,No,0,4.91,11.1
+TRIP-01546,Ikeja,22,Thu,Keke,27.6,No,No,1,4.74,103.2
+TRIP-01547,Surulere,11,Sun,Car,3.0,Yes,No,0,4.68,19.0
+TRIP-01548,Oshodi,20,Sun,Bike,21.2,No,No,1,4.67,66.5
+TRIP-01549,Lekki,11,Sun,Keke,3.2,No,Yes,1,4.83,18.7
+TRIP-01550,Ajah,16,Tue,Car,11.5,No,No,0,4.9,68.4
+TRIP-01551,Surulere,13,Sat,Keke,6.6,No,No,0,4.86,26.6
+TRIP-01552,Surulere,19,Wed,Bike,7.7,No,No,1,4.82,38.9
+TRIP-01553,Surulere,23,Sun,Car,8.5,No,No,0,4.25,25.5
+TRIP-01554,Ikeja,19,Tue,Car,4.1,No,No,3,5.0,41.2
+TRIP-01555,Ikeja,5,Sun,Car,4.4,No,No,0,4.17,23.5
+TRIP-01556,Ikorodu,16,Mon,Bike,12.7,No,No,0,4.84,46.7
+TRIP-01557,Lekki,11,Thu,Car,20.0,No,No,2,4.58,64.9
+TRIP-01558,Surulere,6,Thu,Keke,10.6,No,Yes,3,4.88,61.1
+TRIP-01559,Oshodi,13,Fri,Bike,7.1,No,No,2,4.62,32.8
+TRIP-01560,Victoria Island,7,Mon,Bike,4.7,No,No,1,4.37,23.9
+TRIP-01561,Ajah,7,Fri,Keke,10.3,No,No,0,4.86,70.6
+TRIP-01562,Yaba,11,Wed,Car,7.8,No,No,1,4.43,29.1
+TRIP-01563,Oshodi,22,Mon,Keke,16.9,No,No,2,4.59,76.7
+TRIP-01564,Ikorodu,17,Thu,Car,18.8,No,No,0,4.15,104.2
+TRIP-01565,Surulere,7,Fri,Car,16.2,No,No,0,5.0,73.7
+TRIP-01566,Ajah,9,Fri,Car,6.7,No,No,1,4.6,36.8
+TRIP-01567,Ikeja,7,Wed,Keke,6.1,No,No,0,4.67,40.4
+TRIP-01568,Yaba,9,Thu,Car,3.3,No,No,0,4.84,27.2
+TRIP-01569,Ikorodu,12,Mon,Car,14.3,No,No,0,4.49,39.4
+TRIP-01570,Lekki,5,Mon,Bike,11.5,No,No,1,4.67,39.9
+TRIP-01571,Oshodi,12,Thu,Bike,5.3,No,No,0,4.29,18.6
+TRIP-01572,Lekki,14,Thu,Bike,11.6,No,No,0,4.96,30.9
+TRIP-01573,Ikorodu,5,Tue,Car,20.5,No,Yes,1,4.48,61.0
+TRIP-01574,Surulere,8,Sat,Car,32.1,No,No,1,4.08,123.1
+TRIP-01575,Oshodi,16,Wed,Keke,12.5,No,No,0,4.57,84.3
+TRIP-01576,Ajah,14,Sun,Car,10.7,No,No,0,4.76,35.5
+TRIP-01577,Ikorodu,10,Wed,Bike,6.1,No,No,0,4.4,18.7
+TRIP-01578,Victoria Island,22,Tue,Car,7.9,No,No,0,4.98,24.3
+TRIP-01579,Ajah,17,Sat,Car,18.1,No,No,1,4.22,75.9
+TRIP-01580,Yaba,20,Fri,Car,3.5,No,No,0,4.34,15.2
+TRIP-01581,Lekki,7,Fri,Car,3.6,Yes,No,0,3.96,22.1
+TRIP-01582,Yaba,16,Fri,Keke,16.9,No,No,0,4.51,105.2
+TRIP-01583,Ajah,7,Sat,Car,3.5,Yes,Yes,0,4.66,22.5
+TRIP-01584,Surulere,8,Sun,Car,3.8,No,No,0,4.44,23.9
+TRIP-01585,Oshodi,21,Fri,Keke,14.7,No,No,0,4.32,58.8
+TRIP-01586,Ajah,7,Sat,Car,11.3,No,No,0,4.5,40.7
+TRIP-01587,Yaba,6,Mon,Car,13.3,No,No,1,4.49,57.9
+TRIP-01588,Lekki,17,Tue,Car,3.3,No,No,0,4.92,32.0
+TRIP-01589,Yaba,16,Fri,Bike,4.8,No,No,0,4.5,20.4
+TRIP-01590,Victoria Island,8,Mon,Keke,19.3,Yes,No,1,4.98,210.4
+TRIP-01591,Yaba,23,Mon,Keke,4.9,No,No,1,4.18,29.5
+TRIP-01592,Yaba,22,Wed,Bike,11.7,No,No,0,4.81,29.7
+TRIP-01593,Ikorodu,9,Fri,Bike,12.2,No,No,0,4.48,39.1
+TRIP-01594,Lekki,19,Tue,Car,3.1,No,No,1,4.55,26.4
+TRIP-01595,Ajah,14,Wed,Keke,7.2,No,No,0,4.75,30.9
+TRIP-01596,Surulere,6,Fri,Bike,18.6,Yes,No,0,4.57,65.7
+TRIP-01597,Oshodi,17,Sun,Car,2.3,No,No,0,4.68,12.2
+TRIP-01598,Ikorodu,6,Tue,Car,7.5,No,No,3,4.96,47.8
+TRIP-01599,Victoria Island,21,Tue,Bike,1.3,No,No,1,4.31,8.4
+TRIP-01600,Ajah,11,Sun,Bike,13.1,Yes,No,1,4.79,51.4
+TRIP-01601,Ikeja,5,Fri,Keke,6.0,No,No,3,4.82,40.6
+TRIP-01602,Ikeja,14,Thu,Car,23.0,No,No,0,4.91,64.2
+TRIP-01603,Surulere,9,Sun,Bike,10.8,Yes,No,1,4.94,43.2
+TRIP-01604,Ikeja,20,Sat,Keke,11.5,No,No,3,4.73,60.5
+TRIP-01605,Lekki,8,Fri,Keke,18.4,No,No,0,4.5,148.6
+TRIP-01606,Ikeja,8,Sat,Car,4.3,No,No,0,4.46,18.3
+TRIP-01607,Oshodi,8,Sun,Car,9.7,No,No,0,4.88,40.4
+TRIP-01608,Ajah,10,Thu,Car,7.1,No,No,0,4.06,34.5
+TRIP-01609,Ikorodu,14,Thu,Car,5.0,No,No,2,4.12,32.3
+TRIP-01610,Ikeja,15,Fri,Car,17.1,No,No,0,4.44,64.4
+TRIP-01611,Surulere,19,Thu,Keke,14.2,No,No,0,4.36,94.0
+TRIP-01612,Surulere,7,Thu,Keke,7.9,No,No,1,4.54,55.8
+TRIP-01613,Yaba,22,Fri,Bike,15.1,No,No,3,4.71,58.9
+TRIP-01614,Yaba,17,Sun,Keke,4.5,No,No,1,4.54,33.1
+TRIP-01615,Victoria Island,10,Thu,Car,2.8,No,No,0,4.43,14.6
+TRIP-01616,Yaba,17,Mon,Car,1.7,No,No,0,4.61,21.0
+TRIP-01617,Ikeja,14,Thu,Car,6.4,Yes,No,0,4.43,31.4
+TRIP-01618,Victoria Island,7,Sat,Keke,12.6,No,No,0,4.56,55.0
+TRIP-01619,Ikorodu,19,Tue,Bike,4.9,No,No,3,4.81,34.3
+TRIP-01620,Victoria Island,20,Sun,Car,4.4,No,No,1,4.96,25.0
+TRIP-01621,Ikorodu,5,Mon,Bike,30.8,Yes,No,1,4.49,109.8
+TRIP-01622,Surulere,5,Fri,Bike,4.9,No,No,0,4.9,19.8
+TRIP-01623,Ajah,7,Mon,Bike,29.0,Yes,No,0,4.15,124.1
+TRIP-01624,Oshodi,10,Tue,Car,12.6,No,No,1,4.42,49.9
+TRIP-01625,Surulere,12,Sun,Car,19.8,No,No,0,5.0,56.2
+TRIP-01626,Surulere,7,Sat,Car,28.5,No,No,0,4.95,100.8
+TRIP-01627,Victoria Island,15,Sun,Car,6.5,No,No,2,4.65,32.1
+TRIP-01628,Surulere,7,Thu,Car,13.1,No,No,0,4.67,68.5
+TRIP-01629,Lekki,15,Wed,Car,10.7,No,No,0,4.61,40.2
+TRIP-01630,Oshodi,7,Tue,Car,5.1,Yes,No,1,4.35,44.9
+TRIP-01631,Ikorodu,22,Wed,Car,15.7,No,No,1,4.14,50.0
+TRIP-01632,Lekki,18,Tue,Car,10.0,Yes,No,0,4.98,93.5
+TRIP-01633,Victoria Island,23,Mon,Bike,7.6,No,No,0,4.67,22.0
+TRIP-01634,Lekki,22,Mon,Car,6.5,No,No,0,4.93,29.6
+TRIP-01635,Ajah,18,Tue,Car,5.6,No,No,0,4.34,44.1
+TRIP-01636,Victoria Island,19,Tue,Car,4.7,No,Yes,2,4.51,28.0
+TRIP-01637,Lekki,20,Fri,Car,7.7,No,No,0,4.61,31.8
+TRIP-01638,Ikorodu,17,Thu,Car,22.0,No,No,1,4.39,132.5
+TRIP-01639,Oshodi,12,Thu,Car,2.5,Yes,No,1,4.56,20.8
+TRIP-01640,Lekki,8,Fri,Keke,9.2,No,No,0,4.51,72.3
+TRIP-01641,Victoria Island,19,Tue,Car,5.3,No,No,2,4.37,40.9
+TRIP-01642,Victoria Island,11,Sat,Keke,9.4,No,No,3,4.19,52.4
+TRIP-01643,Ikorodu,16,Wed,Car,6.4,No,No,2,4.84,45.9
+TRIP-01644,Ikorodu,13,Sun,Bike,5.8,No,No,0,4.51,22.6
+TRIP-01645,Ajah,15,Thu,Bike,1.9,Yes,No,0,4.62,12.2
+TRIP-01646,Ikeja,18,Wed,Keke,10.7,No,No,1,4.28,95.4
+TRIP-01647,Lekki,23,Wed,Car,7.6,No,No,0,4.64,22.7
+TRIP-01648,Oshodi,15,Sun,Car,7.0,No,No,0,4.85,42.1
+TRIP-01649,Victoria Island,9,Fri,Car,5.2,No,No,0,4.82,41.9
+TRIP-01650,Oshodi,20,Wed,Car,19.3,No,No,3,4.56,89.7
+TRIP-01651,Yaba,22,Mon,Bike,9.2,No,No,0,4.78,29.1
+TRIP-01652,Victoria Island,19,Mon,Car,6.5,No,No,1,4.58,46.7
+TRIP-01653,Ajah,22,Fri,Car,15.7,No,No,1,5.0,49.6
+TRIP-01654,Lekki,23,Fri,Bike,14.6,No,No,3,4.52,60.6
+TRIP-01655,Surulere,15,Tue,Car,17.1,No,No,2,4.74,65.0
+TRIP-01656,Lekki,10,Sun,Car,6.4,No,No,1,4.33,37.9
+TRIP-01657,Victoria Island,17,Fri,Bike,6.7,No,No,0,4.76,34.4
+TRIP-01658,Ikorodu,23,Thu,Bike,21.5,No,No,0,4.47,58.9
+TRIP-01659,Surulere,22,Mon,Keke,5.6,No,No,1,4.16,29.9
+TRIP-01660,Surulere,19,Thu,Car,4.3,Yes,No,0,4.49,31.7
+TRIP-01661,Surulere,11,Tue,Car,7.4,Yes,No,0,4.79,32.0
+TRIP-01662,Ikorodu,20,Mon,Car,5.7,No,No,0,4.89,22.4
+TRIP-01663,Lekki,5,Mon,Car,1.9,No,No,0,4.74,8.5
+TRIP-01664,Victoria Island,9,Sat,Keke,8.2,No,No,0,4.81,39.3
+TRIP-01665,Ajah,7,Thu,Bike,4.4,No,No,1,4.44,22.6
+TRIP-01666,Oshodi,18,Sun,Car,13.6,No,No,0,4.26,55.8
+TRIP-01667,Lekki,21,Tue,Bike,11.6,Yes,No,1,4.26,48.6
+TRIP-01668,Victoria Island,13,Sat,Car,0.8,No,No,1,4.54,26.5
+TRIP-01669,Ikeja,22,Mon,Keke,5.8,No,No,0,5.0,24.3
+TRIP-01670,Lekki,19,Wed,Car,5.5,No,No,1,4.5,37.8
+TRIP-01671,Ikorodu,18,Sat,Car,7.6,No,No,0,4.5,29.6
+TRIP-01672,Yaba,17,Sat,Keke,12.5,No,No,0,4.72,65.7
+TRIP-01673,Ajah,19,Mon,Car,6.4,No,No,1,4.65,40.6
+TRIP-01674,Ikorodu,21,Sun,Keke,7.0,No,No,1,4.14,33.2
+TRIP-01675,Ikeja,17,Wed,Car,9.6,No,No,0,4.22,62.5
+TRIP-01676,Oshodi,8,Thu,Car,7.6,No,No,1,4.48,54.2
+TRIP-01677,Ajah,13,Thu,Car,20.7,No,No,3,4.89,72.2
+TRIP-01678,Victoria Island,6,Sun,Car,6.1,No,No,3,4.76,33.6
+TRIP-01679,Surulere,14,Mon,Bike,18.3,No,No,2,4.72,58.7
+TRIP-01680,Surulere,5,Tue,Bike,4.0,No,No,1,4.23,19.3
+TRIP-01681,Surulere,11,Thu,Keke,15.1,No,No,1,4.68,64.0
+TRIP-01682,Victoria Island,20,Wed,Keke,9.3,No,No,3,4.29,64.3
+TRIP-01683,Oshodi,7,Sat,Car,4.8,No,No,0,4.08,24.1
+TRIP-01684,Surulere,8,Mon,Bike,12.7,No,No,1,5.0,56.5
+TRIP-01685,Oshodi,22,Sat,Car,45.0,No,No,0,4.38,118.8
+TRIP-01686,Yaba,14,Fri,Car,6.4,No,No,1,4.58,34.4
+TRIP-01687,Oshodi,22,Tue,Bike,23.6,No,No,0,4.21,65.5
+TRIP-01688,Victoria Island,11,Mon,Car,26.6,No,No,2,4.55,81.5
+TRIP-01689,Ajah,7,Sat,Car,18.6,No,No,1,5.0,70.8
+TRIP-01690,Lekki,19,Mon,Bike,14.4,No,No,0,4.26,49.1
+TRIP-01691,Ajah,21,Tue,Car,11.2,Yes,No,0,4.5,46.4
+TRIP-01692,Lekki,21,Sat,Keke,9.3,No,No,0,4.73,37.0
+TRIP-01693,Ajah,7,Wed,Car,21.5,No,No,0,4.77,101.2
+TRIP-01694,Ikorodu,10,Mon,Car,1.6,No,No,0,4.65,4.1
+TRIP-01695,Oshodi,20,Sat,Bike,18.8,Yes,No,0,4.46,68.1
+TRIP-01696,Ikorodu,13,Sat,Car,9.1,No,No,0,4.75,32.1
+TRIP-01697,Surulere,20,Fri,Keke,11.7,No,No,0,4.48,52.7
+TRIP-01698,Ikorodu,12,Thu,Car,15.2,No,No,0,4.7,41.5
+TRIP-01699,Ajah,16,Mon,Car,2.3,No,No,0,4.91,12.6
+TRIP-01700,Ikorodu,12,Mon,Keke,18.7,No,No,0,4.75,66.6
+TRIP-01701,Ikeja,9,Thu,Car,7.2,No,No,0,4.75,41.2
+TRIP-01702,Ikorodu,16,Fri,Car,1.8,No,No,0,4.62,17.3
+TRIP-01703,Surulere,23,Wed,Car,18.4,No,No,0,4.92,53.6
+TRIP-01704,Ikorodu,8,Mon,Keke,9.9,No,No,3,4.39,87.9
+TRIP-01705,Victoria Island,13,Mon,Car,10.2,Yes,No,1,4.52,49.7
+TRIP-01706,Ikorodu,13,Thu,Car,3.1,Yes,No,3,4.59,41.6
+TRIP-01707,Ikorodu,14,Wed,Car,4.4,No,No,0,4.44,17.9
+TRIP-01708,Yaba,7,Thu,Bike,24.6,No,Yes,0,4.98,67.1
+TRIP-01709,Oshodi,9,Mon,Keke,3.2,No,No,0,3.89,30.5
+TRIP-01710,Ikeja,16,Thu,Car,16.7,No,No,1,5.0,84.0
+TRIP-01711,Surulere,19,Sat,Bike,5.9,No,No,0,4.6,24.5
+TRIP-01712,Victoria Island,17,Mon,Car,5.5,No,No,1,4.94,45.7
+TRIP-01713,Yaba,7,Tue,Bike,10.6,No,No,1,4.22,43.2
+TRIP-01714,Victoria Island,7,Mon,Bike,2.2,No,No,0,4.49,17.2
+TRIP-01715,Ikorodu,12,Thu,Keke,9.9,Yes,No,0,4.37,52.6
+TRIP-01716,Victoria Island,19,Sun,Car,1.6,No,No,0,4.83,16.7
+TRIP-01717,Oshodi,11,Sun,Keke,17.2,No,No,0,4.53,60.3
+TRIP-01718,Ikorodu,13,Wed,Keke,8.0,No,No,2,4.88,43.4
+TRIP-01719,Ikeja,9,Mon,Bike,8.8,Yes,No,0,4.63,42.7
+TRIP-01720,Yaba,15,Sat,Keke,32.7,No,No,0,4.8,115.9
+TRIP-01721,Surulere,20,Thu,Car,3.2,No,No,2,4.47,24.6
+TRIP-01722,Oshodi,10,Tue,Car,9.1,No,No,3,4.6,55.8
+TRIP-01723,Surulere,16,Thu,Keke,7.2,No,No,0,4.18,50.6
+TRIP-01724,Surulere,8,Wed,Car,4.4,No,No,0,4.19,29.4
+TRIP-01725,Ikorodu,5,Fri,Car,3.0,Yes,No,0,4.59,12.4
+TRIP-01726,Oshodi,5,Thu,Car,8.3,No,No,3,4.36,47.3
+TRIP-01727,Surulere,18,Sun,Bike,3.2,No,No,0,4.75,11.3
+TRIP-01728,Oshodi,14,Tue,Bike,8.2,Yes,No,0,4.39,32.4
+TRIP-01729,Yaba,18,Mon,Car,9.2,No,No,0,5.0,55.8
+TRIP-01730,Oshodi,22,Sun,Car,1.9,No,No,1,4.29,19.4
+TRIP-01731,Oshodi,19,Wed,Car,17.0,Yes,No,0,4.43,114.0
+TRIP-01732,Lekki,23,Wed,Keke,22.0,No,No,0,5.0,83.0
+TRIP-01733,Surulere,5,Sat,Keke,14.4,Yes,No,3,4.42,91.1
+TRIP-01734,Ikorodu,23,Fri,Bike,6.2,Yes,No,0,4.44,25.3
+TRIP-01735,Victoria Island,21,Thu,Car,13.5,Yes,No,2,4.45,72.5
+TRIP-01736,Oshodi,19,Sat,Car,10.9,No,No,2,4.8,59.4
+TRIP-01737,Lekki,14,Sun,Car,11.4,Yes,No,0,4.54,48.3
+TRIP-01738,Victoria Island,17,Sun,Car,14.5,No,No,1,4.83,68.6
+TRIP-01739,Victoria Island,8,Sun,Bike,10.2,No,No,0,4.42,31.0
+TRIP-01740,Ikeja,19,Wed,Car,15.4,No,No,0,4.83,74.9
+TRIP-01741,Ikorodu,10,Mon,Car,11.9,Yes,No,0,4.71,55.6
+TRIP-01742,Ajah,16,Sun,Car,8.2,No,No,0,4.63,35.7
+TRIP-01743,Victoria Island,8,Tue,Car,17.4,Yes,No,0,5.0,137.7
+TRIP-01744,Lekki,16,Mon,Car,10.4,No,No,3,4.42,71.7
+TRIP-01745,Lekki,8,Mon,Bike,18.6,Yes,No,1,4.64,98.5
+TRIP-01746,Victoria Island,22,Tue,Car,8.5,Yes,No,2,4.14,48.2
+TRIP-01747,Victoria Island,22,Wed,Car,4.7,No,No,0,4.52,21.6
+TRIP-01748,Ajah,20,Mon,Car,1.2,No,No,1,4.41,15.6
+TRIP-01749,Ikorodu,19,Sun,Car,8.8,No,No,2,4.89,42.4
+TRIP-01750,Lekki,21,Fri,Bike,19.2,No,No,0,4.61,50.8
+TRIP-01751,Surulere,22,Thu,Bike,1.8,Yes,No,1,4.7,15.0
+TRIP-01752,Lekki,21,Thu,Car,9.0,No,No,0,4.83,28.3
+TRIP-01753,Lekki,21,Tue,Car,7.9,No,No,0,4.55,28.1
+TRIP-01754,Ikorodu,6,Fri,Bike,1.8,Yes,No,1,4.29,16.1
+TRIP-01755,Yaba,10,Thu,Car,5.7,No,No,3,4.33,38.9
+TRIP-01756,Ikorodu,13,Wed,Car,21.1,No,No,1,4.47,61.5
+TRIP-01757,Lekki,12,Mon,Keke,4.7,No,No,0,4.45,25.3
+TRIP-01758,Yaba,6,Wed,Car,24.9,No,No,1,4.79,88.0
+TRIP-01759,Ajah,11,Tue,Keke,7.7,No,No,2,4.84,39.9
+TRIP-01760,Ikorodu,19,Fri,Car,6.1,No,No,2,4.76,43.0
+TRIP-01761,Ajah,10,Sun,Car,13.6,No,No,2,4.64,50.8
+TRIP-01762,Oshodi,11,Mon,Keke,2.5,No,No,0,4.46,9.9
+TRIP-01763,Yaba,11,Sat,Car,14.5,No,No,0,4.56,42.5
+TRIP-01764,Victoria Island,15,Fri,Car,6.1,No,No,0,4.73,23.1
+TRIP-01765,Oshodi,8,Thu,Bike,7.0,No,No,1,4.66,32.7
+TRIP-01766,Lekki,10,Mon,Keke,22.7,No,No,0,4.39,101.5
+TRIP-01767,Oshodi,21,Fri,Keke,11.2,No,No,0,4.4,46.4
+TRIP-01768,Surulere,5,Thu,Keke,4.5,No,No,0,4.48,18.1
+TRIP-01769,Yaba,18,Sat,Keke,23.3,No,No,0,4.73,116.2
+TRIP-01770,Victoria Island,16,Mon,Keke,2.7,No,Yes,1,4.47,20.4
+TRIP-01771,Ikeja,18,Thu,Keke,6.8,No,No,0,4.79,57.9
+TRIP-01772,Ikeja,6,Thu,Car,15.4,No,No,0,4.49,49.7
+TRIP-01773,Oshodi,13,Sun,Bike,3.5,No,No,0,4.69,16.1
+TRIP-01774,Ikorodu,13,Fri,Car,2.3,No,No,0,4.74,17.5
+TRIP-01775,Surulere,18,Wed,Keke,8.4,No,No,0,4.67,78.4
+TRIP-01776,Surulere,20,Mon,Bike,4.1,No,No,0,4.7,24.2
+TRIP-01777,Ajah,6,Mon,Bike,5.1,No,No,1,4.68,24.0
+TRIP-01778,Ajah,23,Fri,Bike,6.1,No,Yes,0,4.7,26.2
+TRIP-01779,Oshodi,8,Fri,Car,3.3,No,No,0,4.58,26.6
+TRIP-01780,Ajah,6,Sat,Car,6.5,No,No,1,4.51,39.1
+TRIP-01781,Surulere,15,Tue,Car,1.7,Yes,No,0,5.0,13.5
+TRIP-01782,Ikorodu,5,Wed,Bike,2.6,No,No,2,4.8,32.0
+TRIP-01783,Oshodi,18,Wed,Bike,8.3,No,No,1,5.0,40.9
+TRIP-01784,Ikorodu,23,Thu,Car,2.2,No,No,0,4.87,9.4
+TRIP-01785,Ikorodu,22,Tue,Car,31.3,No,No,0,4.72,84.1
+TRIP-01786,Oshodi,5,Thu,Car,11.0,No,Yes,1,4.34,38.4
+TRIP-01787,Ikorodu,16,Fri,Car,4.2,No,No,1,5.0,26.2
+TRIP-01788,Victoria Island,8,Wed,Car,7.2,No,No,0,4.8,44.6
+TRIP-01789,Ikeja,10,Sun,Car,18.5,No,No,1,4.26,60.0
+TRIP-01790,Victoria Island,21,Thu,Car,25.5,No,No,0,5.0,72.9
+TRIP-01791,Ajah,21,Tue,Car,3.2,No,No,2,4.67,22.0
+TRIP-01792,Victoria Island,20,Fri,Car,13.8,No,No,1,4.46,50.1
+TRIP-01793,Yaba,6,Thu,Car,3.9,No,No,0,4.76,16.2
+TRIP-01794,Surulere,11,Mon,Car,23.8,No,No,0,4.22,69.4
+TRIP-01795,Oshodi,11,Fri,Keke,7.1,No,No,2,4.4,43.6
+TRIP-01796,Yaba,13,Tue,Keke,4.9,No,No,0,4.52,21.4
+TRIP-01797,Ikeja,17,Mon,Keke,9.3,No,No,0,4.91,77.1
+TRIP-01798,Lekki,18,Sun,Car,8.9,No,No,3,4.11,56.3
+TRIP-01799,Yaba,19,Fri,Car,22.0,No,No,1,4.99,105.7
+TRIP-01800,Oshodi,19,Sun,Car,11.5,No,No,2,4.83,51.6
+TRIP-01801,Victoria Island,16,Fri,Car,6.0,Yes,No,0,4.73,43.7
+TRIP-01802,Oshodi,20,Sat,Car,3.0,Yes,No,1,4.26,24.5
+TRIP-01803,Yaba,16,Sat,Keke,7.3,Yes,No,2,4.38,54.9
+TRIP-01804,Ikorodu,16,Thu,Bike,9.7,No,No,0,4.79,32.3
+TRIP-01805,Lekki,18,Fri,Car,36.2,No,No,0,4.56,223.3
+TRIP-01806,Yaba,9,Fri,Keke,7.1,No,No,0,5.0,45.3
+TRIP-01807,Ikorodu,6,Wed,Car,26.7,No,No,0,5.0,88.9
+TRIP-01808,Ajah,13,Fri,Bike,1.4,Yes,No,0,4.39,7.1
+TRIP-01809,Victoria Island,15,Wed,Car,14.7,No,No,0,4.89,54.4
+TRIP-01810,Lekki,13,Tue,Car,7.4,No,No,2,4.83,34.6
+TRIP-01811,Ikorodu,10,Sun,Car,18.2,No,No,0,4.76,49.2
+TRIP-01812,Surulere,20,Wed,Car,7.5,Yes,No,0,4.54,36.8
+TRIP-01813,Ajah,6,Mon,Keke,12.2,No,No,1,4.41,67.6
+TRIP-01814,Yaba,20,Tue,Car,2.4,No,No,0,5.0,15.0
+TRIP-01815,Surulere,6,Tue,Car,5.0,No,No,0,4.5,23.6
+TRIP-01816,Ikeja,22,Thu,Keke,11.4,No,No,0,4.36,42.5
+TRIP-01817,Lekki,11,Wed,Keke,5.9,Yes,No,0,4.01,35.9
+TRIP-01818,Yaba,23,Sun,Car,2.5,No,No,0,4.81,11.1
+TRIP-01819,Ajah,14,Wed,Bike,8.4,No,No,0,4.07,29.1
+TRIP-01820,Surulere,15,Mon,Bike,23.1,Yes,No,0,4.57,94.5
+TRIP-01821,Yaba,9,Fri,Car,12.8,No,No,0,4.6,61.5
+TRIP-01822,Ajah,15,Tue,Car,10.4,Yes,No,1,5.0,56.2
+TRIP-01823,Lekki,23,Sat,Keke,4.0,No,No,3,4.7,35.2
+TRIP-01824,Victoria Island,12,Sun,Bike,5.6,No,No,2,4.17,25.8
+TRIP-01825,Surulere,23,Wed,Car,14.4,Yes,No,2,4.93,71.8
+TRIP-01826,Oshodi,23,Thu,Car,5.4,No,No,0,4.55,19.2
+TRIP-01827,Yaba,18,Thu,Keke,5.5,Yes,No,1,4.95,69.7
+TRIP-01828,Lekki,22,Sat,Bike,4.1,Yes,No,0,5.0,19.2
+TRIP-01829,Ikeja,23,Wed,Car,2.8,Yes,No,1,4.27,24.1
+TRIP-01830,Ikeja,18,Fri,Car,16.2,No,No,0,4.46,99.1
+TRIP-01831,Yaba,10,Fri,Keke,6.6,No,No,2,4.73,37.4
+TRIP-01832,Surulere,9,Tue,Bike,3.7,No,No,2,4.57,26.3
+TRIP-01833,Yaba,8,Mon,Car,10.9,No,No,0,5.0,64.8
+TRIP-01834,Ikeja,11,Tue,Keke,37.9,Yes,No,0,4.59,181.4
+TRIP-01835,Lekki,18,Wed,Bike,0.8,No,No,0,4.33,10.7
+TRIP-01836,Ikorodu,14,Sat,Car,6.9,No,No,0,5.0,26.5
+TRIP-01837,Ajah,12,Wed,Car,21.0,No,No,0,4.97,57.8
+TRIP-01838,Lekki,10,Mon,Car,11.5,Yes,No,0,4.44,55.6
+TRIP-01839,Surulere,14,Wed,Keke,21.8,No,No,1,4.29,86.1
+TRIP-01840,Lekki,23,Sun,Keke,13.6,No,No,1,4.44,56.7
+TRIP-01841,Ajah,6,Wed,Bike,1.1,No,No,2,4.66,12.9
+TRIP-01842,Lekki,21,Sat,Car,13.6,Yes,No,0,4.47,49.9
+TRIP-01843,Ajah,12,Tue,Car,44.3,No,No,0,5.0,116.6
+TRIP-01844,Yaba,22,Tue,Car,6.6,No,No,0,4.45,22.3
+TRIP-01845,Surulere,10,Fri,Car,10.3,No,No,0,4.56,38.5
+TRIP-01846,Lekki,11,Sat,Keke,12.1,No,No,0,4.53,47.6
+TRIP-01847,Yaba,22,Fri,Car,10.2,No,No,0,5.0,25.6
+TRIP-01848,Yaba,22,Wed,Car,17.7,No,No,2,4.16,59.5
+TRIP-01849,Oshodi,7,Mon,Keke,16.6,No,No,0,4.37,110.6
+TRIP-01850,Lekki,12,Fri,Keke,3.6,No,No,0,4.91,17.6
+TRIP-01851,Oshodi,21,Mon,Car,15.7,No,No,1,4.68,54.9
+TRIP-01852,Yaba,19,Sun,Keke,28.6,Yes,No,0,4.72,165.6
+TRIP-01853,Surulere,7,Thu,Car,18.8,No,No,0,4.67,91.8
+TRIP-01854,Ajah,21,Sun,Car,11.0,No,No,2,4.33,46.1
+TRIP-01855,Lekki,12,Thu,Keke,5.1,No,No,0,4.55,21.8
+TRIP-01856,Lekki,17,Thu,Car,18.7,No,No,0,4.65,120.1
+TRIP-01857,Ikeja,8,Wed,Car,1.3,Yes,No,0,4.49,15.8
+TRIP-01858,Ikorodu,5,Fri,Car,3.5,Yes,No,1,4.86,24.3
+TRIP-01859,Oshodi,9,Sat,Car,5.4,No,No,2,4.31,33.8
+TRIP-01860,Ikeja,11,Sun,Car,14.0,No,No,0,4.42,40.7
+TRIP-01861,Ikorodu,7,Mon,Car,19.4,No,No,0,4.99,88.9
+TRIP-01862,Ajah,23,Wed,Car,0.8,No,No,3,4.66,21.6
+TRIP-01863,Ajah,13,Sat,Car,6.0,No,No,0,4.43,26.1
+TRIP-01864,Lekki,22,Sun,Bike,24.4,No,Yes,0,4.61,65.9
+TRIP-01865,Yaba,9,Mon,Keke,20.1,No,No,1,4.21,129.9
+TRIP-01866,Lekki,18,Sun,Bike,8.3,No,No,0,4.73,24.8
+TRIP-01867,Ikeja,16,Mon,Bike,8.1,No,No,0,4.73,29.3
+TRIP-01868,Ikeja,20,Wed,Car,13.7,Yes,No,1,4.87,66.8
+TRIP-01869,Yaba,14,Sun,Car,15.6,No,No,0,4.78,48.2
+TRIP-01870,Victoria Island,23,Thu,Car,14.4,No,No,0,4.28,42.0
+TRIP-01871,Surulere,14,Tue,Car,7.6,No,No,1,5.0,31.9
+TRIP-01872,Oshodi,5,Wed,Car,6.1,No,No,0,4.7,20.3
+TRIP-01873,Yaba,13,Sat,Bike,7.2,Yes,No,0,4.48,29.1
+TRIP-01874,Ikorodu,20,Thu,Car,6.3,Yes,No,0,4.6,34.3
+TRIP-01875,Yaba,10,Sun,Keke,16.9,No,No,2,4.68,77.9
+TRIP-01876,Ajah,11,Sat,Car,9.6,No,No,0,4.72,28.4
+TRIP-01877,Lekki,7,Tue,Car,3.3,No,No,0,4.6,25.6
+TRIP-01878,Lekki,17,Sat,Bike,10.7,No,No,0,4.22,32.3
+TRIP-01879,Surulere,20,Mon,Bike,14.8,No,No,1,4.84,49.2
+TRIP-01880,Ikorodu,20,Mon,Bike,2.5,Yes,No,3,4.02,31.6
+TRIP-01881,Surulere,14,Thu,Bike,7.5,Yes,No,0,4.49,32.1
+TRIP-01882,Ikorodu,9,Thu,Keke,3.0,No,No,0,4.59,23.2
+TRIP-01883,Ikorodu,8,Wed,Car,8.1,No,No,1,4.28,51.5
+TRIP-01884,Lekki,22,Mon,Car,24.2,No,Yes,3,4.66,86.8
+TRIP-01885,Ikorodu,12,Mon,Bike,9.5,No,No,1,4.59,34.2
+TRIP-01886,Surulere,17,Fri,Car,1.9,No,No,0,4.92,13.9
+TRIP-01887,Oshodi,17,Tue,Car,12.6,Yes,No,1,5.0,116.6
+TRIP-01888,Victoria Island,6,Wed,Car,4.3,No,No,0,4.65,25.0
+TRIP-01889,Surulere,15,Fri,Car,12.4,No,Yes,3,4.46,55.9
+TRIP-01890,Ikeja,14,Sat,Car,5.0,No,No,1,4.74,21.2
+TRIP-01891,Ikorodu,15,Fri,Car,7.2,No,No,0,4.62,34.9
+TRIP-01892,Ajah,14,Mon,Car,2.5,No,No,2,4.47,17.3
+TRIP-01893,Victoria Island,16,Tue,Car,36.0,Yes,No,0,4.58,234.0
+TRIP-01894,Lekki,5,Thu,Keke,19.2,Yes,No,0,4.42,93.4
+TRIP-01895,Oshodi,10,Sun,Car,3.9,No,No,0,4.42,21.4
+TRIP-01896,Yaba,8,Thu,Car,8.2,No,No,0,4.72,54.7
+TRIP-01897,Lekki,5,Sun,Car,12.4,No,No,1,4.45,49.1
+TRIP-01898,Oshodi,23,Sat,Keke,19.8,No,No,2,4.63,80.2
+TRIP-01899,Yaba,7,Sun,Car,11.1,No,No,1,4.55,47.2
+TRIP-01900,Ikorodu,13,Thu,Car,3.2,Yes,No,0,4.85,23.3
+TRIP-01901,Victoria Island,10,Tue,Car,14.2,No,No,0,4.81,49.4
+TRIP-01902,Yaba,20,Sat,Keke,20.1,No,No,1,5.0,83.0
+TRIP-01903,Yaba,13,Sun,Car,8.4,No,No,0,4.28,32.3
+TRIP-01904,Ikorodu,6,Sat,Car,18.1,No,No,1,4.57,57.8
+TRIP-01905,Ikeja,15,Tue,Car,2.5,No,No,0,4.52,15.8
+TRIP-01906,Ikeja,9,Fri,Car,17.0,No,No,0,4.64,74.8
+TRIP-01907,Ikorodu,16,Thu,Keke,13.2,No,No,1,4.55,89.5
+TRIP-01908,Ikorodu,14,Sun,Keke,20.4,No,No,0,4.73,76.2
+TRIP-01909,Oshodi,9,Wed,Keke,14.4,No,No,2,5.0,112.4
+TRIP-01910,Ajah,9,Thu,Car,3.6,No,No,2,4.65,33.8
+TRIP-01911,Ikorodu,21,Tue,Bike,3.0,No,No,0,4.38,19.5
+TRIP-01912,Ikeja,8,Wed,Car,6.3,Yes,No,1,4.5,52.5
+TRIP-01913,Yaba,12,Fri,Car,16.7,No,No,1,4.61,59.8
+TRIP-01914,Lekki,7,Sun,Car,7.2,Yes,Yes,0,5.0,34.6
+TRIP-01915,Victoria Island,6,Tue,Car,12.0,No,No,1,4.37,60.6
+TRIP-01916,Yaba,19,Thu,Keke,16.4,No,No,1,5.0,115.6
+TRIP-01917,Ajah,21,Wed,Car,11.8,No,No,0,4.44,36.5
+TRIP-01918,Surulere,21,Mon,Car,10.5,No,No,0,4.3,34.5
+TRIP-01919,Oshodi,12,Fri,Car,19.8,No,No,2,4.6,63.6
+TRIP-01920,Ikorodu,9,Thu,Car,9.0,No,No,0,4.47,40.9
+TRIP-01921,Lekki,12,Fri,Keke,6.6,No,No,3,4.47,52.8
+TRIP-01922,Surulere,18,Sat,Car,6.8,Yes,No,0,4.78,36.2
+TRIP-01923,Ikorodu,12,Wed,Car,5.3,No,No,0,4.54,18.9
+TRIP-01924,Surulere,22,Fri,Car,6.9,No,No,1,4.84,29.3
+TRIP-01925,Victoria Island,10,Sat,Car,18.2,Yes,No,1,4.44,77.0
+TRIP-01926,Ikorodu,8,Sun,Keke,9.9,No,No,3,4.39,66.5
+TRIP-01927,Surulere,5,Sun,Car,1.8,No,No,0,4.47,12.8
+TRIP-01928,Victoria Island,23,Fri,Bike,4.9,Yes,No,0,4.25,25.3
+TRIP-01929,Ikeja,12,Tue,Car,16.0,No,No,0,4.84,44.0
+TRIP-01930,Surulere,8,Fri,Car,6.8,No,No,0,4.67,42.4
+TRIP-01931,Victoria Island,11,Fri,Car,9.6,No,No,0,4.61,30.1
+TRIP-01932,Oshodi,11,Sun,Bike,3.6,Yes,No,1,4.41,21.5
+TRIP-01933,Lekki,22,Wed,Bike,20.3,No,Yes,0,4.55,50.1
+TRIP-01934,Ikeja,17,Thu,Car,1.7,No,No,0,4.44,15.1
+TRIP-01935,Ajah,5,Tue,Bike,7.5,No,No,0,4.38,24.1
+TRIP-01936,Ajah,16,Sat,Car,4.6,No,No,1,4.83,22.8
+TRIP-01937,Ikorodu,15,Sun,Keke,4.7,No,No,0,4.69,17.0
+TRIP-01938,Surulere,22,Wed,Bike,3.2,No,No,0,4.65,14.3
+TRIP-01939,Yaba,13,Tue,Car,6.0,No,No,1,4.66,24.9
+TRIP-01940,Victoria Island,8,Thu,Bike,4.5,No,No,2,4.67,32.6
+TRIP-01941,Victoria Island,18,Sat,Keke,10.9,No,No,2,4.24,68.0
+TRIP-01942,Ajah,11,Wed,Bike,8.5,No,No,0,4.91,28.9
+TRIP-01943,Ikeja,21,Thu,Keke,8.3,No,No,2,4.24,50.6
+TRIP-01944,Lekki,12,Thu,Keke,16.2,No,No,0,4.51,61.1
+TRIP-01945,Surulere,13,Tue,Car,7.8,Yes,No,1,4.08,34.2
+TRIP-01946,Victoria Island,21,Wed,Car,7.9,Yes,No,0,4.42,33.2
+TRIP-01947,Victoria Island,15,Fri,Car,4.6,No,No,0,4.25,26.1
+TRIP-01948,Ajah,17,Sat,Car,15.3,No,No,1,4.55,63.6
+TRIP-01949,Oshodi,13,Sat,Car,6.1,No,No,1,4.84,32.5
+TRIP-01950,Victoria Island,20,Thu,Car,5.5,No,No,0,4.72,28.5
+TRIP-01951,Oshodi,11,Mon,Car,9.1,No,No,0,4.44,21.5
+TRIP-01952,Ikeja,11,Wed,Keke,2.7,Yes,No,0,5.0,11.8
+TRIP-01953,Victoria Island,13,Sat,Car,11.8,No,No,0,4.87,39.1
+TRIP-01954,Ikeja,23,Fri,Car,2.6,No,No,0,4.6,12.9
+TRIP-01955,Ajah,21,Fri,Keke,18.5,No,No,0,4.46,79.2
+TRIP-01956,Surulere,16,Wed,Car,7.7,No,No,0,4.98,37.7
+TRIP-01957,Oshodi,6,Thu,Bike,3.6,No,No,2,4.51,21.5
+TRIP-01958,Ajah,12,Wed,Car,9.9,No,No,0,4.73,28.8
+TRIP-01959,Ajah,12,Sun,Keke,45.0,Yes,No,1,4.56,216.4
+TRIP-01960,Ikeja,16,Fri,Keke,4.1,No,No,0,4.25,31.5
+TRIP-01961,Oshodi,13,Thu,Keke,4.3,No,No,2,4.51,30.0
+TRIP-01962,Victoria Island,17,Sat,Keke,3.2,No,No,0,5.0,19.7
+TRIP-01963,Yaba,21,Fri,Bike,12.0,No,No,2,4.68,47.0
+TRIP-01964,Yaba,17,Mon,Car,15.3,Yes,No,1,4.71,124.3
+TRIP-01965,Victoria Island,8,Tue,Car,8.9,Yes,Yes,0,4.34,45.9
+TRIP-01966,Oshodi,10,Thu,Bike,17.1,No,Yes,1,4.82,48.0
+TRIP-01967,Lekki,8,Wed,Bike,4.5,No,No,1,4.89,23.4
+TRIP-01968,Oshodi,8,Wed,Car,7.1,No,No,2,4.61,61.8
+TRIP-01969,Yaba,19,Tue,Car,5.8,No,No,0,4.51,33.3
+TRIP-01970,Ikeja,6,Fri,Bike,15.5,No,No,0,4.7,54.9
+TRIP-01971,Victoria Island,5,Thu,Car,6.9,Yes,No,0,4.88,31.6
+TRIP-01972,Ikorodu,13,Thu,Bike,14.8,No,No,0,4.42,46.4
+TRIP-01973,Ikorodu,6,Sat,Keke,7.0,No,No,0,4.82,29.0
+TRIP-01974,Ikorodu,9,Wed,Car,11.7,No,No,0,4.85,56.6
+TRIP-01975,Ikorodu,21,Fri,Car,8.2,Yes,No,0,4.32,38.0
+TRIP-01976,Victoria Island,20,Sat,Keke,11.5,No,Yes,3,4.74,61.0
+TRIP-01977,Victoria Island,9,Fri,Car,2.9,No,No,0,4.73,22.8
+TRIP-01978,Ikeja,15,Sun,Car,5.0,No,No,0,4.12,20.4
+TRIP-01979,Victoria Island,16,Mon,Keke,32.4,No,No,0,4.7,213.8
+TRIP-01980,Victoria Island,12,Sat,Car,18.7,No,Yes,1,4.65,61.0
+TRIP-01981,Surulere,7,Thu,Car,2.1,No,No,0,5.0,14.6
+TRIP-01982,Surulere,6,Fri,Car,11.5,No,No,1,4.46,46.1
+TRIP-01983,Yaba,5,Tue,Car,7.9,No,No,1,4.57,29.3
+TRIP-01984,Victoria Island,10,Mon,Bike,17.5,No,No,2,4.37,61.4
+TRIP-01985,Yaba,17,Wed,Bike,7.6,Yes,No,1,4.55,49.5
+TRIP-01986,Lekki,20,Sat,Car,4.4,No,No,1,4.79,21.6
+TRIP-01987,Ikorodu,21,Sun,Bike,15.6,No,No,1,4.47,44.3
+TRIP-01988,Ikorodu,22,Thu,Bike,5.7,No,No,1,4.76,24.5
+TRIP-01989,Surulere,14,Sun,Car,17.1,Yes,No,0,4.69,68.9
+TRIP-01990,Surulere,5,Wed,Car,26.5,No,No,0,4.67,79.4
+TRIP-01991,Ajah,5,Sat,Keke,5.1,No,No,1,4.85,31.1
+TRIP-01992,Ajah,8,Fri,Car,10.3,Yes,No,0,4.56,82.4
+TRIP-01993,Oshodi,16,Mon,Keke,7.3,No,No,0,4.73,49.6
+TRIP-01994,Lekki,7,Sat,Car,12.8,No,No,0,4.31,46.2
+TRIP-01995,Lekki,23,Thu,Keke,10.5,No,No,0,4.8,46.5
+TRIP-01996,Ikorodu,23,Fri,Bike,8.0,No,No,0,4.4,25.9
+TRIP-01997,Yaba,10,Wed,Car,5.5,No,No,1,4.26,25.7
+TRIP-01998,Lekki,23,Mon,Bike,17.3,No,No,0,5.0,46.2
+TRIP-01999,Ajah,22,Sun,Keke,4.2,No,No,0,4.56,28.9
+TRIP-02000,Ajah,7,Tue,Bike,14.2,No,No,0,4.49,46.0
+TRIP-02001,Victoria Island,5,Wed,Car,6.2,No,No,0,4.5,19.8
+TRIP-02002,Ikorodu,10,Sun,Car,1.8,No,No,1,4.41,15.9
+TRIP-02003,Yaba,12,Mon,Keke,18.5,No,No,1,4.96,76.3
+TRIP-02004,Lekki,13,Thu,Bike,4.5,No,No,0,4.91,16.9
+TRIP-02005,Oshodi,16,Thu,Car,4.1,No,No,3,4.34,40.4
+TRIP-02006,Victoria Island,22,Fri,Keke,8.6,No,No,2,4.38,48.4
+TRIP-02007,Yaba,13,Thu,Car,8.2,No,No,0,4.64,27.7
+TRIP-02008,Yaba,19,Sat,Keke,10.6,No,No,0,4.62,46.5
+TRIP-02009,Lekki,20,Sat,Bike,3.2,No,No,0,4.56,13.0
+TRIP-02010,Surulere,21,Tue,Car,3.2,No,No,2,4.56,21.3
+TRIP-02011,Surulere,15,Fri,Car,1.6,No,No,0,4.77,17.5
+TRIP-02012,Oshodi,23,Mon,Keke,11.8,No,No,0,4.36,46.3
+TRIP-02013,Lekki,11,Thu,Car,16.8,No,No,0,5.0,49.6
+TRIP-02014,Ikorodu,17,Thu,Car,9.8,No,No,2,4.48,70.5
+TRIP-02015,Ikeja,12,Fri,Car,2.5,Yes,Yes,1,4.46,17.0
+TRIP-02016,Yaba,15,Sat,Car,5.9,No,No,1,4.78,26.2
+TRIP-02017,Victoria Island,5,Sun,Car,1.4,Yes,No,1,4.83,17.5
+TRIP-02018,Ikorodu,21,Mon,Car,20.1,No,No,1,4.58,73.1
+TRIP-02019,Yaba,13,Wed,Car,8.7,No,No,1,4.38,33.0
+TRIP-02020,Victoria Island,10,Tue,Car,13.5,Yes,No,3,4.54,74.1
+TRIP-02021,Yaba,13,Wed,Bike,6.7,No,No,2,4.37,33.9
+TRIP-02022,Oshodi,6,Tue,Car,6.8,No,No,2,4.59,43.3
+TRIP-02023,Victoria Island,9,Thu,Car,4.0,No,No,3,4.89,38.3
+TRIP-02024,Ikorodu,7,Sun,Keke,9.3,No,No,1,4.6,55.4
+TRIP-02025,Oshodi,14,Thu,Keke,8.4,No,No,0,4.4,36.0
+TRIP-02026,Ikorodu,12,Fri,Keke,1.5,No,No,0,4.43,4.2
+TRIP-02027,Ajah,12,Fri,Car,4.7,No,No,1,4.41,22.7
+TRIP-02028,Yaba,21,Sun,Bike,12.6,No,No,0,4.51,34.7
+TRIP-02029,Yaba,13,Thu,Car,5.5,No,No,2,4.66,39.2
+TRIP-02030,Oshodi,5,Wed,Car,9.1,No,No,1,4.53,33.8
+TRIP-02031,Yaba,17,Wed,Keke,11.5,No,No,0,4.82,96.7
+TRIP-02032,Oshodi,20,Tue,Keke,12.0,Yes,No,1,4.31,86.5
+TRIP-02033,Ikeja,5,Thu,Keke,20.8,No,No,2,4.56,96.7
+TRIP-02034,Oshodi,14,Sat,Keke,6.9,No,No,1,4.24,40.4
+TRIP-02035,Victoria Island,17,Sat,Car,11.2,No,No,2,4.84,56.2
+TRIP-02036,Oshodi,6,Thu,Car,4.0,Yes,No,0,4.37,21.9
+TRIP-02037,Ajah,10,Tue,Car,1.3,Yes,No,0,4.35,9.6
+TRIP-02038,Ajah,10,Wed,Bike,14.7,Yes,No,2,4.77,68.8
+TRIP-02039,Victoria Island,22,Sat,Car,10.8,No,No,1,4.5,40.4
+TRIP-02040,Surulere,13,Sun,Car,10.7,Yes,No,1,4.54,48.8
+TRIP-02041,Yaba,12,Sun,Bike,11.3,No,No,0,4.28,31.7
+TRIP-02042,Ikeja,11,Sat,Keke,4.8,No,No,0,4.34,23.5
+TRIP-02043,Yaba,17,Mon,Car,8.0,No,No,2,4.34,55.1
+TRIP-02044,Ikeja,14,Fri,Keke,11.3,No,No,0,4.6,40.2
+TRIP-02045,Ajah,8,Sat,Keke,8.0,No,No,0,4.7,40.6
+TRIP-02046,Surulere,15,Mon,Bike,11.5,No,No,1,4.49,40.2
+TRIP-02047,Ajah,14,Sun,Car,4.3,No,No,2,4.33,26.7
+TRIP-02048,Lekki,7,Mon,Keke,6.1,Yes,No,0,4.54,64.2
+TRIP-02049,Yaba,21,Wed,Keke,12.4,No,No,2,5.0,60.6
+TRIP-02050,Lekki,16,Tue,Car,9.5,No,No,0,4.78,54.7
+TRIP-02051,Surulere,9,Wed,Keke,0.8,Yes,No,1,4.53,17.2
+TRIP-02052,Ikeja,8,Fri,Car,6.7,Yes,No,0,4.34,58.5
+TRIP-02053,Victoria Island,18,Sun,Car,2.5,No,No,2,4.3,22.5
+TRIP-02054,Oshodi,22,Fri,Car,1.8,No,No,0,4.42,13.6
+TRIP-02055,Yaba,12,Sat,Car,14.2,No,No,2,3.88,52.2
+TRIP-02056,Surulere,18,Sun,Car,6.0,No,No,0,4.47,31.4
+TRIP-02057,Ikorodu,7,Thu,Car,14.0,Yes,No,1,4.61,89.5
+TRIP-02058,Surulere,17,Wed,Car,13.3,No,Yes,1,4.79,67.7
+TRIP-02059,Ikorodu,6,Thu,Car,14.0,No,No,1,4.57,63.9
+TRIP-02060,Lekki,23,Sun,Keke,8.0,Yes,No,0,4.8,37.6
+TRIP-02061,Ajah,18,Fri,Bike,8.2,No,No,1,5.0,38.4
+TRIP-02062,Yaba,13,Thu,Car,6.9,No,No,2,4.53,32.2
+TRIP-02063,Ikorodu,19,Tue,Car,11.0,No,No,1,4.54,56.1
+TRIP-02064,Yaba,16,Sat,Bike,7.3,Yes,No,0,4.51,27.7
+TRIP-02065,Lekki,5,Mon,Car,5.8,No,No,0,4.62,22.5
+TRIP-02066,Ikeja,23,Mon,Keke,6.7,No,No,0,4.69,22.9
+TRIP-02067,Lekki,23,Fri,Car,7.4,No,No,0,4.74,20.7
+TRIP-02068,Ikeja,11,Wed,Car,12.1,No,No,1,4.65,41.7
+TRIP-02069,Surulere,14,Mon,Bike,7.8,No,No,0,4.38,33.6
+TRIP-02070,Ajah,13,Tue,Bike,16.3,No,No,0,3.73,43.8
+TRIP-02071,Surulere,5,Tue,Car,16.2,Yes,No,0,4.18,68.2
+TRIP-02072,Ikorodu,10,Thu,Car,5.5,No,No,0,4.34,26.0
+TRIP-02073,Victoria Island,8,Sat,Car,7.2,Yes,No,0,4.78,36.1
+TRIP-02074,Yaba,5,Sun,Car,11.4,No,No,0,4.29,29.6
+TRIP-02075,Victoria Island,17,Tue,Car,15.8,No,No,3,4.75,118.8
+TRIP-02076,Ajah,11,Mon,Bike,7.6,No,No,0,4.66,22.3
+TRIP-02077,Ajah,8,Tue,Keke,6.3,Yes,No,2,4.38,80.9
+TRIP-02078,Ajah,23,Sat,Keke,13.7,No,No,0,4.4,53.6
+TRIP-02079,Ikeja,9,Fri,Car,7.2,No,No,0,4.58,37.7
+TRIP-02080,Ajah,21,Wed,Car,6.9,Yes,No,0,4.94,34.7
+TRIP-02081,Ikorodu,14,Sat,Bike,6.4,Yes,No,1,4.69,28.4
+TRIP-02082,Lekki,23,Fri,Car,9.3,No,Yes,0,4.64,29.1
+TRIP-02083,Oshodi,17,Sun,Car,7.9,No,No,0,4.63,34.6
+TRIP-02084,Ajah,18,Thu,Car,11.8,No,No,0,4.11,79.2
+TRIP-02085,Surulere,6,Sun,Keke,17.0,Yes,No,0,4.21,85.8
+TRIP-02086,Victoria Island,5,Mon,Bike,4.0,No,No,0,4.23,14.5
+TRIP-02087,Ajah,19,Fri,Keke,7.1,Yes,No,0,4.65,65.0
+TRIP-02088,Lekki,6,Sun,Keke,0.8,No,No,0,4.63,9.9
+TRIP-02089,Ikeja,12,Sun,Car,19.7,No,No,0,4.85,53.0
+TRIP-02090,Yaba,6,Fri,Car,2.0,No,No,0,5.0,15.8
+TRIP-02091,Ikeja,15,Wed,Car,2.4,Yes,No,0,4.39,13.7
+TRIP-02092,Ikeja,15,Fri,Bike,10.1,No,No,0,4.5,33.7
+TRIP-02093,Yaba,15,Mon,Car,18.4,No,No,0,4.58,67.4
+TRIP-02094,Ikorodu,20,Thu,Car,20.9,No,Yes,2,4.36,73.1
+TRIP-02095,Surulere,23,Tue,Keke,10.4,No,No,1,4.84,44.7
+TRIP-02096,Yaba,9,Mon,Bike,8.2,No,No,0,4.83,24.3
+TRIP-02097,Ikorodu,17,Wed,Car,6.6,No,No,0,4.82,35.6
+TRIP-02098,Lekki,20,Fri,Bike,3.4,Yes,No,0,4.88,17.9
+TRIP-02099,Oshodi,8,Sun,Keke,17.8,No,Yes,3,4.82,105.2
+TRIP-02100,Ikeja,22,Sun,Bike,3.8,No,No,0,4.81,16.9
+TRIP-02101,Victoria Island,8,Fri,Bike,8.7,No,No,0,4.63,36.4
+TRIP-02102,Yaba,18,Thu,Keke,7.8,No,No,0,4.85,65.8
+TRIP-02103,Ikorodu,14,Sun,Car,9.5,No,No,0,4.43,29.4
+TRIP-02104,Ajah,20,Thu,Car,7.3,Yes,No,1,4.56,42.3
+TRIP-02105,Yaba,21,Tue,Car,13.5,Yes,No,0,4.62,55.9
+TRIP-02106,Surulere,9,Tue,Car,14.3,No,No,0,4.39,65.8
+TRIP-02107,Surulere,13,Sun,Bike,18.9,No,No,0,4.58,53.4
+TRIP-02108,Ajah,18,Thu,Keke,0.9,No,No,2,4.59,24.4
+TRIP-02109,Lekki,16,Wed,Car,2.9,No,No,1,4.31,25.3
+TRIP-02110,Oshodi,12,Thu,Keke,20.6,No,No,1,4.5,78.7
+TRIP-02111,Surulere,23,Mon,Car,6.8,No,No,1,5.0,27.0
+TRIP-02112,Victoria Island,6,Thu,Keke,6.8,No,No,2,4.78,49.0
+TRIP-02113,Ajah,15,Sun,Bike,8.1,Yes,No,1,4.46,34.8
+TRIP-02114,Surulere,9,Mon,Car,7.7,No,No,0,4.61,41.8
+TRIP-02115,Ikeja,16,Thu,Bike,8.7,No,No,0,5.0,28.8
+TRIP-02116,Ajah,23,Sat,Car,14.6,No,No,0,4.78,48.1
+TRIP-02117,Surulere,9,Thu,Car,1.9,No,No,1,4.01,24.3
+TRIP-02118,Ikeja,5,Wed,Car,17.9,No,No,0,4.84,58.3
+TRIP-02119,Surulere,19,Wed,Car,17.4,No,No,2,4.9,91.5
+TRIP-02120,Lekki,8,Tue,Car,4.8,No,No,0,4.43,32.8
+TRIP-02121,Victoria Island,20,Sat,Car,1.9,No,No,0,4.31,17.3
+TRIP-02122,Victoria Island,11,Tue,Car,7.4,Yes,No,0,4.39,31.5
+TRIP-02123,Ikorodu,10,Wed,Bike,6.7,No,No,0,4.82,22.4
+TRIP-02124,Ikorodu,20,Wed,Car,14.8,Yes,No,1,4.64,78.8
+TRIP-02125,Ikeja,7,Fri,Car,10.2,No,No,0,4.22,49.6
+TRIP-02126,Ikeja,9,Tue,Car,1.4,Yes,No,0,4.93,18.6
+TRIP-02127,Ajah,12,Wed,Car,22.2,No,No,1,4.45,65.0
+TRIP-02128,Lekki,13,Tue,Bike,27.3,Yes,No,0,4.86,86.1
+TRIP-02129,Surulere,21,Sat,Car,4.0,No,No,0,4.4,17.9
+TRIP-02130,Oshodi,22,Wed,Bike,14.9,No,No,1,4.48,41.5
+TRIP-02131,Ikorodu,8,Sat,Keke,2.5,Yes,No,0,4.54,23.4
+TRIP-02132,Lekki,23,Tue,Keke,7.8,No,No,1,4.71,36.8
+TRIP-02133,Lekki,9,Sun,Car,17.9,No,No,1,4.51,69.3
+TRIP-02134,Victoria Island,18,Wed,Car,13.1,No,No,2,4.08,93.4
+TRIP-02135,Surulere,21,Sat,Car,11.5,Yes,No,1,4.48,51.4
+TRIP-02136,Surulere,6,Sun,Bike,9.9,No,No,0,4.98,25.6
+TRIP-02137,Ikeja,9,Thu,Bike,2.6,No,No,0,4.8,15.7
+TRIP-02138,Oshodi,23,Wed,Car,5.5,No,No,0,4.15,25.7
+TRIP-02139,Oshodi,14,Fri,Car,1.8,No,No,3,4.37,21.4
+TRIP-02140,Ikorodu,5,Tue,Bike,7.5,Yes,No,2,4.61,41.4
+TRIP-02141,Surulere,8,Sat,Car,10.9,No,No,3,4.53,65.2
+TRIP-02142,Lekki,13,Tue,Car,12.9,No,No,0,4.31,40.9
+TRIP-02143,Surulere,20,Wed,Keke,5.4,No,No,1,4.76,34.6
+TRIP-02144,Surulere,15,Sat,Car,5.1,No,No,0,4.63,22.1
+TRIP-02145,Oshodi,17,Thu,Keke,5.0,Yes,No,0,4.32,55.8
+TRIP-02146,Yaba,9,Thu,Car,3.5,No,No,2,4.35,29.5
+TRIP-02147,Ajah,8,Wed,Car,2.1,Yes,No,0,4.42,28.3
+TRIP-02148,Surulere,7,Sat,Car,9.3,No,No,0,4.49,35.1
+TRIP-02149,Ikorodu,10,Fri,Car,10.3,Yes,No,2,4.7,56.6
+TRIP-02150,Ajah,12,Thu,Bike,11.1,No,No,0,4.5,26.9
+TRIP-02151,Ajah,22,Fri,Car,9.4,No,No,0,4.65,33.6
+TRIP-02152,Ikorodu,6,Sat,Car,25.0,No,No,0,4.71,78.0
+TRIP-02153,Ikeja,8,Sun,Car,3.0,Yes,No,2,4.68,30.1
+TRIP-02154,Surulere,6,Fri,Keke,21.8,No,No,0,4.63,95.0
+TRIP-02155,Surulere,18,Sun,Car,18.4,No,No,3,4.88,86.5
+TRIP-02156,Ikorodu,6,Mon,Car,17.7,No,No,1,4.99,60.0
+TRIP-02157,Oshodi,8,Thu,Car,11.2,Yes,No,2,4.29,106.4
+TRIP-02158,Oshodi,10,Tue,Car,3.1,No,No,0,4.67,17.4
+TRIP-02159,Ikorodu,5,Tue,Keke,8.9,No,No,1,4.96,37.9
+TRIP-02160,Victoria Island,6,Sat,Keke,17.7,No,No,0,4.15,71.3
+TRIP-02161,Victoria Island,14,Fri,Car,5.5,No,No,1,4.89,24.1
+TRIP-02162,Lekki,11,Fri,Car,6.3,No,No,0,4.76,21.2
+TRIP-02163,Ikeja,9,Sat,Car,5.8,No,No,1,4.6,39.3
+TRIP-02164,Yaba,15,Sat,Car,10.5,No,Yes,2,4.85,44.4
+TRIP-02165,Yaba,21,Sat,Car,14.3,No,No,0,4.37,46.9
+TRIP-02166,Ikorodu,10,Thu,Car,5.1,No,No,3,4.16,33.6
+TRIP-02167,Ikorodu,9,Mon,Car,5.1,No,No,0,4.98,26.7
+TRIP-02168,Yaba,20,Wed,Car,9.9,No,No,1,4.64,45.1
+TRIP-02169,Ikorodu,8,Tue,Car,3.0,No,No,1,4.76,28.0
+TRIP-02170,Surulere,21,Wed,Car,8.5,No,No,0,4.64,31.6
+TRIP-02171,Oshodi,5,Tue,Car,14.5,No,No,0,3.96,44.2
+TRIP-02172,Victoria Island,20,Sat,Car,8.8,Yes,No,0,4.69,36.7
+TRIP-02173,Ikeja,14,Mon,Car,10.5,No,No,0,4.38,31.2
+TRIP-02174,Ajah,16,Wed,Car,5.1,No,No,0,4.64,29.5
+TRIP-02175,Oshodi,21,Thu,Keke,2.5,No,No,0,4.93,14.9
+TRIP-02176,Ikeja,21,Thu,Bike,17.6,Yes,No,3,4.4,75.5
+TRIP-02177,Lekki,15,Sun,Keke,3.2,No,No,1,4.6,32.5
+TRIP-02178,Yaba,18,Tue,Bike,9.6,No,No,0,4.78,40.0
+TRIP-02179,Yaba,16,Thu,Car,8.1,No,No,1,4.93,45.2
+TRIP-02180,Victoria Island,17,Fri,Bike,3.0,No,No,0,4.79,15.0
+TRIP-02181,Yaba,13,Wed,Keke,8.2,No,No,1,4.49,38.5
+TRIP-02182,Ikeja,22,Sun,Car,12.5,No,No,0,4.79,35.8
+TRIP-02183,Victoria Island,18,Fri,Car,1.7,No,No,0,4.5,14.6
+TRIP-02184,Ikeja,11,Fri,Car,5.5,No,No,0,4.43,18.6
+TRIP-02185,Lekki,20,Sat,Car,6.1,No,No,0,4.35,24.8
+TRIP-02186,Oshodi,12,Wed,Car,1.6,No,No,0,4.71,9.8
+TRIP-02187,Ajah,13,Tue,Bike,14.8,Yes,No,3,4.75,65.3
+TRIP-02188,Yaba,16,Tue,Bike,2.1,No,No,0,4.57,9.6
+TRIP-02189,Oshodi,20,Thu,Car,5.6,No,No,2,4.83,42.0
+TRIP-02190,Surulere,21,Fri,Bike,8.1,No,No,0,4.69,29.7
+TRIP-02191,Oshodi,5,Sun,Car,7.9,No,No,0,4.48,33.1
+TRIP-02192,Ikeja,19,Mon,Bike,9.3,No,No,1,4.4,36.4
+TRIP-02193,Ajah,23,Wed,Car,4.4,Yes,No,0,4.65,24.7
+TRIP-02194,Ikeja,16,Thu,Bike,6.5,No,No,1,4.61,29.6
+TRIP-02195,Ikeja,14,Sun,Car,10.7,No,No,1,4.56,38.2
+TRIP-02196,Ikeja,8,Thu,Keke,1.5,Yes,No,0,4.85,17.9
+TRIP-02197,Ikeja,20,Tue,Car,20.8,Yes,No,0,4.74,93.5
+TRIP-02198,Ikorodu,6,Mon,Car,30.8,No,No,0,4.85,98.8
+TRIP-02199,Yaba,19,Thu,Bike,15.2,No,No,0,4.67,59.9
+TRIP-02200,Yaba,14,Sun,Car,0.8,Yes,No,0,4.34,12.3
+TRIP-02201,Ikeja,18,Sat,Car,0.9,No,No,0,4.51,8.9
+TRIP-02202,Yaba,21,Thu,Keke,13.3,No,No,0,4.67,50.5
+TRIP-02203,Ikorodu,8,Sat,Bike,1.9,No,No,0,4.62,10.1
+TRIP-02204,Yaba,13,Sun,Car,7.8,Yes,No,0,4.95,32.4
+TRIP-02205,Surulere,19,Mon,Car,4.9,No,No,0,4.32,29.5
+TRIP-02206,Surulere,17,Fri,Car,10.1,No,No,0,4.48,58.2
+TRIP-02207,Yaba,19,Wed,Bike,9.2,No,Yes,1,4.91,31.6
+TRIP-02208,Ikeja,16,Fri,Car,4.7,No,No,0,4.62,35.7
+TRIP-02209,Yaba,16,Sat,Car,1.0,No,No,1,4.45,21.6
+TRIP-02210,Oshodi,14,Tue,Car,16.2,No,No,0,4.46,46.4
+TRIP-02211,Ajah,8,Fri,Car,18.1,No,No,0,4.24,107.3
+TRIP-02212,Lekki,9,Sat,Car,9.9,No,No,3,4.34,58.2
+TRIP-02213,Surulere,20,Sat,Car,3.2,Yes,No,1,4.95,28.6
+TRIP-02214,Ikeja,9,Sat,Car,7.4,No,No,1,4.53,36.9
+TRIP-02215,Ajah,22,Mon,Car,6.9,Yes,No,0,4.6,36.3
+TRIP-02216,Ajah,9,Wed,Bike,4.2,Yes,No,1,4.44,26.9
+TRIP-02217,Victoria Island,8,Sun,Car,16.7,No,No,0,4.29,62.0
+TRIP-02218,Oshodi,21,Sat,Bike,9.5,No,No,3,4.67,44.7
+TRIP-02219,Ikeja,20,Thu,Car,15.8,No,No,3,4.48,70.7
+TRIP-02220,Ikorodu,8,Tue,Car,5.2,No,No,0,4.87,33.6
+TRIP-02221,Surulere,20,Fri,Bike,16.1,Yes,No,0,4.45,58.7
+TRIP-02222,Yaba,12,Sat,Car,13.9,No,No,0,5.0,42.5
+TRIP-02223,Ikeja,13,Wed,Car,2.2,Yes,No,1,5.0,18.0
+TRIP-02224,Victoria Island,5,Mon,Car,31.4,No,No,2,4.56,97.6
+TRIP-02225,Yaba,12,Tue,Keke,6.1,No,No,0,4.64,22.6
+TRIP-02226,Ikorodu,9,Wed,Car,14.8,No,No,1,4.62,81.1
+TRIP-02227,Yaba,18,Sun,Keke,6.6,No,No,0,4.3,39.7
+TRIP-02228,Ajah,17,Fri,Keke,16.9,No,No,1,4.72,140.9
+TRIP-02229,Victoria Island,17,Wed,Keke,3.5,No,No,0,4.48,33.1
+TRIP-02230,Ikeja,6,Wed,Car,1.9,No,No,0,4.65,16.1
+TRIP-02231,Victoria Island,10,Sun,Car,1.2,No,No,2,4.59,14.6
+TRIP-02232,Ikeja,23,Wed,Keke,11.5,No,No,0,4.33,43.5
+TRIP-02233,Ikorodu,10,Sun,Car,19.3,No,No,0,4.45,57.3
+TRIP-02234,Yaba,20,Wed,Bike,4.9,No,No,0,4.33,25.9
+TRIP-02235,Ajah,9,Sat,Bike,8.2,Yes,No,0,4.86,34.6
+TRIP-02236,Surulere,23,Fri,Keke,13.0,Yes,No,0,4.48,61.6
+TRIP-02237,Lekki,18,Mon,Car,5.4,No,No,2,4.63,49.9
+TRIP-02238,Ajah,22,Sun,Car,13.0,No,No,3,4.87,53.7
+TRIP-02239,Lekki,23,Tue,Keke,8.2,Yes,Yes,0,4.71,40.7
+TRIP-02240,Ikeja,14,Tue,Car,2.6,Yes,No,0,4.47,18.0
+TRIP-02241,Victoria Island,6,Sun,Car,5.1,No,No,1,4.51,21.0
+TRIP-02242,Surulere,8,Sat,Car,15.2,No,No,0,4.7,57.9
+TRIP-02243,Surulere,17,Mon,Car,21.0,No,No,0,4.94,123.5
+TRIP-02244,Ikeja,20,Wed,Car,7.3,No,No,0,4.47,33.2
+TRIP-02245,Ajah,10,Mon,Bike,12.8,No,No,0,4.52,38.9
+TRIP-02246,Lekki,12,Tue,Keke,6.4,No,No,0,4.45,29.4
+TRIP-02247,Ikorodu,16,Mon,Car,15.8,Yes,No,0,4.4,92.5
+TRIP-02248,Ikorodu,22,Tue,Bike,3.0,No,No,0,4.44,13.2
+TRIP-02249,Oshodi,23,Thu,Bike,3.4,Yes,No,0,4.49,17.2
+TRIP-02250,Yaba,9,Tue,Car,17.5,No,No,0,4.58,83.0
+TRIP-02251,Ikorodu,10,Thu,Car,14.0,Yes,No,0,4.5,63.4
+TRIP-02252,Lekki,7,Fri,Car,6.4,Yes,No,0,4.0,42.7
+TRIP-02253,Lekki,13,Wed,Bike,10.6,No,Yes,0,4.55,28.3
+TRIP-02254,Yaba,6,Thu,Car,14.4,No,No,1,4.28,56.9
+TRIP-02255,Ikorodu,7,Thu,Bike,8.9,No,No,1,4.66,32.1
+TRIP-02256,Ikorodu,15,Thu,Keke,8.4,No,No,0,4.57,47.1
+TRIP-02257,Ikorodu,17,Thu,Car,8.8,No,No,3,4.38,70.6
+TRIP-02258,Lekki,11,Tue,Bike,15.3,No,No,0,4.74,44.9
+TRIP-02259,Oshodi,7,Thu,Car,15.4,No,No,0,4.5,81.2
+TRIP-02260,Lekki,10,Sun,Car,3.0,Yes,No,0,3.96,19.5
+TRIP-02261,Ajah,14,Fri,Keke,10.1,Yes,No,2,4.79,64.8
+TRIP-02262,Yaba,18,Wed,Car,5.7,No,No,1,4.77,39.4
+TRIP-02263,Ikorodu,22,Thu,Car,14.4,Yes,No,0,4.24,54.3
+TRIP-02264,Ikeja,10,Mon,Keke,3.9,No,No,0,4.74,13.2
+TRIP-02265,Yaba,14,Tue,Car,13.5,Yes,No,0,4.26,53.8
+TRIP-02266,Lekki,11,Fri,Car,16.2,No,No,0,4.36,51.2
+TRIP-02267,Ajah,21,Tue,Keke,9.8,No,No,0,4.35,43.5
+TRIP-02268,Ikorodu,9,Fri,Keke,8.1,No,No,0,4.46,54.0
+TRIP-02269,Oshodi,9,Wed,Car,1.9,No,No,1,5.0,18.0
+TRIP-02270,Oshodi,5,Sun,Car,8.9,No,No,0,4.75,28.7
+TRIP-02271,Victoria Island,5,Thu,Car,17.1,No,No,1,4.84,50.6
+TRIP-02272,Yaba,14,Thu,Car,20.6,No,No,0,4.95,60.3
+TRIP-02273,Ikeja,19,Wed,Car,2.0,No,No,0,4.75,16.7
+TRIP-02274,Ikorodu,5,Tue,Keke,15.5,No,No,0,4.41,62.0
+TRIP-02275,Lekki,12,Wed,Bike,10.0,No,No,3,4.24,41.2
+TRIP-02276,Victoria Island,21,Mon,Bike,9.0,No,No,0,4.47,23.0
+TRIP-02277,Lekki,23,Mon,Car,12.6,No,No,3,4.24,54.0
+TRIP-02278,Lekki,21,Sun,Car,0.9,No,No,0,4.58,13.3
+TRIP-02279,Surulere,9,Mon,Car,17.6,No,No,1,4.6,89.5
+TRIP-02280,Ajah,7,Wed,Car,13.6,No,No,1,4.09,73.4
+TRIP-02281,Ajah,8,Fri,Car,1.1,No,No,0,4.73,19.4
+TRIP-02282,Victoria Island,5,Fri,Car,10.1,Yes,No,2,5.0,50.0
+TRIP-02283,Lekki,8,Tue,Bike,8.4,Yes,No,0,4.39,45.8
+TRIP-02284,Victoria Island,14,Wed,Car,16.6,No,Yes,0,4.52,47.0
+TRIP-02285,Ajah,6,Wed,Keke,10.3,No,No,0,4.21,51.0
+TRIP-02286,Surulere,6,Sat,Keke,5.4,No,No,0,4.58,28.1
+TRIP-02287,Ajah,5,Tue,Car,4.1,No,No,0,5.0,16.0
+TRIP-02288,Victoria Island,11,Mon,Keke,3.2,No,No,0,4.6,17.9
+TRIP-02289,Ikorodu,6,Wed,Bike,5.8,No,No,3,4.58,41.1
+TRIP-02290,Lekki,5,Sun,Car,11.1,Yes,No,1,4.04,44.1
+TRIP-02291,Yaba,5,Sun,Bike,13.1,No,No,0,4.68,37.8
+TRIP-02292,Lekki,6,Sat,Car,35.9,No,No,1,4.62,109.1
+TRIP-02293,Ajah,18,Mon,Car,6.7,Yes,No,0,4.95,65.6
+TRIP-02294,Ikorodu,15,Tue,Car,22.6,No,No,0,5.0,76.3
+TRIP-02295,Lekki,23,Tue,Bike,9.2,No,Yes,0,4.76,24.8
+TRIP-02296,Victoria Island,7,Thu,Keke,7.0,No,No,0,4.75,49.4
+TRIP-02297,Ikorodu,6,Wed,Keke,10.9,No,No,1,4.7,62.3
+TRIP-02298,Surulere,17,Sat,Car,45.0,No,No,2,4.84,170.5
+TRIP-02299,Ikorodu,21,Sat,Car,8.3,No,No,0,4.43,28.6
+TRIP-02300,Victoria Island,20,Fri,Car,15.4,Yes,No,0,4.74,79.0
+TRIP-02301,Victoria Island,22,Tue,Car,0.8,No,No,0,4.33,10.2
+TRIP-02302,Victoria Island,16,Thu,Keke,8.8,Yes,No,1,4.52,85.9
+TRIP-02303,Victoria Island,17,Tue,Car,9.3,No,No,0,4.54,65.7
+TRIP-02304,Oshodi,13,Tue,Car,11.6,No,No,1,5.0,36.2
+TRIP-02305,Surulere,16,Tue,Keke,8.7,No,No,0,4.83,66.5
+TRIP-02306,Oshodi,23,Fri,Bike,11.5,No,No,0,4.29,40.1
+TRIP-02307,Ikeja,21,Sat,Keke,19.3,No,No,2,4.11,79.3
+TRIP-02308,Surulere,22,Sun,Car,3.5,No,No,0,4.81,18.1
+TRIP-02309,Victoria Island,16,Fri,Car,10.1,No,No,1,4.64,64.2
+TRIP-02310,Lekki,18,Tue,Keke,18.6,No,No,0,4.74,150.3
+TRIP-02311,Yaba,18,Sun,Car,14.2,No,No,0,4.47,52.8
+TRIP-02312,Lekki,6,Sat,Car,15.1,No,No,2,4.31,74.6
+TRIP-02313,Oshodi,22,Mon,Bike,11.0,No,No,0,4.57,31.3
+TRIP-02314,Lekki,8,Tue,Car,7.7,No,No,2,5.0,70.0
+TRIP-02315,Surulere,14,Tue,Car,8.8,No,No,0,4.65,28.4
+TRIP-02316,Ikorodu,11,Sat,Car,9.2,No,No,0,4.8,30.8
+TRIP-02317,Ikeja,9,Sun,Car,20.5,No,No,1,4.42,74.0
+TRIP-02318,Victoria Island,7,Sat,Bike,9.8,No,No,0,4.61,30.2
+TRIP-02319,Lekki,6,Sun,Car,23.9,No,No,0,4.12,71.6
+TRIP-02320,Yaba,23,Mon,Car,9.8,No,No,0,5.0,26.0
+TRIP-02321,Victoria Island,15,Sat,Car,11.6,No,No,1,4.72,42.0
+TRIP-02322,Yaba,13,Mon,Keke,11.0,No,No,0,4.46,42.3
+TRIP-02323,Surulere,13,Sun,Keke,17.8,Yes,No,0,4.18,87.2
+TRIP-02324,Victoria Island,5,Sat,Car,6.8,No,No,2,4.83,34.0
+TRIP-02325,Oshodi,16,Sat,Keke,26.0,No,No,1,4.88,120.9
+TRIP-02326,Ajah,22,Sat,Car,8.4,No,No,1,4.65,34.3
+TRIP-02327,Yaba,20,Wed,Car,18.1,No,No,0,4.9,64.4
+TRIP-02328,Surulere,6,Sat,Keke,8.8,No,No,0,4.56,33.3
+TRIP-02329,Yaba,15,Fri,Car,14.0,Yes,No,1,4.63,69.0
+TRIP-02330,Victoria Island,9,Sat,Car,11.8,No,No,0,4.73,47.0
+TRIP-02331,Ikorodu,8,Tue,Car,3.5,No,No,3,4.6,42.5
+TRIP-02332,Surulere,5,Tue,Car,11.4,No,No,0,5.0,36.0
+TRIP-02333,Oshodi,20,Wed,Car,8.0,No,No,1,4.83,37.0
+TRIP-02334,Ikorodu,16,Sat,Car,13.1,No,No,0,4.61,45.6
+TRIP-02335,Ajah,7,Sun,Bike,5.8,No,No,1,4.23,24.5
+TRIP-02336,Victoria Island,20,Tue,Keke,20.7,No,No,1,4.41,105.7
+TRIP-02337,Lekki,6,Wed,Bike,13.7,No,No,0,4.42,46.2
+TRIP-02338,Ajah,20,Mon,Car,17.6,Yes,No,1,4.71,86.3
+TRIP-02339,Ajah,20,Wed,Keke,23.1,No,No,1,4.38,110.6
+TRIP-02340,Surulere,6,Wed,Car,15.8,No,No,1,4.72,59.2
+TRIP-02341,Yaba,10,Sun,Keke,3.2,No,No,2,4.82,26.9
+TRIP-02342,Surulere,9,Fri,Bike,2.1,Yes,No,1,5.0,23.2
+TRIP-02343,Ajah,15,Fri,Bike,10.1,No,No,3,4.63,48.6
+TRIP-02344,Ajah,11,Mon,Car,13.0,No,No,0,4.77,41.1
+TRIP-02345,Ajah,23,Tue,Bike,5.6,No,No,2,4.81,28.3
+TRIP-02346,Lekki,7,Tue,Car,9.1,Yes,No,0,4.75,67.1
+TRIP-02347,Victoria Island,17,Thu,Keke,11.6,No,No,0,4.72,107.0
+TRIP-02348,Ikorodu,15,Wed,Car,24.3,No,No,2,4.87,96.3
+TRIP-02349,Yaba,11,Wed,Car,11.1,Yes,No,0,5.0,43.0
+TRIP-02350,Yaba,10,Wed,Car,4.7,No,No,1,4.86,23.5
+TRIP-02351,Surulere,21,Mon,Car,8.5,No,No,1,4.87,31.8
+TRIP-02352,Lekki,22,Thu,Bike,20.1,No,No,0,4.52,60.8
+TRIP-02353,Oshodi,12,Sun,Car,7.0,No,No,0,4.41,25.6
+TRIP-02354,Ikorodu,7,Fri,Keke,11.7,Yes,No,1,4.3,99.5
+TRIP-02355,Victoria Island,5,Wed,Bike,15.7,No,No,0,4.62,41.8
+TRIP-02356,Surulere,14,Wed,Bike,14.8,No,No,0,4.98,40.0
+TRIP-02357,Ikeja,19,Tue,Car,12.6,No,No,0,4.6,62.2
+TRIP-02358,Victoria Island,15,Tue,Car,8.7,No,No,2,4.74,42.1
+TRIP-02359,Ajah,22,Tue,Car,25.6,No,No,0,4.14,70.6
+TRIP-02360,Ajah,11,Sat,Keke,26.6,No,No,1,4.6,100.7
+TRIP-02361,Oshodi,6,Mon,Bike,9.8,No,No,3,4.63,52.6
+TRIP-02362,Ajah,16,Tue,Car,3.8,Yes,No,0,4.16,25.4
+TRIP-02363,Ajah,12,Fri,Keke,35.5,No,No,1,4.78,128.1
+TRIP-02364,Surulere,16,Tue,Car,6.1,No,No,0,4.72,29.9
+TRIP-02365,Oshodi,13,Fri,Car,5.5,No,Yes,1,4.56,22.3
+TRIP-02366,Lekki,8,Wed,Car,9.9,Yes,No,0,4.9,84.4
+TRIP-02367,Victoria Island,15,Mon,Keke,5.8,No,Yes,1,4.81,34.8
+TRIP-02368,Ikorodu,11,Wed,Keke,4.0,Yes,No,1,4.16,28.5
+TRIP-02369,Ikeja,18,Mon,Keke,20.4,Yes,No,0,4.65,209.7
+TRIP-02370,Oshodi,22,Thu,Car,8.6,No,No,2,4.83,41.5
+TRIP-02371,Surulere,16,Fri,Car,15.4,No,No,0,4.64,75.4
+TRIP-02372,Ikeja,17,Sun,Car,9.4,Yes,No,0,4.66,50.9
+TRIP-02373,Yaba,13,Mon,Car,14.8,No,No,0,5.0,52.5
+TRIP-02374,Victoria Island,9,Sat,Keke,9.0,No,No,0,4.37,45.7
+TRIP-02375,Ikeja,15,Wed,Car,9.3,Yes,No,0,4.61,44.6
+TRIP-02376,Lekki,7,Fri,Bike,6.0,No,No,0,4.46,21.6
+TRIP-02377,Oshodi,18,Sat,Car,7.8,No,No,3,4.2,46.2
+TRIP-02378,Oshodi,19,Sun,Keke,4.9,No,No,1,4.54,33.9
+TRIP-02379,Ikorodu,7,Sun,Keke,5.6,Yes,No,0,4.37,44.3
+TRIP-02380,Ikeja,17,Sun,Keke,7.5,No,Yes,1,4.41,43.9
+TRIP-02381,Oshodi,16,Fri,Car,22.4,No,No,1,4.68,113.6
+TRIP-02382,Oshodi,15,Fri,Bike,4.6,Yes,No,0,4.82,32.0
+TRIP-02383,Yaba,12,Wed,Keke,13.1,No,Yes,0,4.43,46.7
+TRIP-02384,Ikorodu,6,Tue,Car,11.7,No,No,1,4.5,43.6
+TRIP-02385,Oshodi,16,Sat,Bike,6.4,No,No,0,4.9,23.8
+TRIP-02386,Yaba,14,Tue,Car,9.5,No,No,0,5.0,38.4
+TRIP-02387,Ikeja,17,Fri,Car,4.0,No,No,0,5.0,26.5
+TRIP-02388,Oshodi,13,Fri,Car,6.4,Yes,No,1,4.8,39.3
+TRIP-02389,Oshodi,7,Tue,Bike,15.6,No,No,0,4.55,52.6
+TRIP-02390,Victoria Island,12,Mon,Car,7.6,No,No,0,4.75,22.7
+TRIP-02391,Ajah,19,Sun,Keke,13.2,No,No,1,4.87,63.9
+TRIP-02392,Yaba,6,Sun,Keke,3.7,No,No,0,4.44,24.8
+TRIP-02393,Ikorodu,8,Sun,Keke,9.6,No,No,1,4.05,52.2
+TRIP-02394,Oshodi,6,Sun,Car,15.3,No,No,0,4.59,56.9
+TRIP-02395,Yaba,22,Wed,Keke,0.8,No,No,0,4.76,12.0
+TRIP-02396,Oshodi,19,Mon,Car,13.1,No,No,1,4.7,74.8
+TRIP-02397,Surulere,22,Sun,Car,7.4,No,No,0,4.73,22.3
+TRIP-02398,Oshodi,9,Sat,Car,5.7,No,Yes,1,4.3,26.8
+TRIP-02399,Ajah,22,Tue,Car,5.4,No,No,0,4.54,27.3
+TRIP-02400,Lekki,6,Sun,Car,4.4,Yes,No,0,4.81,23.4
+TRIP-02401,Yaba,14,Sat,Car,1.8,No,No,1,4.76,23.6
+TRIP-02402,Ikorodu,7,Thu,Bike,9.0,No,No,0,4.8,27.5
+TRIP-02403,Ajah,21,Mon,Car,0.8,No,No,0,4.99,10.6
+TRIP-02404,Ikeja,12,Tue,Car,9.2,No,No,1,4.58,34.5
+TRIP-02405,Victoria Island,5,Fri,Car,6.3,Yes,No,0,4.47,24.6
+TRIP-02406,Ajah,10,Fri,Keke,10.0,No,No,0,4.82,52.7
+TRIP-02407,Yaba,17,Sat,Car,5.7,No,No,2,4.55,34.6
+TRIP-02408,Oshodi,5,Fri,Bike,8.4,No,No,2,4.8,31.7
+TRIP-02409,Ikeja,17,Fri,Car,8.2,No,No,0,4.87,54.9
+TRIP-02410,Victoria Island,19,Fri,Car,17.7,No,No,0,4.79,85.8
+TRIP-02411,Ajah,10,Sat,Car,7.2,No,No,0,4.6,28.3
+TRIP-02412,Yaba,5,Fri,Bike,2.1,Yes,No,0,4.76,9.0
+TRIP-02413,Oshodi,18,Thu,Car,8.6,No,No,1,4.34,60.9
+TRIP-02414,Ikorodu,23,Wed,Car,7.2,No,No,0,4.7,22.4
+TRIP-02415,Ikorodu,21,Fri,Keke,18.8,No,No,1,4.96,75.2
+TRIP-02416,Oshodi,16,Sun,Car,7.6,No,No,0,4.58,27.4
+TRIP-02417,Ikorodu,8,Sun,Car,3.1,No,No,1,4.5,20.2
+TRIP-02418,Victoria Island,17,Mon,Car,17.4,No,No,0,4.75,114.9
+TRIP-02419,Oshodi,15,Thu,Car,4.1,Yes,No,0,4.5,29.8
+TRIP-02420,Oshodi,16,Sun,Car,12.4,No,No,0,4.4,46.8
+TRIP-02421,Ikorodu,15,Tue,Car,19.3,No,No,1,4.51,68.6
+TRIP-02422,Ikeja,20,Tue,Keke,4.7,No,No,0,4.93,27.4
+TRIP-02423,Surulere,23,Sat,Car,4.6,No,No,0,4.77,15.5
+TRIP-02424,Yaba,10,Sun,Keke,2.2,No,No,1,4.52,17.0
+TRIP-02425,Ikeja,13,Thu,Car,1.4,No,No,0,4.82,7.8
+TRIP-02426,Lekki,6,Thu,Car,7.5,No,No,2,4.47,40.3
+TRIP-02427,Ajah,12,Sun,Car,7.8,No,No,1,4.74,30.4
+TRIP-02428,Ikeja,18,Mon,Keke,13.4,No,No,1,4.57,112.1
+TRIP-02429,Yaba,14,Mon,Car,29.8,No,No,1,3.98,94.2
+TRIP-02430,Victoria Island,23,Mon,Keke,11.2,No,No,0,4.52,47.5
+TRIP-02431,Surulere,7,Thu,Car,7.9,No,No,2,4.69,51.3
+TRIP-02432,Oshodi,17,Fri,Bike,20.6,No,No,0,4.4,77.5
+TRIP-02433,Lekki,7,Thu,Car,9.0,No,No,0,5.0,49.1
+TRIP-02434,Surulere,19,Tue,Bike,6.6,No,No,0,4.22,25.5
+TRIP-02435,Ajah,17,Fri,Car,4.3,No,No,1,4.58,37.4
+TRIP-02436,Oshodi,23,Tue,Car,1.7,No,No,0,4.54,7.7
+TRIP-02437,Victoria Island,9,Sun,Car,1.8,No,No,0,4.44,9.8
+TRIP-02438,Ikeja,18,Wed,Car,33.5,No,No,1,4.71,202.3
+TRIP-02439,Ikorodu,22,Wed,Car,10.6,Yes,No,0,4.74,43.0
+TRIP-02440,Yaba,16,Tue,Keke,2.4,No,No,1,4.28,28.1
+TRIP-02441,Lekki,15,Wed,Car,17.5,No,No,0,4.39,66.3
+TRIP-02442,Ajah,9,Wed,Bike,23.9,No,No,0,4.62,77.5
+TRIP-02443,Ikeja,19,Fri,Keke,5.6,No,No,0,4.72,45.0
+TRIP-02444,Yaba,18,Mon,Car,4.3,No,No,0,4.62,30.0
+TRIP-02445,Ajah,14,Sat,Bike,16.8,Yes,No,2,4.36,64.4
+TRIP-02446,Yaba,22,Tue,Car,6.2,No,No,0,4.79,21.5
+TRIP-02447,Lekki,18,Thu,Bike,20.5,No,No,0,4.52,81.5
+TRIP-02448,Ajah,18,Fri,Bike,10.3,No,No,1,4.86,44.8
+TRIP-02449,Lekki,20,Thu,Car,8.6,No,No,1,4.26,39.6
+TRIP-02450,Surulere,17,Fri,Car,16.3,No,No,0,4.64,92.4
+TRIP-02451,Ikorodu,10,Tue,Keke,5.4,No,No,0,4.52,23.9
+TRIP-02452,Oshodi,12,Mon,Bike,4.1,No,No,0,4.85,24.5
+TRIP-02453,Lekki,18,Sun,Bike,13.1,Yes,No,1,4.18,56.2
+TRIP-02454,Surulere,7,Wed,Car,4.4,No,No,0,4.52,25.3
+TRIP-02455,Yaba,6,Fri,Car,3.9,No,No,0,4.86,13.2
+TRIP-02456,Ajah,22,Sun,Car,7.8,No,No,3,4.77,47.1
+TRIP-02457,Lekki,16,Wed,Car,3.9,No,No,2,4.59,37.7
+TRIP-02458,Ajah,8,Tue,Car,3.6,No,No,1,4.89,29.7
+TRIP-02459,Oshodi,20,Wed,Car,5.7,Yes,No,1,4.5,42.0
+TRIP-02460,Lekki,13,Thu,Car,2.3,Yes,No,0,4.35,21.0
+TRIP-02461,Oshodi,14,Sat,Bike,39.9,No,No,0,4.18,102.0
+TRIP-02462,Yaba,16,Sun,Car,0.8,No,No,1,4.35,14.9
+TRIP-02463,Victoria Island,8,Thu,Car,5.7,Yes,No,1,4.52,60.2
+TRIP-02464,Oshodi,9,Fri,Car,4.9,No,No,0,4.4,27.0
+TRIP-02465,Yaba,15,Sun,Car,2.6,Yes,No,1,4.64,19.3
+TRIP-02466,Lekki,7,Thu,Car,6.7,Yes,No,2,4.14,60.6
+TRIP-02467,Oshodi,8,Thu,Car,6.9,No,No,1,4.39,54.0
+TRIP-02468,Ikeja,8,Tue,Car,9.6,Yes,No,0,4.48,73.9
+TRIP-02469,Oshodi,13,Wed,Keke,13.1,No,No,0,4.8,53.4
+TRIP-02470,Ikeja,16,Sun,Car,8.3,No,No,1,4.03,38.9
+TRIP-02471,Victoria Island,6,Mon,Car,4.6,No,No,0,4.51,24.6
+TRIP-02472,Ikorodu,23,Fri,Bike,13.0,Yes,No,1,4.13,47.9
+TRIP-02473,Ikorodu,19,Fri,Bike,12.4,No,Yes,0,4.6,37.9
+TRIP-02474,Victoria Island,21,Wed,Keke,10.9,Yes,No,0,4.75,59.9
+TRIP-02475,Victoria Island,17,Fri,Car,8.5,Yes,Yes,1,4.62,55.6
+TRIP-02476,Ikorodu,13,Fri,Car,2.9,No,No,0,4.49,13.1
+TRIP-02477,Ikeja,10,Mon,Keke,13.4,No,No,0,5.0,60.0
+TRIP-02478,Ajah,19,Tue,Car,6.1,No,No,0,4.63,44.9
+TRIP-02479,Oshodi,11,Mon,Keke,19.3,No,No,0,4.69,69.4
+TRIP-02480,Ikeja,15,Thu,Car,4.2,No,Yes,0,4.44,17.6
+TRIP-02481,Oshodi,20,Wed,Car,9.2,Yes,No,0,4.48,43.6
+TRIP-02482,Ajah,17,Wed,Car,15.5,No,No,1,4.91,101.8
+TRIP-02483,Surulere,13,Sun,Car,6.4,No,No,1,4.55,27.9
+TRIP-02484,Yaba,18,Wed,Keke,3.2,No,No,0,4.65,32.9
+TRIP-02485,Ajah,5,Sat,Keke,23.1,No,No,1,4.66,90.5
+TRIP-02486,Ikeja,17,Fri,Car,23.1,Yes,No,2,4.37,186.3
+TRIP-02487,Surulere,15,Sun,Bike,2.3,Yes,No,0,4.85,14.8
+TRIP-02488,Victoria Island,11,Sat,Keke,8.8,No,No,0,4.4,38.7
+TRIP-02489,Ikeja,15,Sat,Car,6.3,No,No,0,4.63,24.2
+TRIP-02490,Yaba,23,Sun,Bike,8.3,No,No,2,4.61,33.2
+TRIP-02491,Victoria Island,20,Wed,Car,10.6,Yes,No,0,4.19,59.1
+TRIP-02492,Lekki,13,Fri,Bike,11.4,Yes,No,0,4.79,37.4
+TRIP-02493,Surulere,16,Sun,Car,13.0,No,No,2,4.26,61.6
+TRIP-02494,Surulere,5,Sun,Car,25.0,No,No,2,4.78,76.9
+TRIP-02495,Yaba,16,Sun,Car,3.1,No,No,0,4.92,15.4
+TRIP-02496,Victoria Island,15,Sat,Car,3.7,Yes,No,1,4.73,23.2
+TRIP-02497,Ikorodu,7,Wed,Bike,6.7,Yes,No,2,4.88,47.1
+TRIP-02498,Ikeja,13,Sun,Bike,4.4,No,No,1,4.59,25.2
+TRIP-02499,Victoria Island,18,Tue,Car,8.0,Yes,No,1,5.0,78.7
+TRIP-02500,Victoria Island,8,Fri,Keke,2.0,No,No,1,4.33,32.1
+TRIP-02501,Ikeja,14,Fri,Car,9.4,No,No,0,4.94,32.9
+TRIP-02502,Ikorodu,17,Wed,Car,9.0,Yes,No,1,4.61,77.0
+TRIP-02503,Yaba,15,Fri,Car,9.8,No,No,0,4.48,40.3
+TRIP-02504,Ajah,21,Wed,Car,21.4,No,No,0,4.93,64.6
+TRIP-02505,Surulere,15,Fri,Car,9.6,No,No,0,4.56,32.5
+TRIP-02506,Yaba,6,Wed,Car,31.6,Yes,No,3,4.49,154.7
+TRIP-02507,Ajah,18,Fri,Car,6.9,No,No,0,4.26,54.1
+TRIP-02508,Yaba,13,Mon,Car,4.0,No,No,1,4.71,25.3
+TRIP-02509,Oshodi,7,Mon,Bike,6.4,No,No,1,4.57,30.2
+TRIP-02510,Oshodi,14,Sun,Car,4.5,No,No,0,4.85,15.9
+TRIP-02511,Victoria Island,21,Tue,Car,16.0,No,No,0,4.61,44.0
+TRIP-02512,Victoria Island,23,Mon,Bike,7.5,No,No,0,4.88,24.1
+TRIP-02513,Surulere,14,Fri,Car,5.8,No,No,0,4.89,26.2
+TRIP-02514,Yaba,6,Sat,Car,20.7,No,No,0,4.69,65.3
+TRIP-02515,Ikorodu,22,Fri,Keke,7.0,No,No,0,4.52,32.7
+TRIP-02516,Victoria Island,21,Sun,Car,4.0,No,No,0,4.56,16.8
+TRIP-02517,Yaba,20,Thu,Keke,6.9,No,No,0,4.3,39.5
+TRIP-02518,Ikeja,11,Fri,Keke,12.4,No,No,0,4.35,50.5
+TRIP-02519,Lekki,23,Wed,Keke,14.4,No,No,0,4.68,55.8
+TRIP-02520,Oshodi,16,Fri,Car,8.4,No,No,0,4.74,50.3
+TRIP-02521,Victoria Island,13,Mon,Bike,15.9,No,No,0,4.65,39.4
+TRIP-02522,Oshodi,8,Tue,Keke,23.0,No,No,0,4.25,181.2
+TRIP-02523,Yaba,6,Mon,Car,7.9,No,No,2,4.94,36.5
+TRIP-02524,Yaba,10,Mon,Car,3.7,Yes,No,0,4.52,17.1
+TRIP-02525,Lekki,6,Tue,Car,3.5,No,No,2,4.23,24.9
+TRIP-02526,Yaba,21,Mon,Car,2.6,Yes,No,3,4.55,32.7
+TRIP-02527,Lekki,18,Sat,Car,6.5,No,No,0,4.39,30.1
+TRIP-02528,Surulere,10,Tue,Bike,18.0,No,No,2,4.23,60.7
+TRIP-02529,Ikeja,8,Fri,Keke,3.8,No,No,1,5.0,30.5
+TRIP-02530,Lekki,10,Sat,Keke,7.3,No,No,0,4.43,31.8
+TRIP-02531,Lekki,10,Sun,Car,25.1,No,No,1,4.58,81.3
+TRIP-02532,Surulere,14,Fri,Bike,8.4,No,No,1,4.8,27.9
+TRIP-02533,Surulere,9,Fri,Keke,16.7,No,No,0,4.44,101.9
+TRIP-02534,Victoria Island,10,Thu,Keke,1.4,No,No,3,4.55,29.3
+TRIP-02535,Surulere,14,Wed,Keke,8.5,Yes,No,3,4.56,71.8
+TRIP-02536,Victoria Island,5,Wed,Car,8.6,Yes,No,0,4.34,41.5
+TRIP-02537,Ikorodu,13,Mon,Keke,12.6,No,Yes,1,4.41,57.6
+TRIP-02538,Victoria Island,23,Thu,Car,19.3,Yes,No,0,4.56,68.6
+TRIP-02539,Surulere,6,Thu,Keke,2.7,No,No,2,4.47,29.1
+TRIP-02540,Ajah,9,Fri,Car,3.8,No,Yes,1,4.45,19.1
+TRIP-02541,Yaba,21,Mon,Keke,21.1,No,No,0,4.63,76.9
+TRIP-02542,Yaba,19,Fri,Keke,9.9,Yes,No,0,4.34,81.9
+TRIP-02543,Oshodi,18,Sun,Car,12.6,No,No,2,4.37,64.4
+TRIP-02544,Ikorodu,16,Wed,Bike,10.2,No,No,1,4.69,46.7
+TRIP-02545,Surulere,6,Wed,Car,9.9,No,No,2,4.78,49.5
+TRIP-02546,Yaba,8,Mon,Car,28.8,Yes,No,1,4.27,218.3
+TRIP-02547,Ikorodu,12,Wed,Car,2.7,No,No,1,4.66,19.4
+TRIP-02548,Yaba,6,Wed,Car,18.1,No,No,0,4.34,61.5
+TRIP-02549,Surulere,8,Mon,Car,3.2,No,No,0,4.66,21.4
+TRIP-02550,Oshodi,14,Thu,Car,2.8,No,No,0,4.55,13.9
+TRIP-02551,Surulere,16,Mon,Bike,9.4,No,No,0,4.64,33.6
+TRIP-02552,Oshodi,15,Sun,Car,11.0,No,No,1,4.7,44.5
+TRIP-02553,Ajah,16,Tue,Car,10.3,No,No,0,5.0,52.5
+TRIP-02554,Ikorodu,5,Sun,Car,17.8,No,No,0,4.79,54.9
+TRIP-02555,Surulere,17,Fri,Car,1.2,No,No,2,4.53,24.2
+TRIP-02556,Ajah,11,Wed,Car,2.0,No,No,2,5.0,21.2
+TRIP-02557,Ajah,19,Wed,Bike,16.4,No,No,0,4.71,49.8
+TRIP-02558,Lekki,9,Fri,Car,7.6,No,No,1,4.41,49.5
+TRIP-02559,Ikorodu,21,Tue,Keke,3.3,No,No,0,5.0,15.4
+TRIP-02560,Ikeja,21,Thu,Bike,9.7,No,No,2,4.39,40.8
+TRIP-02561,Ikorodu,8,Sat,Car,4.3,No,No,1,4.95,32.6
+TRIP-02562,Ajah,14,Wed,Keke,6.0,No,Yes,0,4.63,29.8
+TRIP-02563,Ikorodu,7,Tue,Car,10.5,No,No,0,4.64,46.7
+TRIP-02564,Victoria Island,14,Thu,Car,4.0,No,No,1,4.82,25.3
+TRIP-02565,Oshodi,21,Thu,Keke,12.3,Yes,No,0,4.77,66.8
+TRIP-02566,Surulere,7,Wed,Bike,2.0,No,No,0,4.48,10.2
+TRIP-02567,Ikorodu,13,Mon,Car,9.6,Yes,No,0,4.69,35.3
+TRIP-02568,Lekki,9,Wed,Car,6.0,No,No,0,4.0,34.4
+TRIP-02569,Surulere,6,Wed,Keke,12.9,No,No,1,4.49,60.5
+TRIP-02570,Surulere,13,Sat,Car,23.1,Yes,No,0,4.97,81.7
+TRIP-02571,Ikorodu,14,Mon,Car,9.8,No,No,1,4.57,44.5
+TRIP-02572,Surulere,10,Fri,Car,17.1,No,No,3,4.62,74.2
+TRIP-02573,Victoria Island,9,Sun,Bike,14.1,No,No,1,4.78,42.1
+TRIP-02574,Lekki,8,Tue,Car,15.4,No,No,1,4.64,103.8
+TRIP-02575,Yaba,7,Sat,Bike,10.0,No,No,1,4.5,46.2
+TRIP-02576,Ikeja,20,Fri,Keke,3.7,No,No,1,4.71,22.4
+TRIP-02577,Surulere,6,Tue,Car,7.3,No,No,0,4.35,30.1
+TRIP-02578,Surulere,18,Sat,Bike,8.0,No,No,0,4.45,27.3
+TRIP-02579,Surulere,21,Fri,Keke,3.6,No,No,2,4.71,25.6
+TRIP-02580,Ikorodu,11,Sun,Car,18.7,No,No,2,4.31,61.7
+TRIP-02581,Yaba,21,Tue,Keke,13.1,No,No,2,4.75,61.3
+TRIP-02582,Oshodi,5,Thu,Bike,2.5,No,No,0,4.78,12.7
+TRIP-02583,Lekki,15,Sat,Car,4.6,Yes,No,0,4.61,29.1
+TRIP-02584,Ikorodu,15,Tue,Bike,7.4,No,Yes,0,5.0,26.0
+TRIP-02585,Ikorodu,15,Thu,Car,9.1,No,No,0,4.59,47.7
+TRIP-02586,Ikorodu,22,Fri,Bike,4.6,No,No,0,4.96,15.6
+TRIP-02587,Ajah,13,Fri,Car,9.2,No,No,3,4.38,45.9
+TRIP-02588,Oshodi,19,Sat,Keke,10.8,No,No,1,4.55,55.0
+TRIP-02589,Victoria Island,15,Wed,Car,6.4,No,No,0,4.71,31.1
+TRIP-02590,Lekki,23,Sat,Car,11.4,No,No,2,4.41,45.0
+TRIP-02591,Ikorodu,21,Sun,Keke,29.2,No,No,0,4.6,108.8
+TRIP-02592,Ajah,6,Mon,Car,7.6,No,No,0,4.7,22.7
+TRIP-02593,Victoria Island,19,Sat,Keke,5.9,No,No,3,3.88,47.1
+TRIP-02594,Lekki,10,Sat,Car,10.2,No,No,3,4.48,43.9
+TRIP-02595,Yaba,11,Tue,Car,4.8,No,No,1,4.58,39.0
+TRIP-02596,Ajah,17,Sat,Car,18.0,Yes,No,1,4.5,99.9
+TRIP-02597,Victoria Island,5,Wed,Car,11.9,Yes,No,0,4.58,49.7
+TRIP-02598,Surulere,12,Tue,Bike,18.6,No,No,0,4.56,53.0
+TRIP-02599,Oshodi,23,Sat,Keke,8.3,Yes,No,0,4.64,42.4
+TRIP-02600,Victoria Island,12,Fri,Keke,3.5,No,No,0,4.4,20.5
+TRIP-02601,Ikeja,19,Mon,Car,4.9,No,No,0,4.69,23.8
+TRIP-02602,Ajah,18,Fri,Car,5.3,Yes,No,0,4.92,42.4
+TRIP-02603,Ikorodu,16,Tue,Keke,14.4,Yes,No,0,4.52,112.8
+TRIP-02604,Surulere,16,Sat,Car,4.3,No,No,1,4.52,37.0
+TRIP-02605,Victoria Island,22,Thu,Car,9.3,No,No,3,4.39,44.6
+TRIP-02606,Ikeja,21,Mon,Keke,12.8,No,No,3,4.61,75.9
+TRIP-02607,Ajah,22,Mon,Car,7.5,No,No,0,4.47,24.8
+TRIP-02608,Victoria Island,17,Tue,Car,5.3,No,No,3,4.66,57.9
+TRIP-02609,Oshodi,5,Sat,Bike,5.9,No,No,0,4.28,20.8
+TRIP-02610,Surulere,16,Sat,Bike,8.4,No,No,1,4.93,32.0
+TRIP-02611,Ajah,21,Sun,Bike,11.2,No,No,0,4.71,38.7
+TRIP-02612,Oshodi,18,Sun,Bike,7.7,No,Yes,0,4.72,30.4
+TRIP-02613,Yaba,17,Mon,Bike,4.7,No,No,0,4.32,29.0
+TRIP-02614,Ajah,19,Sat,Car,2.4,No,No,1,4.81,10.3
+TRIP-02615,Yaba,5,Wed,Car,2.1,Yes,No,1,4.53,17.3
+TRIP-02616,Victoria Island,17,Sat,Bike,8.4,No,No,0,4.86,33.5
+TRIP-02617,Lekki,16,Fri,Bike,1.2,No,No,0,5.0,5.2
+TRIP-02618,Victoria Island,8,Sun,Car,21.4,No,No,0,4.32,79.7
+TRIP-02619,Ajah,17,Thu,Car,17.4,No,No,0,4.28,108.4
+TRIP-02620,Surulere,13,Thu,Car,2.1,No,No,1,4.11,16.5
+TRIP-02621,Yaba,20,Thu,Car,15.5,No,No,0,4.28,56.9
+TRIP-02622,Yaba,16,Mon,Car,5.2,No,No,1,4.58,33.5
+TRIP-02623,Ikeja,7,Sun,Bike,11.6,No,No,0,4.38,34.7
+TRIP-02624,Surulere,23,Tue,Car,13.8,Yes,No,0,4.66,49.9
+TRIP-02625,Ikeja,22,Sat,Keke,7.1,Yes,No,0,4.51,37.8
+TRIP-02626,Victoria Island,12,Sat,Bike,10.7,No,No,0,4.43,35.3
+TRIP-02627,Ikeja,18,Wed,Bike,7.9,No,No,1,4.85,42.6
+TRIP-02628,Ikeja,5,Wed,Keke,2.6,No,No,0,4.64,18.4
+TRIP-02629,Yaba,18,Sun,Car,9.4,No,No,0,4.4,40.6
+TRIP-02630,Surulere,6,Wed,Keke,14.2,No,No,0,4.19,68.0
+TRIP-02631,Oshodi,15,Sat,Car,2.5,No,No,0,4.52,19.7
+TRIP-02632,Victoria Island,17,Sat,Car,5.6,Yes,No,0,4.78,31.6
+TRIP-02633,Lekki,15,Mon,Car,5.0,No,No,2,4.43,34.5
+TRIP-02634,Yaba,9,Fri,Car,10.3,Yes,No,0,4.74,69.1
+TRIP-02635,Victoria Island,8,Thu,Keke,19.0,Yes,No,1,4.42,213.4
+TRIP-02636,Oshodi,19,Wed,Car,3.4,No,No,0,4.65,21.0
+TRIP-02637,Surulere,6,Tue,Car,3.1,No,No,1,4.22,20.1
+TRIP-02638,Victoria Island,17,Tue,Keke,6.8,No,No,0,4.81,62.6
+TRIP-02639,Oshodi,22,Wed,Car,3.1,No,No,0,4.52,15.6
+TRIP-02640,Surulere,8,Tue,Car,10.6,No,No,0,4.77,64.2
+TRIP-02641,Ikorodu,9,Tue,Car,5.6,Yes,No,0,4.72,37.6
+TRIP-02642,Surulere,10,Mon,Keke,4.3,No,No,2,4.26,33.7
+TRIP-02643,Ajah,22,Fri,Car,15.4,No,No,0,4.76,41.7
+TRIP-02644,Victoria Island,6,Sun,Car,10.7,No,No,0,4.37,43.2
+TRIP-02645,Victoria Island,20,Mon,Bike,14.9,No,No,0,5.0,45.3
+TRIP-02646,Ikeja,8,Fri,Car,22.0,No,No,0,4.48,122.0
+TRIP-02647,Ikeja,14,Fri,Keke,27.5,No,No,0,4.65,105.6
+TRIP-02648,Oshodi,22,Fri,Bike,5.7,No,No,0,4.98,19.5
+TRIP-02649,Victoria Island,5,Thu,Car,22.5,No,No,1,4.57,65.4
+TRIP-02650,Surulere,11,Sat,Keke,9.1,No,No,0,4.48,34.5
+TRIP-02651,Lekki,7,Mon,Bike,14.1,No,No,0,4.39,55.7
+TRIP-02652,Yaba,10,Sat,Car,16.2,No,Yes,1,4.62,55.4
+TRIP-02653,Ajah,20,Wed,Car,0.8,No,No,0,4.41,10.6
+TRIP-02654,Lekki,12,Thu,Bike,11.3,No,No,2,4.57,39.3
+TRIP-02655,Lekki,6,Sun,Car,2.0,No,No,0,4.81,10.5
+TRIP-02656,Victoria Island,16,Sun,Bike,20.1,No,No,1,4.41,65.9
+TRIP-02657,Victoria Island,12,Thu,Car,9.0,No,No,1,4.42,31.4
+TRIP-02658,Oshodi,17,Sun,Car,3.8,No,No,0,4.53,20.8
+TRIP-02659,Yaba,11,Thu,Keke,24.5,No,No,0,4.53,88.5
+TRIP-02660,Ikorodu,16,Mon,Keke,2.9,Yes,No,0,5.0,25.0
+TRIP-02661,Surulere,9,Sun,Car,12.2,Yes,Yes,0,4.94,54.6
+TRIP-02662,Victoria Island,23,Sat,Car,9.1,Yes,No,2,4.49,43.7
+TRIP-02663,Surulere,15,Sat,Car,20.8,No,No,0,4.57,61.5
+TRIP-02664,Ikeja,18,Sat,Car,11.5,No,No,1,4.31,46.3
+TRIP-02665,Oshodi,11,Mon,Car,3.5,Yes,No,1,4.61,22.7
+TRIP-02666,Ajah,17,Wed,Bike,8.9,No,No,0,4.91,37.0
+TRIP-02667,Oshodi,15,Sat,Car,3.6,No,No,0,4.52,15.7
+TRIP-02668,Ikorodu,15,Sun,Car,10.9,No,No,0,4.81,35.8
+TRIP-02669,Ikorodu,20,Mon,Car,17.2,No,No,0,4.39,58.5
+TRIP-02670,Surulere,11,Fri,Keke,14.1,No,No,0,4.29,49.7
+TRIP-02671,Ajah,17,Mon,Car,3.1,Yes,No,1,4.3,37.9
+TRIP-02672,Victoria Island,22,Thu,Keke,3.5,No,No,0,4.47,18.1
+TRIP-02673,Oshodi,13,Fri,Keke,5.3,Yes,No,0,4.67,28.0
+TRIP-02674,Surulere,20,Tue,Car,8.9,No,No,0,4.23,34.2
+TRIP-02675,Ikorodu,17,Mon,Car,7.6,No,No,1,4.78,50.5
+TRIP-02676,Lekki,9,Mon,Keke,11.9,No,No,0,5.0,77.5
+TRIP-02677,Surulere,14,Tue,Bike,2.9,No,No,0,4.17,16.8
+TRIP-02678,Ajah,10,Mon,Keke,11.6,No,No,0,4.92,55.8
+TRIP-02679,Yaba,19,Tue,Car,7.5,No,No,3,4.24,54.0
+TRIP-02680,Victoria Island,20,Wed,Bike,11.3,No,No,0,4.66,34.4
+TRIP-02681,Oshodi,7,Fri,Car,5.8,No,No,0,4.67,35.3
+TRIP-02682,Victoria Island,10,Mon,Keke,12.6,No,No,0,4.47,66.0
+TRIP-02683,Yaba,13,Sat,Car,11.9,No,No,2,4.52,43.4
+TRIP-02684,Lekki,23,Fri,Car,5.9,No,No,0,5.0,18.2
+TRIP-02685,Oshodi,13,Tue,Keke,20.5,No,No,3,4.75,96.5
+TRIP-02686,Victoria Island,8,Mon,Keke,4.9,No,No,0,4.51,52.5
+TRIP-02687,Ikorodu,16,Mon,Keke,4.2,Yes,No,0,4.77,40.5
+TRIP-02688,Victoria Island,9,Sat,Bike,2.2,No,No,0,4.23,15.7
+TRIP-02689,Lekki,14,Wed,Bike,12.0,No,No,2,4.46,47.4
+TRIP-02690,Victoria Island,14,Sun,Car,20.1,Yes,No,2,4.88,84.5
+TRIP-02691,Oshodi,23,Sat,Car,24.3,No,No,0,4.52,67.5
+TRIP-02692,Oshodi,19,Tue,Car,11.2,No,No,0,4.5,61.9
+TRIP-02693,Ajah,15,Sat,Car,2.2,No,No,1,4.81,17.5
+TRIP-02694,Victoria Island,13,Thu,Car,2.3,Yes,No,0,4.38,14.6
+TRIP-02695,Surulere,8,Sun,Bike,6.3,No,No,0,4.49,27.7
+TRIP-02696,Ikeja,9,Sun,Car,6.8,No,No,0,4.52,27.9
+TRIP-02697,Lekki,21,Fri,Keke,9.3,No,No,2,4.54,48.3
+TRIP-02698,Oshodi,10,Sun,Car,4.5,No,No,0,4.26,36.9
+TRIP-02699,Lekki,13,Sun,Car,10.0,Yes,No,1,4.42,42.7
+TRIP-02700,Lekki,8,Thu,Keke,1.3,Yes,No,0,4.68,17.0
+TRIP-02701,Ajah,15,Mon,Car,14.8,No,No,1,4.87,61.8
+TRIP-02702,Oshodi,12,Fri,Bike,11.9,No,No,0,4.52,27.8
+TRIP-02703,Surulere,21,Fri,Car,6.1,Yes,No,0,4.67,30.4
+TRIP-02704,Surulere,20,Thu,Keke,11.2,No,No,0,4.33,52.7
+TRIP-02705,Victoria Island,9,Tue,Car,17.6,No,No,0,4.81,93.3
+TRIP-02706,Ikeja,18,Tue,Car,23.8,Yes,No,2,4.49,189.3
+TRIP-02707,Lekki,11,Fri,Keke,8.3,No,No,0,4.55,32.6
+TRIP-02708,Ajah,16,Tue,Keke,20.9,No,No,0,4.81,131.8
+TRIP-02709,Ajah,8,Tue,Bike,5.8,Yes,No,1,4.56,37.9
+TRIP-02710,Ikorodu,5,Mon,Bike,10.5,No,No,1,4.18,35.1
+TRIP-02711,Oshodi,7,Sun,Car,3.1,No,No,0,4.37,17.8
+TRIP-02712,Ikorodu,23,Mon,Car,16.5,No,No,1,4.86,53.6
+TRIP-02713,Ikeja,6,Mon,Car,1.2,No,No,0,5.0,7.8
+TRIP-02714,Victoria Island,5,Sun,Car,4.0,No,No,1,4.65,20.9
+TRIP-02715,Ikeja,14,Sat,Car,4.1,No,No,0,4.31,18.5
+TRIP-02716,Yaba,11,Wed,Bike,3.7,No,No,0,4.25,18.6
+TRIP-02717,Surulere,20,Wed,Car,4.7,No,No,0,4.64,22.9
+TRIP-02718,Victoria Island,11,Tue,Bike,6.8,No,No,1,5.0,26.2
+TRIP-02719,Surulere,15,Sun,Car,35.6,No,No,1,4.42,110.4
+TRIP-02720,Ikorodu,5,Mon,Car,9.8,Yes,No,2,4.8,57.1
+TRIP-02721,Lekki,9,Fri,Car,14.9,No,No,1,4.37,72.8
+TRIP-02722,Ikeja,10,Tue,Car,15.0,Yes,No,0,4.46,64.6
+TRIP-02723,Lekki,8,Fri,Car,8.7,No,No,0,4.47,53.1
+TRIP-02724,Surulere,12,Sun,Car,10.9,No,No,1,4.94,45.8
+TRIP-02725,Ajah,12,Mon,Keke,5.9,No,No,1,4.48,28.0
+TRIP-02726,Victoria Island,7,Sat,Car,9.9,No,No,3,4.69,58.1
+TRIP-02727,Surulere,19,Thu,Bike,7.5,No,Yes,3,4.42,44.3
+TRIP-02728,Lekki,19,Fri,Bike,22.5,No,No,0,4.37,80.3
+TRIP-02729,Oshodi,6,Tue,Car,6.7,No,No,0,4.89,32.3
+TRIP-02730,Ikeja,23,Mon,Car,12.5,Yes,No,1,4.87,50.5
+TRIP-02731,Oshodi,15,Wed,Car,6.5,Yes,No,0,4.11,31.4
+TRIP-02732,Yaba,11,Tue,Car,14.1,No,No,2,4.55,56.3
+TRIP-02733,Yaba,16,Sat,Car,14.2,No,No,1,4.54,56.4
+TRIP-02734,Lekki,11,Sun,Bike,5.3,No,No,1,4.72,20.5
+TRIP-02735,Ikorodu,6,Tue,Car,10.8,No,No,0,4.57,38.7
+TRIP-02736,Ikeja,17,Sat,Car,8.7,No,No,0,4.63,34.5
+TRIP-02737,Yaba,11,Fri,Car,4.7,No,No,0,4.7,25.8
+TRIP-02738,Oshodi,15,Wed,Car,6.8,No,No,1,4.16,37.3
+TRIP-02739,Surulere,23,Fri,Bike,8.1,No,No,0,4.88,23.4
+TRIP-02740,Oshodi,7,Mon,Car,3.0,No,No,0,4.61,18.9
+TRIP-02741,Lekki,18,Sat,Car,9.7,No,No,0,4.51,39.6
+TRIP-02742,Lekki,20,Thu,Bike,15.9,No,No,0,4.55,53.8
+TRIP-02743,Surulere,7,Thu,Car,3.3,No,No,1,4.4,22.1
+TRIP-02744,Lekki,17,Fri,Car,2.8,Yes,No,0,4.79,32.6
+TRIP-02745,Victoria Island,21,Sun,Keke,5.3,No,No,1,4.58,29.7
+TRIP-02746,Oshodi,17,Tue,Car,1.3,No,No,0,4.2,13.7
+TRIP-02747,Ikorodu,13,Thu,Car,4.5,No,No,1,4.94,22.5
+TRIP-02748,Ajah,7,Wed,Bike,19.9,No,No,0,4.73,67.7
+TRIP-02749,Victoria Island,23,Sun,Bike,8.0,No,No,0,4.75,21.0
+TRIP-02750,Yaba,19,Wed,Car,5.3,No,No,1,4.12,32.7
+TRIP-02751,Ikorodu,5,Sun,Keke,17.7,No,Yes,0,4.24,65.4
+TRIP-02752,Lekki,15,Wed,Car,3.2,Yes,No,0,4.51,23.2
+TRIP-02753,Ajah,12,Thu,Bike,3.7,No,No,0,4.57,9.3
+TRIP-02754,Ikeja,15,Tue,Keke,0.8,No,No,0,4.82,19.5
+TRIP-02755,Ajah,16,Tue,Bike,10.1,No,No,0,4.64,31.0
+TRIP-02756,Surulere,10,Sun,Keke,27.5,No,No,0,4.52,101.5
+TRIP-02757,Surulere,14,Thu,Car,6.0,Yes,No,1,4.91,28.7
+TRIP-02758,Ajah,15,Sat,Keke,19.3,No,No,0,4.65,73.6
+TRIP-02759,Yaba,14,Thu,Car,20.5,No,No,2,4.77,71.6
+TRIP-02760,Victoria Island,10,Mon,Keke,5.5,Yes,No,2,4.5,44.6
+TRIP-02761,Oshodi,12,Sat,Car,1.1,Yes,No,0,4.44,8.6
+TRIP-02762,Victoria Island,22,Tue,Bike,15.9,No,No,0,4.48,42.2
+TRIP-02763,Ikeja,22,Sat,Car,7.9,No,Yes,1,4.57,24.4
+TRIP-02764,Ikorodu,11,Sun,Keke,3.6,No,No,0,4.28,18.2
+TRIP-02765,Ikeja,16,Fri,Car,16.9,No,No,0,4.9,78.0
+TRIP-02766,Victoria Island,23,Sun,Keke,3.5,No,No,0,5.0,20.3
+TRIP-02767,Victoria Island,17,Sat,Keke,3.2,No,No,0,4.44,21.0
+TRIP-02768,Ikeja,23,Mon,Car,10.2,No,No,0,3.91,36.6
+TRIP-02769,Ajah,18,Sun,Bike,2.5,No,No,0,4.11,12.6
+TRIP-02770,Lekki,12,Sun,Keke,18.3,No,Yes,0,4.56,69.7
+TRIP-02771,Lekki,23,Sun,Keke,5.1,No,No,1,4.91,29.4
+TRIP-02772,Ikeja,18,Mon,Bike,10.9,No,No,0,4.33,38.2
+TRIP-02773,Yaba,14,Mon,Keke,12.3,Yes,No,0,4.92,71.0
+TRIP-02774,Oshodi,7,Tue,Car,5.7,Yes,No,2,4.87,57.5
+TRIP-02775,Yaba,13,Wed,Keke,23.3,No,Yes,2,4.88,97.0
+TRIP-02776,Yaba,8,Sun,Car,23.8,No,No,0,4.23,87.0
+TRIP-02777,Ajah,5,Mon,Keke,6.7,Yes,No,0,4.27,38.1
+TRIP-02778,Ajah,5,Sat,Car,16.3,No,No,0,4.61,50.2
+TRIP-02779,Oshodi,11,Fri,Car,7.2,No,No,1,4.81,28.0
+TRIP-02780,Oshodi,16,Fri,Car,11.6,No,No,2,4.52,74.8
+TRIP-02781,Victoria Island,18,Thu,Bike,7.0,No,Yes,0,3.92,27.8
+TRIP-02782,Oshodi,21,Wed,Bike,5.1,No,No,0,4.58,14.5
+TRIP-02783,Ajah,19,Fri,Car,7.2,No,No,0,4.92,37.2
+TRIP-02784,Lekki,5,Sun,Bike,4.7,No,No,2,4.81,25.9
+TRIP-02785,Ajah,18,Fri,Car,1.1,No,No,1,4.81,20.9
+TRIP-02786,Yaba,17,Tue,Car,9.1,No,No,1,4.59,61.9
+TRIP-02787,Surulere,21,Mon,Car,7.7,No,No,0,4.68,30.7
+TRIP-02788,Oshodi,9,Sat,Car,14.3,No,No,0,4.68,49.3
+TRIP-02789,Oshodi,10,Sat,Bike,11.3,Yes,No,1,4.51,47.2
+TRIP-02790,Surulere,18,Sun,Car,0.8,No,No,0,4.71,16.8
+TRIP-02791,Ajah,21,Fri,Keke,20.7,Yes,No,1,4.12,111.6
+TRIP-02792,Lekki,18,Sun,Car,5.7,No,No,0,4.57,26.3
+TRIP-02793,Oshodi,18,Mon,Car,5.5,No,No,1,5.0,43.4
+TRIP-02794,Surulere,13,Sun,Car,25.6,Yes,No,1,4.41,92.1
+TRIP-02795,Ikeja,11,Fri,Keke,14.7,No,No,0,4.11,56.3
+TRIP-02796,Yaba,19,Sat,Car,9.1,No,No,0,4.38,35.2
+TRIP-02797,Lekki,18,Fri,Car,5.9,No,No,0,4.59,48.3
+TRIP-02798,Ikorodu,20,Sat,Keke,13.3,No,No,1,4.33,58.3
+TRIP-02799,Yaba,18,Mon,Bike,12.0,Yes,No,0,4.26,60.6
+TRIP-02800,Ajah,14,Mon,Car,18.4,No,No,0,4.46,56.4
+TRIP-02801,Ajah,9,Fri,Car,5.4,No,No,0,4.33,32.9
+TRIP-02802,Yaba,18,Mon,Bike,14.2,No,No,0,4.9,51.1
+TRIP-02803,Ikorodu,9,Wed,Car,8.3,Yes,No,0,4.65,52.4
+TRIP-02804,Yaba,17,Thu,Keke,11.4,Yes,Yes,0,4.52,81.9
+TRIP-02805,Victoria Island,5,Sat,Bike,2.2,No,No,0,4.5,13.6
+TRIP-02806,Ikorodu,12,Wed,Keke,9.2,No,No,3,4.67,52.8
+TRIP-02807,Lekki,14,Wed,Car,3.4,Yes,No,0,4.22,22.3
+TRIP-02808,Surulere,5,Wed,Keke,2.9,No,No,0,4.69,11.3
+TRIP-02809,Ikorodu,5,Thu,Car,7.0,Yes,No,0,4.45,32.4
+TRIP-02810,Victoria Island,16,Sat,Car,17.1,No,No,0,4.39,61.6
+TRIP-02811,Ikorodu,17,Sun,Bike,5.2,Yes,No,0,4.58,27.8
+TRIP-02812,Oshodi,18,Mon,Car,2.9,No,No,0,4.99,24.9
+TRIP-02813,Oshodi,9,Mon,Car,8.4,No,No,0,4.1,49.1
+TRIP-02814,Yaba,21,Wed,Car,14.1,No,No,0,5.0,42.7
+TRIP-02815,Surulere,21,Thu,Car,12.0,No,No,3,5.0,56.6
+TRIP-02816,Oshodi,11,Wed,Car,4.6,No,No,0,4.9,17.3
+TRIP-02817,Lekki,9,Wed,Car,3.6,No,No,0,4.64,22.6
+TRIP-02818,Lekki,16,Sat,Car,6.1,No,No,1,3.96,31.5
+TRIP-02819,Victoria Island,18,Sat,Bike,18.1,No,No,0,4.95,57.1
+TRIP-02820,Oshodi,21,Thu,Bike,3.9,No,No,0,4.58,12.9
+TRIP-02821,Oshodi,10,Fri,Car,8.9,Yes,No,0,4.57,43.6
+TRIP-02822,Surulere,10,Wed,Car,6.6,No,No,0,4.28,26.7
+TRIP-02823,Lekki,18,Sun,Car,4.9,Yes,No,0,4.79,32.4
+TRIP-02824,Surulere,9,Thu,Bike,4.5,No,No,0,4.71,19.8
+TRIP-02825,Ikeja,18,Fri,Car,5.6,Yes,No,1,4.84,63.5
+TRIP-02826,Yaba,13,Sun,Car,2.5,No,No,0,4.69,16.6
+TRIP-02827,Victoria Island,14,Tue,Bike,7.6,No,No,1,4.42,30.9
+TRIP-02828,Ikorodu,18,Thu,Car,11.8,No,No,1,4.68,74.4
+TRIP-02829,Lekki,22,Mon,Car,10.6,No,No,0,4.35,31.5
+TRIP-02830,Ikorodu,7,Sun,Car,3.9,Yes,No,0,4.74,17.9
+TRIP-02831,Yaba,13,Wed,Car,9.6,No,No,0,4.57,30.6
+TRIP-02832,Surulere,16,Tue,Bike,4.3,Yes,No,1,4.4,29.5
+TRIP-02833,Victoria Island,18,Wed,Car,12.5,Yes,No,0,4.75,110.3
+TRIP-02834,Victoria Island,6,Fri,Keke,3.5,No,No,1,4.76,24.8
+TRIP-02835,Ikorodu,22,Mon,Bike,5.7,No,No,0,4.3,17.8
+TRIP-02836,Surulere,19,Mon,Car,5.0,No,No,2,4.41,40.7
+TRIP-02837,Surulere,10,Sun,Keke,4.0,No,No,2,4.91,32.9
+TRIP-02838,Ajah,21,Sat,Bike,10.3,No,No,0,4.41,26.5
+TRIP-02839,Ikeja,22,Sun,Car,8.2,No,No,0,4.77,26.5
+TRIP-02840,Oshodi,17,Mon,Car,20.8,No,No,0,4.46,140.7
+TRIP-02841,Yaba,20,Sun,Car,7.4,Yes,Yes,3,4.54,47.4
+TRIP-02842,Yaba,15,Sat,Car,2.6,No,No,0,4.58,20.9
+TRIP-02843,Victoria Island,17,Thu,Car,11.8,No,No,0,4.32,81.3
+TRIP-02844,Surulere,13,Tue,Car,3.0,Yes,No,0,4.39,16.6
+TRIP-02845,Surulere,5,Tue,Bike,11.5,Yes,No,1,4.81,41.4
+TRIP-02846,Victoria Island,23,Sun,Car,5.8,No,No,0,4.69,18.1
+TRIP-02847,Oshodi,20,Mon,Car,16.7,No,No,0,4.33,57.4
+TRIP-02848,Surulere,22,Sat,Car,10.1,No,No,0,5.0,36.2
+TRIP-02849,Ajah,20,Tue,Car,6.4,No,No,0,4.65,27.3
+TRIP-02850,Victoria Island,7,Sat,Car,3.5,No,No,1,4.52,16.8
+TRIP-02851,Surulere,15,Sun,Car,4.3,No,No,1,4.8,21.2
+TRIP-02852,Lekki,22,Wed,Car,8.3,No,No,0,4.48,27.7
+TRIP-02853,Ikeja,6,Tue,Bike,4.9,Yes,No,0,4.71,20.6
+TRIP-02854,Oshodi,14,Fri,Bike,4.4,No,No,3,5.0,31.5
+TRIP-02855,Yaba,6,Wed,Keke,6.3,No,No,1,4.53,44.1
+TRIP-02856,Oshodi,7,Thu,Car,12.9,No,No,3,4.58,87.0
+TRIP-02857,Ikorodu,14,Sat,Keke,4.1,No,No,2,4.89,30.7
+TRIP-02858,Victoria Island,11,Mon,Bike,4.4,No,No,3,4.94,34.9
+TRIP-02859,Victoria Island,18,Sun,Bike,7.0,No,No,0,4.76,25.9
+TRIP-02860,Ikeja,8,Mon,Car,3.8,No,No,0,4.12,21.2
+TRIP-02861,Lekki,18,Sat,Bike,17.0,No,No,0,4.81,49.4
+TRIP-02862,Oshodi,21,Fri,Bike,8.5,No,No,0,4.64,23.4
+TRIP-02863,Ajah,17,Thu,Car,14.0,Yes,No,2,4.67,123.0
+TRIP-02864,Ikeja,8,Wed,Bike,16.4,No,No,1,4.46,60.8
+TRIP-02865,Lekki,20,Mon,Car,18.0,No,No,0,4.74,64.8
+TRIP-02866,Victoria Island,19,Sun,Car,12.9,No,No,3,4.32,71.4
+TRIP-02867,Oshodi,6,Sat,Car,15.1,No,No,0,4.33,45.2
+TRIP-02868,Lekki,13,Sat,Bike,17.6,Yes,No,1,4.79,66.4
+TRIP-02869,Lekki,11,Sat,Keke,5.4,No,No,0,4.24,24.0
+TRIP-02870,Surulere,21,Wed,Keke,3.1,No,No,1,4.51,25.1
+TRIP-02871,Yaba,9,Sun,Car,7.0,No,No,0,4.53,24.7
+TRIP-02872,Lekki,8,Wed,Car,19.3,Yes,No,3,4.56,162.2
+TRIP-02873,Ajah,15,Tue,Bike,3.1,No,Yes,0,5.0,10.5
+TRIP-02874,Ajah,16,Sun,Keke,1.4,No,No,1,4.95,16.8
+TRIP-02875,Ikorodu,12,Thu,Car,1.8,Yes,No,3,4.63,30.3
+TRIP-02876,Ajah,7,Sat,Car,18.1,No,No,1,4.76,66.6
+TRIP-02877,Ajah,9,Fri,Keke,3.9,No,Yes,1,4.27,28.6
+TRIP-02878,Ajah,18,Fri,Car,8.8,No,No,1,4.92,53.4
+TRIP-02879,Victoria Island,7,Wed,Keke,19.0,No,No,0,4.43,130.4
+TRIP-02880,Victoria Island,21,Mon,Bike,3.5,No,No,0,4.6,18.0
+TRIP-02881,Ajah,16,Sun,Bike,3.3,Yes,No,0,5.0,16.1
+TRIP-02882,Ikorodu,22,Fri,Car,9.1,No,No,0,4.72,24.1
+TRIP-02883,Lekki,21,Fri,Car,18.4,No,No,0,5.0,54.8
+TRIP-02884,Victoria Island,9,Fri,Bike,0.9,Yes,No,0,4.25,6.7
+TRIP-02885,Lekki,13,Tue,Car,4.0,No,No,0,4.73,15.8
+TRIP-02886,Oshodi,10,Sun,Car,12.9,Yes,No,0,4.5,53.5
+TRIP-02887,Surulere,5,Sat,Car,4.6,No,No,2,4.67,31.4
+TRIP-02888,Yaba,13,Tue,Car,11.5,No,No,2,4.78,49.9
+TRIP-02889,Oshodi,23,Fri,Car,3.3,No,No,0,4.69,17.9
+TRIP-02890,Oshodi,12,Wed,Keke,7.3,No,No,1,4.66,34.8
+TRIP-02891,Oshodi,11,Sun,Keke,7.2,Yes,No,2,4.46,50.7
+TRIP-02892,Ajah,12,Mon,Keke,27.1,Yes,No,0,4.69,125.5
+TRIP-02893,Ajah,20,Wed,Car,5.4,No,No,0,4.67,20.4
+TRIP-02894,Ikeja,16,Sat,Car,8.6,No,No,0,4.46,32.6
+TRIP-02895,Victoria Island,22,Sun,Keke,20.7,No,No,2,4.67,96.3
+TRIP-02896,Victoria Island,11,Sun,Keke,10.3,No,No,0,4.52,38.5
+TRIP-02897,Oshodi,13,Sun,Car,3.7,No,No,1,4.89,20.2
+TRIP-02898,Surulere,5,Fri,Car,9.3,No,No,1,4.87,36.4
+TRIP-02899,Victoria Island,11,Sat,Car,14.4,No,No,0,4.43,39.9
+TRIP-02900,Lekki,13,Fri,Keke,9.2,No,No,1,4.58,44.4
+TRIP-02901,Lekki,10,Sat,Car,8.0,No,Yes,0,4.58,23.1
+TRIP-02902,Lekki,14,Thu,Car,4.9,No,No,0,4.81,19.0
+TRIP-02903,Ikeja,15,Sun,Keke,1.7,No,No,1,4.57,24.9
+TRIP-02904,Lekki,21,Mon,Car,5.6,No,No,0,4.51,20.2
+TRIP-02905,Oshodi,21,Mon,Car,12.3,No,No,0,4.54,42.2
+TRIP-02906,Ikeja,10,Mon,Car,5.7,No,No,0,4.73,24.2
+TRIP-02907,Surulere,13,Sat,Bike,4.3,No,No,2,4.61,25.0
+TRIP-02908,Oshodi,19,Thu,Car,9.1,Yes,No,0,5.0,64.8
+TRIP-02909,Surulere,9,Sun,Car,33.8,No,No,1,4.7,108.7
+TRIP-02910,Ikorodu,15,Sat,Car,5.2,No,No,0,5.0,20.4
+TRIP-02911,Ikeja,20,Sun,Car,21.6,No,No,0,4.65,64.7
+TRIP-02912,Oshodi,11,Mon,Bike,3.9,Yes,No,0,4.82,20.2
+TRIP-02913,Surulere,6,Mon,Keke,3.4,No,No,3,4.35,41.2
+TRIP-02914,Oshodi,6,Fri,Bike,12.0,No,No,0,4.66,42.2
+TRIP-02915,Victoria Island,8,Wed,Bike,8.0,Yes,No,1,4.25,43.4
+TRIP-02916,Ajah,11,Tue,Keke,18.4,Yes,No,0,4.59,91.8
+TRIP-02917,Ikorodu,10,Tue,Car,15.0,Yes,No,0,4.64,64.5
+TRIP-02918,Oshodi,14,Mon,Keke,15.2,Yes,No,0,4.34,80.5
+TRIP-02919,Victoria Island,19,Sun,Bike,3.1,No,No,3,4.82,31.6
+TRIP-02920,Victoria Island,19,Sun,Car,9.4,No,No,0,4.72,32.7
+TRIP-02921,Ikeja,12,Sat,Keke,6.3,Yes,No,2,4.91,45.9
+TRIP-02922,Lekki,18,Sat,Keke,4.6,No,No,0,4.38,36.6
+TRIP-02923,Ajah,23,Wed,Car,6.3,Yes,No,0,4.32,33.2
+TRIP-02924,Victoria Island,6,Thu,Car,24.0,No,No,0,4.49,78.6
+TRIP-02925,Victoria Island,12,Tue,Car,4.2,No,No,0,4.55,23.1
+TRIP-02926,Lekki,17,Mon,Bike,6.9,No,No,0,4.43,24.9
+TRIP-02927,Yaba,7,Wed,Car,9.9,Yes,No,1,4.56,75.8
+TRIP-02928,Ikorodu,23,Sat,Car,17.9,No,No,0,4.77,51.1
+TRIP-02929,Oshodi,13,Fri,Keke,2.3,No,No,0,4.66,10.6
+TRIP-02930,Surulere,8,Tue,Car,11.7,Yes,No,0,4.36,86.4
+TRIP-02931,Ikeja,10,Mon,Bike,6.1,No,Yes,0,4.48,22.8
+TRIP-02932,Victoria Island,8,Thu,Car,17.9,No,No,0,4.14,114.1
+TRIP-02933,Surulere,6,Tue,Bike,8.4,No,No,0,4.53,20.6
+TRIP-02934,Ikorodu,7,Sun,Car,4.8,No,No,0,4.38,23.9
+TRIP-02935,Oshodi,20,Sun,Car,11.4,No,No,0,4.49,36.0
+TRIP-02936,Ikeja,7,Sat,Car,0.8,No,No,1,4.51,10.3
+TRIP-02937,Lekki,9,Thu,Bike,6.6,Yes,No,0,4.7,32.1
+TRIP-02938,Ikorodu,22,Tue,Car,14.6,No,No,0,4.4,45.2
+TRIP-02939,Yaba,17,Tue,Car,15.2,No,No,0,4.46,89.0
+TRIP-02940,Ikeja,10,Thu,Car,2.2,No,No,0,4.53,15.5
+TRIP-02941,Yaba,13,Sat,Car,12.4,No,No,1,4.27,48.5
+TRIP-02942,Ikeja,20,Sun,Car,1.3,Yes,No,0,4.2,10.4
+TRIP-02943,Ajah,9,Tue,Car,21.7,No,No,0,4.37,105.4
+TRIP-02944,Oshodi,20,Fri,Car,6.9,No,No,0,4.58,30.9
+TRIP-02945,Lekki,23,Mon,Bike,6.9,No,No,2,4.34,31.7
+TRIP-02946,Yaba,6,Mon,Car,2.1,No,No,1,4.71,23.5
+TRIP-02947,Yaba,16,Wed,Car,14.8,No,No,1,4.6,76.7
+TRIP-02948,Ikeja,22,Thu,Car,22.9,No,No,1,4.72,71.1
+TRIP-02949,Victoria Island,16,Sat,Car,18.1,No,No,0,4.37,62.0
+TRIP-02950,Oshodi,10,Mon,Car,5.4,No,No,0,4.87,28.4
+TRIP-02951,Ikorodu,20,Mon,Car,21.5,No,No,0,4.27,76.6
+TRIP-02952,Victoria Island,8,Wed,Bike,11.4,Yes,Yes,0,4.2,45.6
+TRIP-02953,Ajah,8,Sun,Bike,5.7,No,Yes,1,4.71,31.7
+TRIP-02954,Ikeja,16,Sat,Car,5.9,No,No,0,4.5,24.9
+TRIP-02955,Ajah,7,Thu,Car,7.2,No,No,1,4.93,49.1
+TRIP-02956,Ikorodu,19,Fri,Car,13.5,No,No,0,4.76,62.1
+TRIP-02957,Surulere,10,Sun,Bike,11.0,Yes,No,1,4.45,43.9
+TRIP-02958,Victoria Island,12,Wed,Car,20.8,No,No,0,4.09,57.5
+TRIP-02959,Yaba,18,Wed,Car,11.0,No,No,0,4.52,67.8
+TRIP-02960,Surulere,15,Tue,Car,14.0,No,Yes,2,4.46,59.5
+TRIP-02961,Ikeja,20,Thu,Bike,13.2,Yes,No,0,4.52,51.8
+TRIP-02962,Victoria Island,17,Tue,Car,6.6,No,No,0,4.56,42.1
+TRIP-02963,Ikeja,14,Sat,Keke,7.9,No,No,0,4.82,36.7
+TRIP-02964,Ikeja,8,Sun,Bike,5.9,Yes,No,0,4.63,42.6
+TRIP-02965,Lekki,14,Sat,Car,7.2,No,No,0,4.74,37.1
+TRIP-02966,Ikeja,19,Fri,Bike,1.3,No,No,0,4.79,8.6
+TRIP-02967,Surulere,6,Tue,Bike,7.8,No,No,0,4.58,22.3
+TRIP-02968,Oshodi,15,Mon,Keke,6.8,No,No,3,4.93,52.6
+TRIP-02969,Ikorodu,8,Sat,Bike,23.0,No,No,1,4.54,72.7
+TRIP-02970,Ajah,11,Sat,Keke,6.1,Yes,No,0,4.38,25.3
+TRIP-02971,Ikorodu,6,Tue,Car,17.1,No,No,0,4.35,64.2
+TRIP-02972,Ajah,10,Tue,Car,6.2,No,No,1,4.64,29.4
+TRIP-02973,Surulere,10,Thu,Car,8.8,No,No,1,4.38,41.4
+TRIP-02974,Lekki,12,Thu,Keke,14.8,No,No,0,4.61,50.7
+TRIP-02975,Yaba,5,Thu,Car,3.1,Yes,No,1,4.87,19.3
+TRIP-02976,Victoria Island,21,Mon,Car,5.1,No,Yes,0,5.0,16.6
+TRIP-02977,Surulere,15,Sun,Bike,12.8,No,No,0,4.22,37.8
+TRIP-02978,Yaba,19,Fri,Car,13.1,No,Yes,3,4.65,59.8
+TRIP-02979,Ikorodu,17,Mon,Bike,4.4,No,No,0,5.0,26.3
+TRIP-02980,Ikeja,14,Sun,Car,20.2,No,No,0,4.12,55.5
+TRIP-02981,Ikorodu,17,Mon,Keke,20.6,No,No,0,4.57,153.4
+TRIP-02982,Ikorodu,16,Fri,Car,13.5,No,Yes,1,4.38,54.0
+TRIP-02983,Yaba,12,Sun,Car,20.5,No,No,1,4.57,55.0
+TRIP-02984,Ikeja,16,Sat,Car,30.0,No,No,0,4.5,102.3
+TRIP-02985,Ajah,17,Sat,Bike,1.3,Yes,No,2,4.56,21.4
+TRIP-02986,Surulere,21,Thu,Keke,16.6,Yes,No,2,4.5,92.0
+TRIP-02987,Victoria Island,11,Sun,Car,10.3,No,No,1,4.67,34.9
+TRIP-02988,Ajah,16,Fri,Keke,21.9,No,No,1,4.74,145.3
+TRIP-02989,Ikeja,17,Thu,Car,16.1,No,No,0,4.99,98.5
+TRIP-02990,Lekki,20,Sun,Car,19.3,No,No,1,4.62,58.4
+TRIP-02991,Ikorodu,14,Thu,Car,5.3,Yes,No,0,4.88,27.2
+TRIP-02992,Ajah,14,Mon,Bike,1.0,No,No,1,4.7,15.8
+TRIP-02993,Surulere,15,Wed,Keke,2.1,No,No,2,4.32,26.7
+TRIP-02994,Ikeja,20,Thu,Car,11.5,Yes,No,3,4.8,74.5
+TRIP-02995,Ikorodu,8,Sun,Keke,5.8,No,No,0,4.51,35.8
+TRIP-02996,Victoria Island,17,Wed,Car,4.2,Yes,No,3,4.62,56.6
+TRIP-02997,Victoria Island,14,Tue,Bike,9.0,No,Yes,1,4.67,34.1
+TRIP-02998,Victoria Island,15,Tue,Car,3.2,No,No,0,4.5,18.2
+TRIP-02999,Lekki,19,Tue,Car,10.4,No,No,0,4.48,58.4
+TRIP-03000,Ajah,21,Fri,Car,11.6,No,No,0,4.26,35.1
